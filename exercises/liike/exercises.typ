@@ -114,13 +114,57 @@
   ]
   ],
 
-  [Alicen keskimääräinen kävelynopeus on n. 1,4 m/s. Laske, kuinka pitkän matkan Alice kävelee vartissa. Ilmoita vastaus kilometreinä.],
+  [Alicen keskimääräinen kävelynopeus on n. 1,4 m/s. Laske, kuinka pitkän matkan Alice kävelee vartissa. Ilmoita vastaus kilometreinä.
+
+  #answer[
+    $v = 1.4 "m/s"$
+
+    $t = 15 "min" = 900 "s"$
+
+    $
+      s = v dot t = 1.4 med "m"/"s" dot 900 "s" = 1260 "m" = 1.26 "km" approx 1.3 "km"
+    $
+  ]
+  ],
   
-  [Kävelijän nopeus on 1,2 m/s. Kuinka monta minuuttia hänellä kestää kävellä 500 metrin pituinen matka? Ilmoita vastaus minuutin tarkkuudella.],
+  [Kävelijän nopeus on 1,2 m/s. Kuinka monta minuuttia hänellä kestää kävellä 500 metrin pituinen matka? Ilmoita vastaus minuutin tarkkuudella.
 
-  [Auto kulkee 180 km:n matkan ajassa 2 h 30 min. Laske auton nopeus.],
+  #answer[
+    $v = 1.2 "m/s"$
 
-  [Äänen nopeus ilmassa on noin 340 m/s. Näet salaman, ja jyrinän kuulumiseen kuluu 8 sekuntia. Kuinka kaukana salama iski? Ilmoita vastaus kilometreinä.],
+    $s = 500 "m"$
+
+    $
+      t = s/v = frac(500 "m", 1.2 med "m"/"s") = 416.666... "s" = 6.944... "min" approx 7 "min"
+    $
+  ]
+  ],
+
+  [Auto kulkee 180 km:n matkan ajassa 2 h 30 min. Laske auton nopeus.
+
+  #answer[
+    $s = 180 "km"$
+
+    $t = 2 "h" + 30 "min" = 2.5 "h"$
+
+    $
+      v = s/t = frac(180 "km", 2.5 "h") = 72 med "km"/"h"
+    $
+  ]
+  ],
+
+  [Äänen nopeus ilmassa on noin 340 m/s. Näet salaman, ja jyrinän kuulumiseen kuluu 8 sekuntia. Kuinka kaukana salama iski? Ilmoita vastaus kilometreinä.
+
+  #answer[
+    $v = 340 "m/s"$
+
+    $t = 8 "s"$
+
+    $
+      s = v dot t = 340 med "m"/"s" dot 8 "s" = 2720 "m" = 2.72 "km" approx 2.7 "km"
+    $
+  ]
+  ],
 
   [Auto ajaa ensimmäiset 2 tuntia nopeudella 80 km/h ja seuraavat 3 tuntia nopeudella 100 km/h. Laske auton keskinopeus koko matkalla.
 
