@@ -1,3 +1,5 @@
+#let save_taxpayer_money = true
+#let show_answers = false
 
 #set page(
   header: none,
@@ -19,7 +21,10 @@
 #counter(page).update(1)
 #set page(numbering: "1")
 #import "template.typ": *
-#show: oikosulku
+#show: oikosulku.with(
+  save_taxpayer_money: save_taxpayer_money,
+  show_answers: show_answers,
+)
 
 //#include "lukijalle.typ"
 

@@ -136,7 +136,7 @@
       ][Kokeile ratkaista tehtävä yhtälön avulla!]
     
     ][
-    #cplot(
+    #context cplot(
       xmin: 0, xmax: 5,
       ymin: 0, ymax: 17,
       xtick-step: 1,
@@ -256,7 +256,7 @@
             ],
         [
       
-          #cplot(
+          #context cplot(
             xmin: 0, xmax: 5,
             ymin: 0, ymax: 6,
             xtick-step: 1,
@@ -284,7 +284,7 @@
 #enum([
   Kuvassa on leppäkerttujen sijainnit ajanhetkellä 0. Musta leppäkerttu liikkuu oikealle nopeudella 4 cm/s ja punainen leppäkerttu vasemmalle nopeudella 2 cm/s. a) Piirrä leppäkerttujen liikettä esittävät kuvaajat alla olevaan koordinaatistoon. b) Missä kohtaa viivoitinta leppäkertut kohtaavat?
   #align(center)[#image("two ladybugs.png",width: 80%)]
-  #align(center)[#cplot(
+  #align(center)[#context cplot(
             xmin: 0, xmax: 5,
             ymin: 0, ymax: 20,
             ytick-step: 2,
@@ -349,7 +349,7 @@
 
   Määritä kuvaajista kappaleiden nopeudet.
   #columns(2)[
-  #cplot(
+  #context cplot(
             xmin: 0, xmax: 25,
             ymin: 0, ymax: 80,
             ytick-step: 10,
@@ -377,7 +377,7 @@
     $
   ]
   #colbreak()
-  #cplot(
+  #context cplot(
             xmin: 0, xmax: 8,
             ymin: 0, ymax: 30,
             ytick-step: 10,
