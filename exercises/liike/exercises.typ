@@ -549,9 +549,9 @@
           )
 
 ], [
-  Mäyräkoiran syntymäpaino oli 300 grammaa. Mäyräkoiran paino oli 2,5 kg kahden kuukauden kuluttua syntymästä. Laske mäyräkoiran (keskimääräinen) kasvunopeus yksikössä g/vko.
+  Kissanpennun syntymäpaino oli 100 grammaa. Kahdeksan viikon ikäisenä se painoi 900 grammaa. Laske kissanpennun keskimääräinen kasvunopeus yksikössä g/vko.
 
-  Käytä seuraavia suureiden tunnuksia: $g$ = kasvunopeus (engl. _growth rate_), $m$ = mäyräkoiran paino ja $t$ = aika.
+  Käytä seuraavia suureiden tunnuksia: $g$ = kasvunopeus (engl. _growth rate_), $m$ = kissanpennun massa ja $t$ = aika.
 
   *Vinkki!* Katso esimerkistä #example-ref(optional: "1.11",<using_symbols>) mallia suureiden tunnusten käytöstä (sivu #pageref(optional: 10, <using_symbols_page>)).
   
