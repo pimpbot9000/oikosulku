@@ -13,7 +13,7 @@ Energia on jokaiseen fysikaaliseen systeemiin liittyvä suure, jonka kokonaismä
 #important[
   *Energian säilymislaki*
 
-  Energia voi siirtyä tai muuttaa muotoaan mutta sen kokonaismäärä pysyy vakiona.
+  Energia voi siirtyä tai muuttaa muotoaan, mutta sen kokonaismäärä pysyy vakiona.
 ]
 
 Energian säilymislaki yleisessä muodossaan on fysiikassa vakiintunut vasta 1800-luvun puolivälissä. Erityisesti *teollinen vallankumous* loi tarpeen ymmärtää, miten energia muuttuu muodosta toiseen ja kuinka tehokkaasti koneet hyödyntävät sitä. Energian säilymislaki on alun perin todettu osittain kokeellisesti, osittain energian säilymisen periaate taas on pystytty johtamaan tietyissä tilanteissa Newtonin lakien avulla.
@@ -85,7 +85,7 @@ Esimerkiksi jokaiselle sähkölaitteelle on ilmoitettu teho eli ”energiankulut
 ],[
   #v(1em)
   #figure(
-    image("../images/energy/watt.jpg", width: 90%), caption: [James Watt#footnote[Watt ei keksinyt höyrykonetta niinkuin joskus luullaan.]]
+    image("../images/energy/watt.jpg", width: 90%), caption: [James Watt#footnote[Watt ei keksinyt höyrykonetta, niin kuin joskus luullaan.]]
   )
   
 ]
@@ -94,9 +94,9 @@ Esimerkiksi jokaiselle sähkölaitteelle on ilmoitettu teho eli ”energiankulut
 
 
 Vedenkeittimen teho on tyypillisesti n. 2000 W. Vedenkeitin siis kuluttaa energiaa 2000 joulea sekunnissa. 
-Kuluttaa on kuitenkin hieman harhaanjohtava sana koska energia ei ”kulu” eli häviä mihinkään. Vedenkeittimen kuluttama energia muuttuu lämpöenergiaksi. Osa lämpöenergiasta siirtyy veteen, osa itse vedenkeittimeen ja osa ympäröivään ilmaan.
+Kuluttaa on kuitenkin hieman harhaanjohtava sana, koska energia ei ”kulu” eli häviä mihinkään. Vedenkeittimen kuluttama energia muuttuu lämpöenergiaksi. Osa lämpöenergiasta siirtyy veteen, osa itse vedenkeittimeen ja osa ympäröivään ilmaan.
 #numbered-example[
-  Vedenkeittimen teho on 2000 W. Lasketaan kuinka paljon energiaa laite kuluttaa yhden minuutin aikana.
+  Vedenkeittimen teho on 2000 W. Lasketaan, kuinka paljon energiaa laite kuluttaa yhden minuutin aikana.
 
   $P = 2000 "W" = 2000 med "J"/"s"$
   
@@ -108,7 +108,7 @@ Kuluttaa on kuitenkin hieman harhaanjohtava sana koska energia ei ”kulu” eli
 ]
 
 == Energialajeja
-Energia suureena liittyy kaikkiin fysiikan ilmiöihin. Fysiikassa puhutaan erilaisista energialajeista, jotka voivat muuttua energialajista toiseksi, kuitenkin niin että energian kokonaismäärä pysyy vakiona (energian säilymislaki).
+Energia suureena liittyy kaikkiin fysiikan ilmiöihin. Fysiikassa puhutaan erilaisista energialajeista, jotka voivat muuttua energialajista toiseksi, kuitenkin niin, että energian kokonaismäärä pysyy vakiona (energian säilymislaki).
 
 Energialajeja ovat mm. *lämpöenergia, liike-energia, potentiaalienergia, pyörimisenergia, kemiallinen energia* jne. Jokaiselle energialajille on oma matemaattinen määritelmänsä. Alla on esimerkkinä liike-energian määritelmä:
 
@@ -119,7 +119,7 @@ Energialajeja ovat mm. *lämpöenergia, liike-energia, potentiaalienergia, pyör
   $
 ]
 Yhtälö paljastaa, että kappaleen liike-energian määrä on _verrannollinen nopeuden neliöön_. Käytännössä tämä tarkoittaa sitä, että jos kappaleen nopeus kymmenkertaistuu, liike-energian määrä satakertaistuu, sillä $10^2$ = 100.
-Tästä esimerkiksi käytännön seuraus on se, että jois esimerkiksi auton nopeus kolminkertaistuu, sen jarrutusmatka yhdeksänkertaistuu ($3^2=9$)!
+Yksi käytännön seuraus tästä on, että jos esimerkiksi auton nopeus kolminkertaistuu, sen jarrutusmatka yhdeksänkertaistuu ($3^2=9$) samalla hidastuvuudella!
 
 
 #pagebreak()
@@ -141,7 +141,7 @@ Tilannetta voidaan kuvata *energiakaavion* avulla, joka kuvaa energian säilymis
 
 #figure(
   image("../images/energy/conservation of energy.png", width: 60%),
-  caption: [Energiakaaviolla voidaan kuvata miten energia muuttuu muodosta toiseen mutta energian kokonaismäärä säilyy.]
+  caption: [Energiakaaviolla voidaan kuvata, miten energia muuttuu muodosta toiseen, mutta energian kokonaismäärä säilyy.]
 )<conservation_of_energy>
 
 Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
@@ -152,7 +152,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   
     #v(1em)
     #figure(
-      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on  muuttunut liike-energiaksi kun omena osuu maahan.]
+      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, kun omena osuu maahan.]
     )
   
   ]
@@ -168,7 +168,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   Omenan tapauksessa potentiaalienergia on kytköksissä omenan ja maapallon väliseen gravitaatiovuorovaikutukseen. 
   Kemiallisen energian tapauksessa potentiaalienergia liittyy atomiydinten ja elektronien väliseen sähköiseen vuorovaikutukseen. 
   #colbreak()
-  Muistathan että atomiytimien protoneilla on positiivinen sähkövaraus ja elektroneilla negatiivinen varaus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
+  Muistathan, että atomiytimien protoneilla on positiivinen sähkövaraus ja elektroneilla negatiivinen varaus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
   
   Eksotermisissä#footnote[Eksoterminen reaktio on reaktio, jossa vapautuu energiaa.] kemiallisissa reaktioissa elektronien järjestäytyessä uudelleen niiden potentiaalienergia pienenee, jolloin vapautuva energia muuttuu atomien ja molekyylien liike-energiaksi eli lämpöenergiaksi. ]
 
@@ -182,12 +182,12 @@ Tarkastellaan esimerkkinä ampuma-aseen toimintaa (kuva #fig_num(<bullet>)). Ase
 
 
 
-Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen matkan, jonka seurauksena osa kemiallisessa reaktiossa vapautuvasta energiasta muuttuu luodin liike-energiaksi.
+Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen matkan, minkä seurauksena osa kemiallisessa reaktiossa vapautuvasta energiasta muuttuu luodin liike-energiaksi.
 
 #extra[
   Miksi näin sotaisa esimerkki?
   
-  Ensimmäinen ihmisen keksimä kone, joka muutti lämpöenergian liike-energiaksi lienee *tykki* ja myöhemmin ampuma-ase.
+  Ensimmäinen ihmisen keksimä kone, joka muutti lämpöenergian liike-energiaksi, lienee *tykki* ja myöhemmin ampuma-ase.
 ]
 #colbreak()
 #v(1em)
@@ -196,7 +196,7 @@ Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen ma
 ]
 #v(0.5em)
 #figure(
-  image("../images/energy/bullet exploding.png", width: 100%), caption: [Ampuma-aseessa osa kemiallisen reaktion tuotteena syntyvästä lämpöenergia muuttuu liike-energiaksi prosessissa nimeltä *työ*. ]
+  image("../images/energy/bullet exploding.png", width: 100%), caption: [Ampuma-aseessa osa kemiallisen reaktion tuotteena syntyvästä lämpöenergiasta muuttuu liike-energiaksi prosessissa nimeltä *työ*. ]
 )<bullet>
 ]
 
@@ -211,12 +211,12 @@ Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen ma
   $
     W = F dot s,
   $
-  missä $F$ on kappaleeseen vaikuttava voima, ja $s$ voiman vaikutusmatka. Huomaa, että työn yksikkö $"N" dot "m" = "J"$ (joule).
+  missä $F$ on kappaleeseen vaikuttava voima, ja $s$ voiman vaikutusmatka. Huomaa, että työn yksikkö on $"N" dot "m" = "J"$ (joule).
 ]
 
 == Työ ja yksinkertaiset koneet
 
-Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voiman suuntaa tai suuruutta, kun on tarkoituksena tehdä tietyn suuruinen työ. Alla olevassa esimerkissä on *väkipyörä*. Väkipyörän avulla voidaan muuttaa tarvittavan voiman suuntaa mutta nostamiseen tarvittavan voiman suuruus ei muutu.
+Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voiman suuntaa tai suuruutta, kun on tarkoituksena tehdä tietyn suuruinen työ. Alla olevassa esimerkissä on *väkipyörä*. Väkipyörän avulla voidaan muuttaa tarvittavan voiman suuntaa, mutta nostamiseen tarvittavan voiman suuruus ei muutu.
 #numbered-example[
 #grid(columns: (1.5fr, 1fr), gutter: 0em,[
   
@@ -252,7 +252,7 @@ Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voi
   
 
   
-    Aiemmassa esimerkissä todettiin että tarvitaan 10 joulea energiaa, kun 1 kg:n painoinen kappale nostetaan 1 metri. Oheisella taljalla saadaan nostamiseen tarvittava voima pienennettyä puoleen, mutta narusta täytyy vetää kaksinkertainen matka nostokorkeuteen nähden. Huomataan että nostamiseen tarvittava energiamäärä eli *työ on yhtä suuri kuin aiemmin*:
+    Aiemmassa esimerkissä todettiin, että tarvitaan 10 joulea energiaa, kun 1 kg:n painoinen kappale nostetaan 1 metri. Oheisella taljalla saadaan nostamiseen tarvittava voima pienennettyä puoleen, mutta narusta täytyy vetää kaksinkertainen matka nostokorkeuteen nähden. Huomataan, että nostamiseen tarvittava energiamäärä eli *työ on yhtä suuri kuin aiemmin*:
 
     
     
@@ -278,15 +278,15 @@ Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voi
   #align(center)[*Minkä voimassa voittaa, sen matkassa menettää!*]
 ]
 
-Alla on vielä esimerkkinä kalteva taso. Kaltevalla tasolla toimii sama periaate kuin esimerkiksi taljassa. Matka on kaltevaa tasoa pitkin on pidempi kuin nostettaessa kappale suoraan ylös, mutta tarvittava voima on pienempi. Molemmissa tapauksissa tehdyn työn suuruus on kuitenkin yhtä suuri. 
+Alla on vielä esimerkkinä kalteva taso. Kaltevalla tasolla toimii sama periaate kuin esimerkiksi taljassa. Matka kaltevaa tasoa pitkin on pidempi kuin nostettaessa kappale suoraan ylös, mutta tarvittava voima on pienempi. Molemmissa tapauksissa tehdyn työn suuruus on kuitenkin yhtä suuri.
 
-Osaatko päätellä työperiaatteen perusteella kuinka suuri voima tarvitaan #footnote[Nostettaessa kappaletta suoraan ylöspäin tarvitaan nostotyö on $W = "250 N" dot "2 m" = "500 J" $. Voidaan siis päätellä että kaltevalla tasolla tarvitaan 100 newtonin suuruinen voima, sillä $W = "100 N" dot "5 m" = 500 "J"$.], kun kappale työnnetään kuvan tilanteessa kaltevaa tasoa ylöspäin?
+Osaatko päätellä työperiaatteen perusteella, kuinka suuri voima tarvitaan #footnote[Nostettaessa kappaletta suoraan ylöspäin nostotyö on $W = "250 N" dot "2 m" = "500 J" $. Voidaan siis päätellä, että kaltevalla tasolla tarvitaan 100 newtonin suuruinen voima, sillä $W = "100 N" dot "5 m" = 500 "J"$.], kun kappale työnnetään kuvan tilanteessa kaltevaa tasoa ylöspäin?
 
 #figure(
   image("../images/energy/inclined plane.png", width: 60%), caption: [Kaltevalla tasolla tarvitaan kappaleen ylös siirtämiseen sama määrä energiaa kuin nostettaessa kappale suoraan ylös, mikäli energiahäviöitä ei tapahdu.]
 )
 
-Yksinkertaisia koneita, joiden avulla voidaan pienentää tarvittavan voiman suuruutta ovat mm.
+Yksinkertaisia koneita, joiden avulla voidaan pienentää tarvittavan voiman suuruutta, ovat mm.
 #columns(4)[
 #colbreak()
 - vipu
@@ -303,10 +303,10 @@ Yksinkertaisia koneita, joiden avulla voidaan pienentää tarvittavan voiman suu
 == Hyötysuhde
 #grid(columns: (1fr,1fr), gutter: 1em,[
 #important[
-Laitteen tai koneen *hyötysuhde*  on suure, joka kuvaa sitä kuinka suuri osa käytetystä energiasta muuttuu tai siirtyy siksi energianlajiksi, joka on koneen käyttötarkoituksen kannalta hyödyllistä energiaa.
+Laitteen tai koneen *hyötysuhde*  on suure, joka kuvaa sitä, kuinka suuri osa käytetystä energiasta muuttuu tai siirtyy siksi energianlajiksi, joka on koneen käyttötarkoituksen kannalta hyödyllistä energiaa.
 ]
 
-Hyötysuhde ilmoitetaan prosentteita. Taulukossa #fig_num(<table_efficiency>) on eri laitteiden hyötysuhteita.
+Hyötysuhde ilmoitetaan prosentteina. Taulukossa #fig_num(<table_efficiency>) on eri laitteiden hyötysuhteita.
 ],[
   
   #figure(
@@ -342,13 +342,14 @@ Lämpö on aineen rakenneosien (atomien ja molekyylien) satunnaista liikettä. T
 #columns(2)[
 Lämpötilan (tunnus: $T$) ilmoittamiseksi fysiikassa käytetään kahta eri yksikköä: celsiusaste ($degree"C"$) ja kelvin ($"K"$). Nämä kaksi lämpötila-asteikkoa ovat hyvin samankaltaiset: jos lämpötila kasvaa yhden celsiusasteen, lämpötila nousee yhden kelvinin. Erona lämpötila-asteikoilla on ainoastaan nollapiste.
 
-Celsiusasteikon nollapiste on veden sulamispiste#footnote[normaalipaineessa, kiitos erään oppilaan insinööri-iskälle huomautuksesta :)]. On siis päätetty, että #colbreak()olkoon lämpötila, jossa vesi jäätyy $0 thin degree"C"$.  Lämpötila-asteikon määrittelemiseksi tarvitaan toinenkin piste: On päätetty, että olkoon lämpötila, jossa vesi kiehuu $100 thin degree"C"$.
+Celsiusasteikon nollapiste on veden sulamispiste#footnote[normaalipaineessa, kiitos erään oppilaan insinööri-iskälle huomautuksesta :)]. #colbreak()Vesi jäätyy siis lämpötilassa $0 thin degree"C"$. Lämpötila-asteikon määrittelemiseksi tarvitaan toinenkin piste: normaalipaineessa vesi kiehuu lämpötilassa $100 thin degree"C"$.
 
-Kelvinit eroavat celsiusasteista siten, että kelvinasteikon nollapiste on pienin mahdollinen lämpötila#footnote[Täsmällisempää olisi sanoa että lämpötilan alaraja, sillä absoluuttista nollapistettä ei voi saavuttaa: ei käytännössä eikä myöskään teoriassa. ], joka on n. $-273 thin  degree"C"$. Tämä lämpötila on nimeltään absoluuttinen nollapiste.
+Kelvinit eroavat celsiusasteista siten, että kelvinasteikon nollapiste on pienin mahdollinen lämpötila#footnote[Täsmällisempää olisi puhua lämpötilan alarajasta, sillä absoluuttista nollapistettä ei voi saavuttaa: ei käytännössä eikä myöskään teoriassa. ], joka on n. $-273 thin  degree"C"$. Tämä lämpötila on nimeltään absoluuttinen nollapiste.
 ]
 \
 #figure(
-  image("../images/energy/phases.png", width: 70%), caption: [Veden eri olomuodot eri lämpötiloissa. \/\/TODO. tee hi-res kuva]
+  // TODO: tee hi-res kuva
+  image("../images/energy/phases.png", width: 70%), caption: [Veden eri olomuodot eri lämpötiloissa.]
 )
 
 #pagebreak()
@@ -407,7 +408,7 @@ Lämmön siirtymistä voidaan tutkia esimerkiksi kuvan #fig_num(<heat_exchange>)
 
 Kun kappaleen lämpötila kasvaa tai pienenee, tällöin kappaleeseen joko siirtyy lämpöenergiaa tai kappaleesta siirtyy pois lämpöenergiaa.
 
-#important[*Siirtyneen lämpöenergia määrään* vaikuttaa kolme tekijää:
+#important[*Siirtyneen lämpöenergian määrään* vaikuttaa kolme tekijää:
 
 - Kappaleen massa
 
@@ -417,17 +418,17 @@ Kun kappaleen lämpötila kasvaa tai pienenee, tällöin kappaleeseen joko siirt
 
 ]
 
-Eri aineilla on erilainen kyky varastoida lämpöenergiaa. Tätä aineen ominaisuutta kuvaa suure nimeltä *omainaislämpökapasiteetti*. 
+Eri aineilla on erilainen kyky varastoida lämpöenergiaa. Tätä aineen ominaisuutta kuvaa suure nimeltä *ominaislämpökapasiteetti*.
 
 #important[Ominaislämpökapasiteetin SI-järjestelmän mukainen yksikkö on
 
 $
-  frac("J", "kg" dot degree"C")
+  frac("J", "kg" dot "K") = frac("J", "kg" dot degree"C")
 $
 
 ]
 
-Yksikkö on melko hankalan näköinen, mutta käytännössä ominaislämpökapasiteetti SI-järjestelmän yksikön avulla ilmaistuna kertoo *kuinka paljon kappaleeseen siirtyy lämpöenergiaa yhtä kilogrammaa kohti, kun kappaleen lämpötila kasvaa yhden celsiusasteen.*
+Yksikkö on melko hankalan näköinen, mutta käytännössä ominaislämpökapasiteetti SI-järjestelmän yksikön avulla ilmaistuna kertoo, *kuinka paljon kappaleeseen siirtyy lämpöenergiaa yhtä kilogrammaa kohti, kun kappaleen lämpötila kasvaa yhden celsiusasteen.*
 
 Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (tai siitä pois siirtyneen) lämpöenergian määrä laskea:
 
@@ -455,9 +456,9 @@ Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (t
     Delta E = c dot m dot Delta T = 4.19 frac("kJ", "kg" dot degree"C") dot 1.5 "kg" dot 75 med degree"C" = 471.375 "kJ" approx 470 "kJ" 
   $
 
-  *Huom!* Nokkela lukija hoksaa että kilogrammat ja celsiusasteet supistuvat!
+  *Huom!* Nokkela lukija hoksaa, että kilogrammat ja celsiusasteet supistuvat!
 ]
-Mitä suurempi kappaleen massa on (ja mitä suurempi aineen ominaislämpökapasiteetti on) sitä hitaammin kappale jäähtyy tai lämpenee.
+Mitä suurempi kappaleen massa on (ja mitä suurempi aineen ominaislämpökapasiteetti on), sitä hitaammin kappale jäähtyy tai lämpenee.
 
 Vedellä on moniin muihin aineisiin verrattuna suuri ominaislämpökapasiteetti eli vesi varastoi paljon energiaa itseensä. Ihmisen ruumiista on 60 % vettä. Veden suuri ominaislämpökapasiteetti siis auttaa ihmisen elimistöä ylläpitämään vakiolämpötilaa.
 
@@ -469,19 +470,19 @@ Miksi käytetään tunnusta $Delta E$ kuvaamaan kappaleeseen siirtyneen lämpöe
 #pagebreak()
 #extra[*Ominaislämpökapasiteetti vs. lämpökapasiteetti*
 
-Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
+Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan, kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
 
 $
   4.19 frac("kJ", "kg" dot degree"C") dot 100 "kg" = 419 thin frac("kJ", degree"C")
 $
-Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo kuinka paljon 100 litraan vettä siirtyy energiaa kun sen lämpötila kasvaa yhden celsiusasteen.
+Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo, kuinka paljon 100 litraan vettä siirtyy energiaa, kun sen lämpötila kasvaa yhden celsiusasteen.
 ]
 == Aineen olomuodot
 
-Aine esiintyy tavallisimmin kolmessa olomuodossa, jotka ovat *kiinteä, neste* ja *kaasu*. Aineella on myös muitakin olomuotoja kuten plasma tai supraneste, jolla ei ole lainkaan "sisäistä kitkaa" eli viskositeettia. Suprajohde pysyy jatkuvasti liikkeessä eikä edes suostu pysymään astiassa vaan karkaa!
+Aine esiintyy tavallisimmin kolmessa olomuodossa, jotka ovat *kiinteä, neste* ja *kaasu*. Aineella on myös muitakin olomuotoja kuten plasma tai supraneste, jolla ei ole lainkaan "sisäistä kitkaa" eli viskositeettia. Supraneste pysyy jatkuvasti liikkeessä eikä edes suostu pysymään astiassa vaan karkaa!
 
 #figure(
-  image("../images/energy/phases2.png", width: 70%), caption: [Olomuodon muutokset. Huomaa että veden tapauksessa käytetään jähmettymisestä termiä jäätyminen.]
+  image("../images/energy/phases2.png", width: 70%), caption: [Olomuodon muutokset. Huomaa, että veden tapauksessa käytetään jähmettymisestä termiä jäätyminen.]
 )<phases>
 
 == Energia aineen olomuodon muutoksissa
@@ -521,7 +522,7 @@ Lämpöenergia voi siirtyä kolmella eri tavalla.
 
 - *Johtuminen*. Kun lämmin ja kylmä kappale ovat kosketuksissa, lämpöenergiaa siirtyy lämpimämmästä kappaleesta kylmempään. Johtumista tapahtuu myös aineen sisällä.
 
-- *Kuljetus* eli *konvektio*. Lämpöenergiaa siirtyy virtaavan aineen mukana. Täsmällisemmin sanottuna, konvektio tarkoittaa kiertovirtausta, ks. kuva #fig_num(<convection>)  
+- *Kuljetus* eli *konvektio*. Lämpöenergiaa siirtyy virtaavan aineen mukana. Täsmällisemmin sanottuna konvektio tarkoittaa kiertovirtausta, ks. kuva #fig_num(<convection>)
 - *Säteily*. Kaikki kappaleet säteilevät infrapunasäteilyä eli lämpösäteilyä. Säteilyn voimakkuus riippuu kappaleen lämpötilasta. 
 ][
   #v(0em)
@@ -558,7 +559,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   ]
 
   
-  Kuvassa #fig_num(<coffee_mug_cools>) on esitetty miten huoneenlämpötilassa olevan kuuman kahvin lämpötila muuttuu ajan myötä. Alussa, kun lämpötilaero kahvin ja ympäröivän ilman välillä on suurimmillaan, kahvi jäähtyy nopeasti.  
+  Kuvassa #fig_num(<coffee_mug_cools>) on esitetty, miten huoneenlämpötilassa olevan kuuman kahvin lämpötila muuttuu ajan myötä. Alussa, kun lämpötilaero kahvin ja ympäröivän ilman välillä on suurimmillaan, kahvi jäähtyy nopeasti.
   Kun lämpötilaero ajan myötä pienenee, myös jäähtymisnopeus pienenee.
   
   
@@ -576,7 +577,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   
     Ihmisen lämpöaisti ei aisti varsinaisesti lämpötilaa vaan sitä, kuinka nopeasti lämpöä siirtyy ihon ja ympäristön välillä.
 
-    Jos kosketat huoneenlämpöistä metallikappaletta, se tuntuu kylmemmältä kuin huoneenlämpöinen puukappale vaikka niiden lämpötilat ovat yhtä suuret. Metallilla on parempi lämmönjohtokyky kuin puulla, joten ihosta siirtyy nopeammin lämpöenergiaa metallikappaleeseen kuin puukappaleeseen.
+    Jos kosketat huoneenlämpöistä metallikappaletta, se tuntuu kylmemmältä kuin huoneenlämpöinen puukappale, vaikka niiden lämpötilat ovat yhtä suuret. Metallilla on parempi lämmönjohtokyky kuin puulla, joten ihosta siirtyy nopeammin lämpöenergiaa metallikappaleeseen kuin puukappaleeseen.
     
   ]
   
@@ -630,9 +631,9 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
 
   #extra[ *Veden lämpölaajeneminen*
     
-    Vesi käyttäytyy erikoisesti moniin muihin aineisiin verrattuna. Ensinnäkin vesi laajenee jäätyessään ja veden ollessa nestemäisessä muodossa, veden tilavuus ei kasva tasaisesti vaan on pienin n. 4 °C lämpötilassa.   
+    Vesi käyttäytyy erikoisesti moniin muihin aineisiin verrattuna. Vesi laajenee jäätyessään. Nestemäisen veden tilavuus on pienimmillään noin 4 °C:n lämpötilassa.
 
-    Veden tiheys on siis suurin 4 °C lämpötilassa. Talvella 4 celsiusasteinen vesi painuu järven pohjaan, kun taas kylmempi vesi jää pinnalle.
+    Veden tiheys on siis suurin 4 °C:n lämpötilassa. Talvella 4 °C:n lämpöinen vesi painuu järven pohjaan, kun taas kylmempi vesi jää pinnalle.
     
     Tämän ansiosta järvien pohjalla säilyy talvellakin noin 4 °C:n lämpötila, jossa monet vesieliöt voivat selviytyä talven yli.
 
