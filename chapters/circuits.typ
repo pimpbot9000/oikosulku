@@ -1,6 +1,6 @@
 
-#import "template.typ": *
-#import "roadmap.typ": *
+#import "../template.typ": *
+#import "../roadmap.typ": *
 
 #let electricity-roadmap = (
   (
@@ -79,7 +79,7 @@
   Virtapiirin tulee olla *suljettu*, jotta sähkövirta voi kulkea: sähkövirta siis ”kiertää” virtapiirissä. Sähkövirta ei voi kulkea avoimessa virtapiirissä. 
   #colbreak()
   #figure(
-    image("images/circuits/circuit and schematic.png", width: 60%),
+    image("../images/circuits/circuit and schematic.png", width: 60%),
     caption: [
       _Ylhäällä_: Yksinkertainen suljettu virtapiiri, jossa virtalähteenä on paristo. Sähkövirran kulkusuunta on pariston plusnavasta kohti miinusnapaa. _Alhaalla_: Sama virtapiiri esitetty kytkentäkaaviona käyttäen hyväksi piirikaaviosymboleita. 
     ],
@@ -114,7 +114,7 @@
     Kaikki tässä materiaalissa esitellyt kytkennät on muodostettu kytkemällä komponentteja sarjaan ja rinnan.
 
     #figure(
-    image("images/circuits/series and parallel 2.png", width: 35%),
+    image("../images/circuits/series and parallel 2.png", width: 35%),
     caption: [
       Kaksi komponenttien peruskytkentätyyppiä: sarjaankytkentä ja rinnankytkentä. 
     ],) <series_and_parallel>
@@ -171,7 +171,7 @@ Sähkövirta voidaan mitata virtamittarin avulla. Virtamittari kytketään osaks
 ]
 #colbreak()
 #figure(
-    image("images/circuits/measuring current.png", width: 90%),
+    image("../images/circuits/measuring current.png", width: 90%),
     caption: [
       Vasemmanpuoleisessa kytkennässä virtamittari mittaa hehkulampun läpi kulkevaa sähkövirtaa. Oikeanpuoleisessa kytkennässä virtamittari mittaa ylemmän hehkulampun läpi kulkevaa sähkövirtaa.
     ],) <measuring_current>
@@ -188,7 +188,7 @@ Edelliselle ominaisuudelle on olemassa hieno nimikin, Kirchhoffin 1. laki.
 
 
 #figure(
-    image("images/circuits/conservation of current.png", width: 110%),
+    image("../images/circuits/conservation of current.png", width: 110%),
     caption: [
       _Vasemmalla_: Yksinkertaisessa haarattomassa virtapiirissä kulkee kaikkialla samansuuruinen sähkövirta. _Oikealla_: Sähkövirta voi haarautua mutta sen kokonaismäärä ei muutu.
     ],) <conservation_of_current>
@@ -214,7 +214,7 @@ Jännite yleisemmin on virtapiirin kahden eri pisteen välinen ominaisuus. Jänn
 ]
 
 #figure(
-    image("images/circuits/measuring current and voltage.png", width: 50%),
+    image("../images/circuits/measuring current and voltage.png", width: 50%),
     caption: [
       _Vasemmalla_: Jännitemittari kytketään rinnan sen komponentin kanssa, jonka napojen välinen jännite halutaan mitata. _Oikealla_: Muistin virkistykseksi, virtamittari kytketään sarjaan sen komponentin kanssa, jonka läpi kulkeva sähkövirta halutaan mitata. _Huom! Kuvan komponentti on nimeltään vastus, jota käsitellään myöhemmin_.
       
@@ -229,7 +229,7 @@ Jos mitataan jännite jonkin muun komponentin kuin virtalähteen napojen välill
 ]
 
 #figure(
-    image("images/circuits/measuring current and voltage 2.png", width: 83%),
+    image("../images/circuits/measuring current and voltage 2.png", width: 83%),
     caption: [
       _Vasemmalla_: Esimerkki virta- ja jännitemittarien kytkemisestä. 
       _Oikealla_: Lähdejännite jakaantuu sarjaankytkettyjen komponenttien kesken. Jännite jakaantuu fifty-fifty jos lamput ovat keskenään samanlaiset.
@@ -245,7 +245,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
 #important[Mitä suurempi virtapiirin kokonaisresistanssi on, sitä pienemmän sähkövirran virtalähde saa aikaan.]
 
 #figure(
-    image("images/circuits/total resistance.png", width: 90%),
+    image("../images/circuits/total resistance.png", width: 90%),
     caption: [
       Jos kaksi hehkulamppua kytketään sarjaan, niiden muodostama kokonaisresistanssi on suurempi kuin yksittäisen lampun resistanssi, joten piirissä kulkee pienempi sähkövirta.  
     ],) <total_resistance>
@@ -284,7 +284,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
   [
     
     #figure(
-    image("images/circuits/resistors.jpg", width: 90%),
+    image("../images/circuits/resistors.jpg", width: 90%),
     caption: [
       Vastuksia käsityön tunneilta kenties tuttuina _through hole_ -komponentteina. Raidat on värikoodeja, joista vastuksen resistanssin voi lukea. 
     ],) <resistors>
@@ -293,7 +293,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
     \
   
     #figure(
-    pad(top: 10pt, image("images/circuits/resistor symbol.png", width: 90%)),
+    pad(top: 10pt, image("../images/circuits/resistor symbol.png", width: 90%)),
     caption: [
       _Ylhäällä_: vastuksen piirikaaviosymboli (IEC-standardi.) 
       _Alhaalla_: rityisesti Amerikassa käytettävä symboli vastukselle. Make Schematic Symbols Great Again!
@@ -426,7 +426,7 @@ Vastuksen jännitehäviön ja sen läpi kulkevan sähkövirran välistä riippuv
 - Piirretään mittauspisteet koordinaatistoon.
 
 #figure(
-    image("images/circuits/ohms law measurement.png", width: 40%),
+    image("../images/circuits/ohms law measurement.png", width: 40%),
     caption: [
       Kytkentä, jonka avulla voidaan tutkia vastuksen jännitehäviön ja sen läpi kulkevan sähkövirran välistä riippuvuutta. Jännitelähteenä on säädettävä jännitelähde. 
     ],) <ohms_law_measurement>
@@ -551,7 +551,7 @@ On kuitenkin olemassa komponentteja, jotka noudattavat Ohmin lakia, mutta joiden
 Ohmin lakia voidaan siis soveltaa yksittäiseen komponenttiin, mutta myös koko virtapiiriin. Edellisessä tapauksessa $U$ on komponentin jännitehäviö, jälkimmäisessä tapauksessa $U$ on virtapiirin lähdejännite.
 
 #figure(
-    image("images/circuits/applying ohms law.png", width: 65%),
+    image("../images/circuits/applying ohms law.png", width: 65%),
     caption: [
       Ohmin lakia voidaan soveltaa joko yksittäiseen komponenttiin tai koko virtapiiriin. 
     ],) <applying_ohms_law>
@@ -601,7 +601,7 @@ Alla on muutamia laskuesimerkkejä, joissa sovelletaan Ohmin lakia.
 
   #v(3em)
   #figure(
-    image("images/circuits/ohms law example.png", width: 75%),
+    image("../images/circuits/ohms law example.png", width: 75%),
     ) <ohms_law_example>
   ])
 
@@ -629,7 +629,7 @@ Alla on muutamia laskuesimerkkejä, joissa sovelletaan Ohmin lakia.
   #numbered-example[
   *Sarjaan kytkettyjen* vastusten kokonaisresistanssi:
     #figure(
-    image("images/circuits/total resistance series.png", width: 70%),
+    image("../images/circuits/total resistance series.png", width: 70%),
   )
   
   $
@@ -662,7 +662,7 @@ Vastusten rinnankytkennästä käsittelemme vain tapauksen, jossa rinnankytketyi
   top: 0pt,
   bottom: 0pt,
   left: 3pt,
-  image("images/circuits/total resistance parallel.png", width: 90%)
+  image("../images/circuits/total resistance parallel.png", width: 90%)
   )
     
     
@@ -689,7 +689,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Lasketaan kytkennän kokonaisresistanssi.
 
   #figure(
-    image("images/circuits/total resistance example.png", width: 45%),
+    image("../images/circuits/total resistance example.png", width: 45%),
     )
   #v(0.5em)
   $
@@ -725,7 +725,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Esimerkkejä paristosysteemeistä ja niiden lähdejännitteistä.
   
   #figure(
-    image("images/circuits/battery system examples.png", width:80%),
+    image("../images/circuits/battery system examples.png", width:80%),
   )
 
   Oikeanpuolimmaisen systeemin lähdejännite päätellään seuraavasti: käytännössä tämä vastaa kytkentää jossa, on kaksi 3 voltin paristoa kytkettynä rinnan. Näin ollen jännite on 3 volttia.
@@ -751,7 +751,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
     $
   ],[
     #h(0.2em)
-    #image("images/circuits/example ohms law resistor system.png", width: 90%)
+    #image("../images/circuits/example ohms law resistor system.png", width: 90%)
   ])
   
   
@@ -780,7 +780,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   ],[
   
   #figure(
-    image("images/circuits/whats wrong with this 1.png", width: 70%),
+    image("../images/circuits/whats wrong with this 1.png", width: 70%),
     caption: [
       _Vasemmalla_: Kytkentä on oikosulku, koska sähkövirta pääsee ohittamaan molemmat lamput. _Oikealla_: Vasen lamppu on _ohitettu_ johtimella. Kaikki sähkövirta kiertää johtimen kautta lampun sijasta eli vasen lamppu ei pala lainkaan. 
       
@@ -788,7 +788,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   )<whats_wrong_1>
 
   #figure(
-    image("images/circuits/whats wrong with this 2.png", width: 70%),
+    image("../images/circuits/whats wrong with this 2.png", width: 70%),
     caption: [
       _Vasemmalla_: Jännitemittari on kytketty väärin. Virtapiirissä ei kulje käytännössä sähkövirtaa, koska jännitemittarin resistanssi on hyvin suuri. _Oikealla_: Virtamittarin resistanssi on hyvin pieni, joten tämä virtamittarin virheellinen kytkentä on oikosulkenut virtalähteen!
       
@@ -815,7 +815,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Tästä syystä edelleen usein käytetään ilmaisua sulakkeiden palaminen, vaikka kyseessä olisikin nykyaikainen automaattisulake.],[
 
   #figure(
-    image("images/circuits/fuses.png",width: 95%),
+    image("../images/circuits/fuses.png",width: 95%),
     caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa (kuten fysiikan tunneilta tutuissa _yleismittareissa_) käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake, jonka voi palauttaa vipstaakista vääntämällä.]
   )<fuses>
 
