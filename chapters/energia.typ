@@ -29,13 +29,12 @@ Energian säilymislaki yleisessä muodossaan on fysiikassa vakiintunut vasta 180
   )
   
 ])
-#extra[*Noetherin teoreema*
-
-1900-luvun alun fysiikan uusien teorioiden (kvanttimekaniikka ja  suhteellisuusteoria) myötä syntyi tarve ymmärtää tarkemmin fysiikassa esiintyviä säilymislakeja#footnote[Fysiikassa on muitakin säilymislakeja kuin energian säilymislaki, kuten esimerkiksi _liikemäärän_ säilymislaki.].
-
-Vuonna 1918 *Emmy Noether* julkaisi teorian, jota nykyään kutsutaan Noetherin teoreemaksi. Noetherin teoreeman mukaan energian säilymislaki on seurausta luonnon aikasymmetriasta: fysiikan lait eivät muutu ajan myötä.
-
-Noetherin teoria antoi fysiikan säilymislaeille syvemmän teoreettisen perustan ja uudisti ymmärrystä fysiikan peruslaeista.
+#extra(title: "Noetherin teoreema")[
+  1900-luvun alun fysiikan uusien teorioiden (kvanttimekaniikka ja  suhteellisuusteoria) myötä syntyi tarve ymmärtää tarkemmin fysiikassa esiintyviä säilymislakeja#footnote[Fysiikassa on muitakin säilymislakeja kuin energian säilymislaki, kuten esimerkiksi _liikemäärän_ säilymislaki.].
+  
+  Vuonna 1918 *Emmy Noether* julkaisi teorian, jota nykyään kutsutaan Noetherin teoreemaksi. Noetherin teoreeman mukaan energian säilymislaki on seurausta luonnon aikasymmetriasta: fysiikan lait eivät muutu ajan myötä.
+  
+  Noetherin teoria antoi fysiikan säilymislaeille syvemmän teoreettisen perustan ja uudisti ymmärrystä fysiikan peruslaeista.
 ]
 
 == Energian yksikkö
@@ -158,8 +157,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   ]
 )
 
-#extra[
-  *Mitä on kemiallinen energia?*
+#extra(title: "Mitä kemiallinen energia on?")[
   #columns(2)[
   Useimmiten potentiaalienergialla viitataan siihen, että kysymys on jonkin kappaleen potentiaalienergiasta maapallon painovoimakentässä. Mutta yhtä lailla esimerkiksi jännitettyyn jouseen on varastoitunut potentiaalienergiaa.
   
@@ -184,10 +182,8 @@ Tarkastellaan esimerkkinä ampuma-aseen toimintaa (kuva #fig_num(<bullet>)). Ase
 
 Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen matkan, minkä seurauksena osa kemiallisessa reaktiossa vapautuvasta energiasta muuttuu luodin liike-energiaksi.
 
-#extra[
-  Miksi näin sotaisa esimerkki?
-  
-  Ensimmäinen ihmisen keksimä kone, joka muutti lämpöenergian liike-energiaksi, lienee *tykki* ja myöhemmin ampuma-ase.
+#extra(title: "Miksi näin sotaisa esimerkki?")[
+    Ensimmäinen ihmisen keksimä kone, joka muutti lämpöenergian liike-energiaksi, lienee *tykki* ja myöhemmin ampuma-ase.
 ]
 #colbreak()
 #v(1em)
@@ -462,13 +458,13 @@ Mitä suurempi kappaleen massa on (ja mitä suurempi aineen ominaislämpökapasi
 
 Vedellä on moniin muihin aineisiin verrattuna suuri ominaislämpökapasiteetti eli vesi varastoi paljon energiaa itseensä. Ihmisen ruumiista on 60 % vettä. Veden suuri ominaislämpökapasiteetti siis auttaa ihmisen elimistöä ylläpitämään vakiolämpötilaa.
 
-#extra[ *Miksi $Delta E$*?
+#extra(title: [Miksi $Delta E$?])[
 
-Miksi käytetään tunnusta $Delta E$ kuvaamaan kappaleeseen siirtyneen lämpöenergian määrää? Vastaus: koska kyseessä on kappaleeseen varastoituneen lämpöenergian muutos. Joissain oppikirjoissa käytetään tälle tunnusta $Q$.
+Tunnusta $Delta E$ käytetään kuvaamaan kappaleeseen siirtyneen lämpöenergian määrää, koska kyseessä on kappaleeseen varastoituneen lämpöenergian muutos. Joissain oppikirjoissa käytetään tälle tunnusta $Q$.
   
 ]
 #pagebreak()
-#extra[*Ominaislämpökapasiteetti vs. lämpökapasiteetti*
+#extra(title: "Ominaislämpökapasiteetti vs. lämpökapasiteetti")[
 
 Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan, kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
 
@@ -573,7 +569,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
 
   Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaalista, jonka sisään jää paljon ilmaa. Koska ilma johtaa lämpöä huonosti, lämpö siirtyy hitaasti kehosta ympäristöön. Eläinten karvapeite toimii samalla periaatteella kuin toppatakki: karvojen väliin jäävä ilma eristää tehokkaasti lämpöä.
   
-  #extra[*Ihmisen lämpöaisti ei aisti lämpötilaa*
+  #extra(title: "Ihmisen lämpöaisti ei aisti lämpötilaa")[
   
     Ihmisen lämpöaisti ei aisti varsinaisesti lämpötilaa vaan sitä, kuinka nopeasti lämpöä siirtyy ihon ja ympäristön välillä.
 
@@ -629,8 +625,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   
   Lämpölaajeneminen tulee ottaa esimerkiksi huomioon rakentamisessa. Esimerkiksi siltoihin jätetään liikuntasaumoja, jotta silta voi kesällä pidentyä ja talvella lyhentyä ilman vaurioita.
 
-  #extra[ *Veden lämpölaajeneminen*
-    
+  #extra(title: "Veden lämpölaajeneminen")[
     Vesi käyttäytyy erikoisesti moniin muihin aineisiin verrattuna. Vesi laajenee jäätyessään. Nestemäisen veden tilavuus on pienimmillään noin 4 °C:n lämpötilassa.
 
     Veden tiheys on siis suurin 4 °C:n lämpötilassa. Talvella 4 °C:n lämpöinen vesi painuu järven pohjaan, kun taas kylmempi vesi jää pinnalle.
@@ -674,3 +669,4 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   )<water_expansion>
 ]
 
+#pagebreak()
