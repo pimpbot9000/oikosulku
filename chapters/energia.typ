@@ -151,7 +151,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   
     #v(1em)
     #figure(
-      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, kun omena osuu maahan.]
+      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.]
     )
   
   ]
@@ -236,7 +236,7 @@ Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voi
 
 ],[
   #figure(
-  image("../images/energy/pulley.png", width: 90%),
+  image("../images/energy/pulley.png", width: 100%),
 )<pulley>
 ])
 ]
@@ -325,13 +325,18 @@ Hyötysuhde ilmoitetaan prosentteina. Taulukossa #fig_num(<table_efficiency>) on
 #grid(
   columns: (1fr, 1fr), gutter: 1.2em,
 )[
-Lämpö on aineen rakenneosien (atomien ja molekyylien) satunnaista liikettä. Tätä ilmiötä kutsutaan nimellä *lämpöliike*. Kiinteässä aineessa rakenneosat ovat sitoutuneet toisiinsa, joten rakenneosat värähtelevät. Nesteessä ja kaasussa rakenneosat pääsevät vapaasti liikkumaan sattumanvaraisiin suuntiin. Lämpötilan kasvaessa lämpöliike voimistuu. 
+Lämpö on aineen rakenneosien (atomien ja molekyylien) satunnaista liikettä. Tätä ilmiötä kutsutaan nimellä *lämpöliike*. 
+
+Kiinteässä aineessa rakenneosat ovat sitoutuneet toisiinsa, joten rakenneosat värähtelevät. Nesteessä ja kaasussa rakenneosat pääsevät vapaasti liikkumaan sattumanvaraisiin suuntiin. Lämpötilan kasvaessa lämpöliike voimistuu. 
 ][
 #v(3em)  
 #important[
   
- #align(center)[ *Lämpöenergia* on aineen \
- rakenneosien liike-energiaa.]
+ #align(center)[ 
+  #v(1em)
+  *Lämpöenergia* on aineen \
+  rakenneosien liike-energiaa.]
+  #v(1em)
 ]
 ]
 == Lämpötila
@@ -469,9 +474,9 @@ Tunnusta $Delta E$ käytetään kuvaamaan kappaleeseen siirtyneen lämpöenergia
 Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan, kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
 
 $
-  4.19 frac("kJ", "kg" dot degree"C") dot 100 "kg" = 419 thin frac("kJ", degree"C")
+  C = c dot m = 4.19 frac("kJ", cancel("kg") dot degree"C") dot 100 med cancel("kg") = 419 thin frac("kJ", degree"C")
 $
-Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo, kuinka paljon 100 litraan vettä siirtyy energiaa, kun sen lämpötila kasvaa yhden celsiusasteen.
+Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo, kuinka paljon kyseiseen vesimäärään siirtyy energiaa, kun sen lämpötila kasvaa yhden celsiusasteen.
 ]
 == Aineen olomuodot
 
@@ -521,7 +526,7 @@ Lämpöenergia voi siirtyä kolmella eri tavalla.
 - *Kuljetus* eli *konvektio*. Lämpöenergiaa siirtyy virtaavan aineen mukana. Täsmällisemmin sanottuna konvektio tarkoittaa kiertovirtausta, ks. kuva #fig_num(<convection>)
 - *Säteily*. Kaikki kappaleet säteilevät infrapunasäteilyä eli lämpösäteilyä. Säteilyn voimakkuus riippuu kappaleen lämpötilasta. 
 ][
-  #v(0em)
+  #v(1em)
   #figure(
     image("../images/energy/convection.png", width: 90%), caption: [Konvektio eli kiertovirtaus on ilmiö, joka tapahtuu esimerkiksi kaffipannussa. Kuuma vesi nousee ylöspäin ja jäähtyessään painuu alas. Sama ilmiö tapahtuu esimerkiksi myös ilmakehässä. Ilmiön pitäisi olla tuttu mantsan tunnilta! ]
   )<convection>
@@ -669,4 +674,3 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   )<water_expansion>
 ]
 
-#pagebreak()
