@@ -2,7 +2,7 @@
 #import "@preview/simple-plot:1.0.0": plot, scatter, line-plot
 
 #let save_taxpayer_money = true
-#let show-answers = true
+#let show-answers = false
 #let cols = 2
 #let example_bg_color = if save_taxpayer_money { rgb("#fff") } else { rgb("#fcfeff") } 
 
@@ -183,7 +183,7 @@
 )
 
 #let extra_border_color = rgb("#9bc4a6")
-#let extra(body) = {
+#let extra(title: none, body) = {
   set text(size:9.5pt)
 
   block(
@@ -197,7 +197,9 @@
     radius: 1pt,
     inset: 10pt,
     width: 100%,
-    [*Extra!* #body],
+    [*Extra! #title*
+    
+    #body],
   )
 }
 
@@ -267,6 +269,7 @@
 #let desimal_comma(x) = str(x).replace(".", ",")
 
 #let cplot(..args) = plot(
+
   style: (
     grid: (
       major: (
@@ -284,8 +287,9 @@
   ..args,
 )
 
-#let enum_abc(..items) = enum(
+#let enum_abc(space: false, ..items) = enum(
   numbering: "a)",
+  spacing: if space { 1em } else { auto },
   ..items,
 )
 

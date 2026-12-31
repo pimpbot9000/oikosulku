@@ -248,12 +248,13 @@
 
 *Fysiikan laki* kuvaa jonkinlaista luonnossa esiintyvää säännönmukaisuutta. Fysiikan lait esitetään matemaattisesti ja lakien avulla voidaan tehdä ennusteita.
 
-Voimmeko tietää, kuvaavatko fysiikan lait absoluuttisen tarkasti havaittuja ilmiöitä?
+Kun fysiikan lakien avulla tehdään ennusteita, kaikkia ilmiöön vaikuttavia tekijöitä ei yleensä voida ottaa huomioon. Siksi ennusteet perustuvat usein todellisuuden yksinkertaistettuihin kuvauksiin eli malleihin. 
 
- 
-On mahdotonta tutkia ilmiöitä äärettömän tarkasti, joten täytyykö tyytyä vain siihen, että fysiikan lait kuvaavat ilmiöitä vain rajallisella tarkkuudella? Toisaalta joidenkin fysiikan lakien uskotaan olevan universaaleja eli yleispäteviä, ja luonnon uskotaan noudattavan niitä täsmällisesti.
+#important[*Malli* on yksinkertaistettu kuvaus jostakin ilmiöstä ]
 
-Lisäksi maailma on useimmissa tilanteissa melko monimutkainen, joten usein on pakko tyytyä siihen, että ilmiöitä kuvatessa joudutaan tekemään yksinkertaistuksia.
+Mallin käyttökelpoisuuden määrittää se, kuinka hyvin sen avulla voidaan tehdä havaintoja vastaavia *ennusteita*. Malleilla on yleensä jonkinlainen pätevyysalue. 
+
+
 
 
 ],[
@@ -264,13 +265,11 @@ Lisäksi maailma on useimmissa tilanteissa melko monimutkainen, joten usein on p
   )
   
 ])
-#important[
-  Fysiikan lait ovat pohjimmiltaan malleja. *Malli* on yksinkertaistettu kuvaus todellisuudesta. 
-]
-Mallien avulla pyritään kuitenkin kuvaamaan luonnon toimintaa mahdollisimman tarkasti. Mallin käyttökelpoisuuden määrittää se, kuinka hyvin sen avulla voidaan tehdä havaintoja vastaavia *ennusteita*. Malleilla on yleensä jonkinlainen pätevyysalue. 
+#v(1em)
 #important[
   Mallin *pätevyysalue* tarkoittaa olosuhteita tai rajoja, joiden sisällä malli tuottaa luotettavia ennusteita.
 ]
+#v(1.5em)
 #grid(
   columns: (1fr, 1fr),
   gutter: 1em,
@@ -286,7 +285,7 @@ Mallien avulla pyritään kuitenkin kuvaamaan luonnon toimintaa mahdollisimman t
     
     #figure(
     cplot(
-      xmin: 0, xmax: 30,
+      xmin: 0, xmax: 25,
       ymin: 0, ymax: 6,
       xtick-step: 5,
       xlabel: "nopeus (km/h)",
@@ -303,8 +302,8 @@ Mallien avulla pyritään kuitenkin kuvaamaan luonnon toimintaa mahdollisimman t
         mark-stroke: red,
         mark-size: 0.15,
       ),
-      width: 5,
-      height: 4.5
+      width: 6,
+      height: 5.5
       
     ), caption: [Tutkittiin skuutin nopeuden ja jarrutusmatkan välistä riippuvuutta. Punaiset pisteet ovat mittausdataa. Sovitettu käyrä on malli, jonka avulla kuvataan nopeuden ja jarrutusmatkan välistä riippuvuutta yksinkertaistetusti.] 
   )
@@ -312,8 +311,8 @@ Mallien avulla pyritään kuitenkin kuvaamaan luonnon toimintaa mahdollisimman t
     #v(0.4em)
     #figure(
       pad(
-        top: 4.6mm,
-        bottom: 8mm,
+        top: 8mm,
+        bottom: 10mm,
         image("../images/intro to physics/Atmosphere grid.png")
       
       )
@@ -326,46 +325,72 @@ Mallien avulla pyritään kuitenkin kuvaamaan luonnon toimintaa mahdollisimman t
     ]
     )
   ])
-#important[
+#v(1.5em)
+
+#important[ *Laki, malli, teoria, hypoteesi?*
 
   
-*Teorialla* usein tarkoitetaan yleisesti hyväksyttyä selitystä jollekin ilmiölle tai ilmiöjoukolle. *Laki* kuvaa yksittäiseen tilanteeseen tai ilmiöön liittyvää säännönmukaisuutta.  *Hypoteesi* on taas jonkinlainen oletus tai ehdotettu selitys jollekin ilmiölle tai ilmiön taustalla olevalle periaatteelle.
+  
+*Teorialla* usein tarkoitetaan selitystä jollekin ilmiölle tai ilmiöjoukolle. Teoria pyrkii selittämään, miksi ja miten ilmiöt tapahtuvat, eli millaiset mekanismit niiden taustalla vaikuttavat.
+
+*Laki* kuvaa yksittäiseen tilanteeseen tai ilmiöön liittyvää säännönmukaisuutta.
+
+*Hypoteesi* on taas jonkinlainen oletus tai ehdotettu selitys jollekin ilmiölle tai ilmiön taustalla olevalle periaatteelle. Hypoteesista lisää osassa #ref(<havainnoista-teorioihin>, supplement: none).
 
 ]
 #pagebreak()
-== Havainnoista teorioihin
+== Havainnoista teorioihin <havainnoista-teorioihin>
 
+#columns[
 Aiemmin esitettiin miten yksinkertainen kokeellinen tutkimus suoritettiin. 
 Pelkkä yksittäisten ilmiöiden tutkiminen ei kuitenkaan ole tapa, jolla tiede on kehittynyt.
 
 #important[
-  Tiede kehittyy ennen kaikkea, kun muodostetaan *teorioita*, jotka selittävät yksittäisiä havaintoja. Teoria pyrkii antamaan selityksen suurelle joukolle toisiinsa liittyviä ilmiöitä. Lisäksi teorian avulla voidaan tehdä ennusteita ja tuottaa uusia testattavia *hypoteeseja*.
+  Tiede kehittyy ennen kaikkea, kun muodostetaan *teorioita*, jotka selittävät yksittäisiä havaintoja tai ilmiöitä. Teoria pyrkii antamaan selityksen suurelle joukolle toisiinsa liittyviä ilmiöitä. 
+  
 ]
 
-Uudet havainnot voivat tarjota tukea olemassa olevalle teorialle tai joissain tapauksessa pakottavat muuttamaan teoriaa tai jopa heittämään koko teorian romukoppaan.
+Teorian pohjalta voidaan muodostaa *hypoteeseja* eli perusteltuja oletuksia, joita voidaan testata havaintojen ja kokeiden avulla.
 
+#important[Tieteessä teoria tai hypoteesi ei voi olla pelkkä arvaus. Tieteessä hypoteesista tulee voida johtaa ennusteita, joita voidaan verrata havaintoihin. Hypoteesia on siis pystyttävä *testaamaan*.]
+
+
+
+Uudet havainnot voivat tarjota tukea olemassa olevalle teorialle tai joissain tapauksessa pakottavat muuttamaan teoriaa, rajaamaan teorian pätevyysaluetta tai jopa heittämään teorian romukoppaan.
+
+#colbreak()
+
+
+#extra[
 On huomattava, että teoriat eivät useimmiten ole olleet johtopäätöksiä, jotka on voitu suoraan vetää yksittäisten ilmiöiden tutkimisen pohjalta. Joskus on tarvittu rohkeita arvauksia, villejä veikkauksia ja uusia tapoja katsoa tuttuja ilmiöitä.
+
+
+
 
 Monet fysiikan ja yleensä tieteen tärkeimmistä teorioista on syntynyt niin, että joku on uskaltanut esittää täysin uudenlaisen idean eli hypoteesin. Uusi ajatus on saattanut kohdata vastustusta, ja joskus sen esittäjä on joutunut jopa pilkan kohteeksi. 
 
-#important[Tieteessä hypoteesi ei voi olla pelkkä arvaus. Tieteessä hypoteesista tulee voida johtaa ennusteita, joita voidaan verrata havaintoihin. Hypoteesia on siis pystyttävä *testaamaan*.]
+
 
 Osa hypoteeseista on osoittautunut vääriksi, mutta monet aikanaan mahdottomilta kuulostaneet ajatukset ovat nykyään tieteellisen tiedon kulmakiviä.
 
-Tieteen historiaan mahtuu kuitenkin myös valtavasti hiljaista puurtamista, vähittäistä kehitystä ja aikaisempien tutkimustulosten tarkentamista. Suuretkin tieteelliset läpimurrot rakentuvat aina aiemman tutkimuksen varaan. Oppikirjoista saattaa usein saada sellaisen käsityksen, että tieteen historia on vain joukko yksittäisten sankaritiedemiesten neronleimauksia.
+Tieteen historiaan mahtuu kuitenkin myös valtavasti hiljaista puurtamista, vähittäistä kehitystä ja aikaisempien tutkimustulosten tarkentamista. Suuretkin tieteelliset läpimurrot rakentuvat aina aiemman tutkimuksen varaan. 
 
-== Mahdoton ajatuskin!
+Oppikirjoista saattaa usein saada sellaisen käsityksen, että tieteen historia on vain joukko yksittäisten sankaritiedemiesten neronleimauksia.
+]
+]
 
+#extra(title: [Mahdoton ajatuskin!])[
 #grid(
   columns: (3fr, 1fr), gutter: 1em
 )[
-Alla on muutamia uusia ajatuksia, jotka ovat tieteen historiassa kohdanneet vastustusta.
+
+Alla on muutamia uusia ajatuksia tai hypoteeseja, jotka ovat tieteen historiassa kohdanneet vastustusta mutta lopulta kuitenkin osoittautuneet käänteentekeviksi.
 
 
 
 - *Ignaz Semmelweis* ehdotti vuonna 1847, että kuolleiden ruumiita käsitelleiden lääkärien kannattaa pestä kädet ennen kuin lääkärit avustivat synnytyksissä. Semmelweis ehdotti selitykseksi, että kuolleiden ruumiista siirtyy "kalmanhiukkasia" lääkärien käsien välityksellä.
 
-- *Alfred Wegener* ehdotti 1910-luvulla, että mantereet liikkuvat. Ajatusta pidettiin pitkään mahdottomana.
+- *Alfred Wegener* ehdotti 1910-luvulla, että mantereet liikkuvat vertailemalla eri mantereilta löytyneitä geologisia ja paleontologisia havaintoja. Ajatusta pidettiin pitkään mahdottomana.
 
 - *Charles Darwinin* evoluutioteoria (1859) sai monelta aamuteen menemään väärään kurkkuun, vaikka toisaalta teoria saavutti nopeasti tiedeyhteisöltä tukea.
 
@@ -379,7 +404,7 @@ Alla on muutamia uusia ajatuksia, jotka ovat tieteen historiassa kohdanneet vast
   //https://commons.wikimedia.org/wiki/File%3ADarwin_Tree_1837.png
 ]
 
-
+]
 
 
 
@@ -388,7 +413,7 @@ Alla on muutamia uusia ajatuksia, jotka ovat tieteen historiassa kohdanneet vast
 #pagebreak()
 == Kontrolloitu koejärjestely
 
-Tarkastellaan esimerkkinä ilmiötä nimeltä _heittoliike_. Esimerkkinä heittoliikkeestä on eräästä suositusta mobiilipelistä tuttu tilanne, kuva #fig_num(<angry_birds>).
+Tarkastellaan esimerkkinä ilmiötä nimeltä _heittoliike_. Esimerkkinä heittoliikkeestä on eräästä ikivanhasta mobiilipelistä tuttu tilanne, kuva #fig_num(<angry_birds>).
 
 #figure(
   image("../images/intro to physics/Angry birds.png", width: 70%), caption: [Linnun lentomatkan pituuteen vaikuttaa useita eri tekijöitä.]
@@ -673,7 +698,7 @@ SI-järjestelmän suureiden lisäksi on johdannaissuureita, jotka muodostetaan l
     frac(40 thin 000 "cal", 100 "g") = 400 thin "cal"/"g"
   $
 
-  Tulos siis kertoo, että Coca-Colassa on 40 kaloria energiaa (yhtä) grammaa kohti. Yksikkö luetaan ”kaloria grammaa kohti” tai arkikielisemmin ”kaloria per gramma”.
+  Tulos siis kertoo, että Coca-Colassa on 400 kaloria energiaa (yhtä) grammaa kohti. Yksikkö luetaan ”kaloria grammaa kohti” tai arkikielisemmin ”kaloria per gramma”.
 ]
 
 #numbered-example[

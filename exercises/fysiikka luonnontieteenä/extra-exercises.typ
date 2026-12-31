@@ -1,17 +1,20 @@
 #import "../../template.typ": *
 
 #pagebreak()
+#h2[Lisätehtäviä: Koordinaatisto]
+
+
 #enum([
   Alice tutki miten etanolin tilavuus (millilitroina) ja paino (grammoina) riippuvat toisistaan.
 
   Alla olevassa taulukossa on Alicen mittaustulokset. 
   
-  #enum_abc[
+  #enum_abc(space: true)[
     Piirrä alla oleva koordinaatisto *vihkoon*.
   ][
     Piirrä mittauspisteet koordinaatistoon
   ][
-    Sovita mittauspisteisiin suora.
+    Sovita mittauspisteisiin *suora*.
   ][
     Sovitettu suora on #l(5em), jonka avulla suureiden välistä riippuvuutta kuvataan.
   ]
@@ -55,7 +58,7 @@
 
   Alla olevassa taulukossa on Bobin mittaustulokset. 
 
-  #enum_abc[
+  #enum_abc(space: true)[
     Piirrä alla oleva koordinaatisto *vihkoon*.
   ][
     Piirrä mittauspisteet koordinaatistoon.

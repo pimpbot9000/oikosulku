@@ -312,7 +312,7 @@ Kun suureen tunnuksen eteen laitetaan symboli $Delta$, tällöin tarkoitetaan ky
 Esimerkiksi, jos tunnus $s$ tarkoittaa kappaleen _sijaintia_, tunnus $Delta s$ tarkoittaa _sijainnin muutosta._
 
 #figure(
-  image("../images/motion/uniform motion 2.png", width: 90%), caption: [Kuvassa 2 on leppäkertun sijainnit 2 sekunnin välein. Laskuesimerkissä #example-ref(<ladybug_velocity>) on laskettu leppäkertun nopeus aikavälillä 4...8 s.]
+  image("../images/motion/uniform motion 2.png", width: 75%), caption: [Kuvassa 2 on leppäkertun sijainnit 2 sekunnin välein. Laskuesimerkissä #example-ref(<ladybug_velocity>) on laskettu leppäkertun nopeus aikavälillä 4...8 s.]
 )<uniform_motion_2>
 
 Tarkastellaan laskuesimerkkinä kuvan #fig_num(<uniform_motion_2>) tilannetta.
@@ -350,6 +350,7 @@ Tarkastellaan vielä, miten nopeus tietyllä aikavälillä määritetään kuvaa
   columns: (1fr, 1fr), gutter: 3em, [
 
   #cplot(
+      ylabel-offset: (0.08, -0.07),
       xmin: 0, xmax: 6,
       ymin: 0, ymax: 16,
       xtick-step: 1,

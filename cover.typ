@@ -22,11 +22,7 @@
 
 #pagebreak()
 
-#align(center + horizon)[
-#figure(
-  image("electricity explained.png", width: 0%),
-)
-]
+
 
 #set text(size: 12pt)
 *Arviointi*

@@ -9,7 +9,7 @@
     
     Sähkövirran yksikkö on *ampeeri* (A).],
   ), (
-    q:[Mistä virtapiiri koostuu? Voidaanko virtapiiri rakentaa eri tavoin?],
+    q:[Mistä virtapiiri koostuu? Miten komponentteja voidaan kytkeä toisiinsa?],
     a: [Virtapiiri koostuu virtalähteestä, johtimista ja komponenteista. Komponentteja voidaan kytkeä sarjaan ja rinnan.]
   ),
   (
@@ -79,7 +79,7 @@
   Virtapiirin tulee olla *suljettu*, jotta sähkövirta voi kulkea: sähkövirta siis ”kiertää” virtapiirissä. Sähkövirta ei voi kulkea avoimessa virtapiirissä. 
   #colbreak()
   #figure(
-    image("circuit and schematic.png", width: 60%),
+    image("images/circuits/circuit and schematic.png", width: 60%),
     caption: [
       _Ylhäällä_: Yksinkertainen suljettu virtapiiri, jossa virtalähteenä on paristo. Sähkövirran kulkusuunta on pariston plusnavasta kohti miinusnapaa. _Alhaalla_: Sama virtapiiri esitetty kytkentäkaaviona käyttäen hyväksi piirikaaviosymboleita. 
     ],
@@ -114,7 +114,7 @@
     Kaikki tässä materiaalissa esitellyt kytkennät on muodostettu kytkemällä komponentteja sarjaan ja rinnan.
 
     #figure(
-    image("series and parallel 2.png", width: 35%),
+    image("images/circuits/series and parallel 2.png", width: 35%),
     caption: [
       Kaksi komponenttien peruskytkentätyyppiä: sarjaankytkentä ja rinnankytkentä. 
     ],) <series_and_parallel>
@@ -343,7 +343,7 @@ Tässä osiossa esitellään matemaattinen määritelmä resistanssille. Jotta m
       minor-grid-step: 1,
       axis-x-pos: "bottom",
       axis-y-pos: "left",
-      (fn: x => 2.0*x, stroke: blue + 1.5pt),
+      (fn: x => 2.0*x, stroke: rgb("#1372C2") + 1.5pt),
       width: 4.6,
       height: 4.5,
       xtick-step: 1,
@@ -371,7 +371,7 @@ Tässä osiossa esitellään matemaattinen määritelmä resistanssille. Jotta m
       minor-grid-step: 1,
       axis-x-pos: "bottom",
       axis-y-pos: "left",
-      (fn: x => 2.0*x, stroke: blue + 1.5pt),
+      (fn: x => 2.0*x, stroke: rgb("#1372C2") + 1.5pt),
       scatter(
         ((2, 4),),
         mark: "*",
@@ -443,7 +443,7 @@ Vastuksen jännitehäviön ja sen läpi kulkevan sähkövirran välistä riippuv
       ytick-step: 1,
       axis-x-pos: "bottom",
       axis-y-pos: "left",
-      (fn: x => 15*x, stroke: blue + 1.5pt),
+      (fn: x => 15*x, stroke: rgb("#1372C2") + 1.5pt),
       scatter(
         ((0, 0), (0.05,0.7), (0.08, 1.2),(0.12, 1.9), (0.18, 2.8), (0.22, 3.2),(0.25,3.8), (0.3, 4.4), (0.34, 5.2)),
         mark: "*",
@@ -452,13 +452,13 @@ Vastuksen jännitehäviön ja sen läpi kulkevan sähkövirran välistä riippuv
         mark-size: 0.15,
       ),
       
-      scatter(
+      /*scatter(
         ((0.2, 3),),
         mark: "*",
         mark-fill: black,
         mark-stroke: black,
         mark-size: 0.1,
-      ),
+      ),*/
       line-plot(
         ((0.2,0), (0.2, 3), (0, 3)), mark-size: 0, stroke: (paint: black, dash: "dashed")
       ),
@@ -552,7 +552,7 @@ On kuitenkin olemassa komponentteja, jotka noudattavat Ohmin lakia, mutta joiden
 Ohmin lakia voidaan siis soveltaa yksittäiseen komponenttiin, mutta myös koko virtapiiriin. Edellisessä tapauksessa $U$ on komponentin jännitehäviö, jälkimmäisessä tapauksessa $U$ on virtapiirin lähdejännite.
 
 #figure(
-    image("applying ohms law.png", width: 65%),
+    image("images/circuits/applying ohms law.png", width: 65%),
     caption: [
       Ohmin lakia voidaan soveltaa joko yksittäiseen komponenttiin tai koko virtapiiriin. 
     ],) <applying_ohms_law>
@@ -726,7 +726,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Esimerkkejä paristosysteemeistä ja niiden lähdejännitteistä.
   
   #figure(
-    image("battery system examples.png", width:80%),
+    image("images/circuits/battery system examples.png", width:80%),
   )
 
   Oikeanpuolimmaisen systeemin lähdejännite päätellään seuraavasti: käytännössä tämä vastaa kytkentää jossa, on kaksi 3 voltin paristoa kytkettynä rinnan. Näin ollen jännite on 3 volttia.

@@ -391,16 +391,20 @@
     )
   ],
   [
-    a) Ota selvää, kuinka monta bittiä (b = bit) yksi tavu (B = byte) on.
+    a) Ota selvää, kuinka monta bittiä (b = bit) yksi tavu (B = byte) on. #answer[8 bittiä]
 
-    b) Kuinka monta tavua on 32 bittiä?
+    b) Kuinka monta tavua on 32 bittiä? #answer[4 tavua]
 
-    c) Mitä tarkoittaa, jos internetyhteyden nopeus on 100 Mbs?
-  ],
-)
-#pagebreak()
+    c) Mitä tarkoittaa, jos internetyhteyden nopeus on 100 Mbs? #answer[Tiedonsiirtonopeus on 100 miljoonaa bittiä sekunnissa.]
 
-*Kuvaajan lukeminen*
+    \
+    
+    
+    //#pagebreak()
+  ],[
+
+
+
 
 Oheinen kuvaaja esittää miten skuutin jarrutusmatka riippuu sen nopeudesta. Vastaa kuvaajan perusteella kysymyksiin.
 #figure(
@@ -415,26 +419,77 @@ Oheinen kuvaaja esittää miten skuutin jarrutusmatka riippuu sen nopeudesta. Va
       axis-x-pos: "bottom",
       axis-y-pos: "left",
       (fn: x => 0.01*calc.pow(x,2), stroke: blue + 1.5pt),
-      width: 10,
-      height: 8
+      width: 9,
+      height: 7
       
     ), 
   )
 #enum_abc[
   Kuinka suuri on jarrutusmatka, jos skuutin alkunopeus on 10 km/h?
   \
-  \
+  #answer(optional: v(0.8em))[1 m]
   \
 ][
-  Kuinka suuri on jarrutusmatka, jos skuutin alkunopeus on 18 km/h?
+  Kuinka suuri on jarrutusmatka, jos skuutin alkunopeus on 19 km/h?
    \
-  \
+  #answer(optional: v(0.8em))[3,6 km/h]
   \
 ][
   Jos skuutin jarrutusmatka on 2 metriä, kuinka suuri oli skuutin nopeus ennen jarrutusta? 
-   \
   \
+  #answer(optional: v(0.8em))[14 km/h]
   \
 ][
-  Jos skuutin jarrutusmatka on 4,8 metriä, kuinka suuri oli skuutin nopeus ennen jarrutusta?
+  Jos skuutin jarrutusmatka on 4,4 metriä, kuinka suuri oli skuutin nopeus ennen jarrutusta?
+  \
+  \
+  \
 ]
+],[
+
+  #grid(
+  columns: (2fr, 1fr),
+  gutter: 1em,
+  [
+    Alice mittasi kuinka pitkä aika muffinivuoalla kuluu pudota tietyn pituinen matka.
+
+    Viereisesssä taulukossa on Alicen mittaustulokset.
+
+    #enum_abc(space: true, [
+      Tutki taulukon mittausdataa. Miten kuvailisit vuoan putoamisliikettä?
+    ],[
+      Piirrä mittaustulokset koordinaatistoon (vihkoon!)
+
+      Ohjeet:
+      
+      *Vaaka-akseli:* 1 metri = 4 ruutua
+      \
+      *Pystyakseli:* 1 sekunti = 5 ruutua.
+    ], [
+      Sovita mittauspisteisiin suora. 
+    ],  
+    [
+      Mitä kuvaajasta voidaan päätellä vuoan liikkeestä?
+    ],[
+      Laske vuoan keskinopeus (yksikkö: m/s) käyttämällä hyväksi sovitettua suoraa.
+    ])
+  ],
+  [
+    #v(3em)
+    #table(
+    columns: (auto, auto),
+    align: center,
+    table.header(
+      [Matka (m)], [Aika (s)],
+    ),
+    [0], [0],
+    [1], [0,8],
+    [2], [1,6],
+    [3], [2,5],
+    [4], [3,2],
+    [5], [4,2],
+)
+  ],
+)
+  
+])
