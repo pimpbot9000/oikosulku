@@ -240,7 +240,7 @@ Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voi
 
 ],[
   #figure(
-  image("../images/energy/pulley.png", width: 100%),
+  image("../images/energy/pulley.png", width: 90%),
 )<pulley>
 ])
 ]

@@ -45,8 +45,8 @@
 //#include "chapters/vuorovaikutus ja voima sanasto.typ"
 //#include "exercises/mechanics/exercises easy.typ"
 
-//#include "chapters/työ.typ"
-//#include "chapters/energia.typ"
+
+#include "chapters/energia.typ"
 #include "chapters/circuits.typ"
 //#include "chapters/power and energy.typ"
 //#include "appendix.typ"
