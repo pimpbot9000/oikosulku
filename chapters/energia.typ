@@ -139,36 +139,37 @@ Kun omena on puun oksassa, omenalla on potentiaalienergiaa suhteessa maanpinnan 
 Tilannetta voidaan kuvata *energiakaavion* avulla, joka kuvaa energian säilymistä ja muuttumista muodosta toiseen. Kuvassa #fig_num(<conservation_of_energy>) on esitetty omenan putoaminen energiakaaviona.
 
 #figure(
-  image("../images/energy/conservation of energy.png", width: 60%),
+  image("../images/energy/conservation of energy.png", width: 70%),
   caption: [Energiakaaviolla voidaan kuvata, miten energia muuttuu muodosta toiseen, mutta energian kokonaismäärä säilyy.]
 )<conservation_of_energy>
 
 Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
 
 #figure(
-  image("../images/energy/conservation of energy 2.png",width: 60%), caption: [Polttomoottoriin liittyvä energiakaavio. Kemiallinen energia tarkoittaa polttoaineeseen varastoitunutta energiaa, joka vapautuu polttoaineen palaessa.]
+  image("../images/energy/conservation of energy 2.png",width: 70%), caption: [Polttomoottoriin liittyvä energiakaavio. Kemiallinen energia tarkoittaa polttoaineeseen varastoitunutta energiaa, joka vapautuu polttoaineen palaessa.]
 )],[
   
     #v(1em)
     #figure(
-      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.]
+      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.],
+      gap: 1.5em,
     )
   
   ]
 )
-
+#v(1.5em)
 #extra(title: "Mitä kemiallinen energia on?")[
   #columns(2)[
-  Useimmiten potentiaalienergialla viitataan siihen, että kysymys on jonkin kappaleen potentiaalienergiasta maapallon painovoimakentässä. Mutta yhtä lailla esimerkiksi jännitettyyn jouseen on varastoitunut potentiaalienergiaa.
+  Usein potentiaalienergialla viitataan siihen, että kysymys on jonkin kappaleen potentiaalienergiasta maapallon painovoimakentässä. Mutta yhtä lailla esimerkiksi jännitettyyn jouseen on varastoitunut potentiaalienergiaa.
   
   Myös *kemiallinen energia on potentiaalienergiaa*. 
   
   Omenan tapauksessa potentiaalienergia on kytköksissä omenan ja maapallon väliseen gravitaatiovuorovaikutukseen. 
   Kemiallisen energian tapauksessa potentiaalienergia liittyy atomiydinten ja elektronien väliseen sähköiseen vuorovaikutukseen. 
   #colbreak()
-  Muistathan, että atomiytimien protoneilla on positiivinen sähkövaraus ja elektroneilla negatiivinen varaus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
+  Atomiytimien protoneilla on positiivinen  ja elektroneilla negatiivinen sähkövaraus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
   
-  Eksotermisissä#footnote[Eksoterminen reaktio on reaktio, jossa vapautuu energiaa.] kemiallisissa reaktioissa elektronien järjestäytyessä uudelleen niiden potentiaalienergia pienenee, jolloin vapautuva energia muuttuu atomien ja molekyylien liike-energiaksi eli lämpöenergiaksi. ]
+  Eksotermisissä#footnote[Eksoterminen reaktio on reaktio, jossa vapautuu energiaa.] kemiallisissa reaktioissa elektronien järjestäytyessä uudelleen niiden potentiaalienergia pienenee, jolloin vapautuva energia muuttuu rakenneosien liike-energiaksi eli lämpöenergiaksi. ]
 
 ]
 #pagebreak()
@@ -186,13 +187,14 @@ Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen ma
     Ensimmäinen ihmisen keksimä kone, joka muutti lämpöenergian liike-energiaksi, lienee *tykki* ja myöhemmin ampuma-ase.
 ]
 #colbreak()
-#v(1em)
+#v(1.5em)
 #important[
   *Työ* on prosessi, jossa energia siirtyy tai muuttuu muodosta toiseen, kun kappaleeseen vaikuttaa voima tietyn pituisen matkan.
 ]
 #v(0.5em)
 #figure(
-  image("../images/energy/bullet exploding.png", width: 100%), caption: [Ampuma-aseessa osa kemiallisen reaktion tuotteena syntyvästä lämpöenergiasta muuttuu liike-energiaksi prosessissa nimeltä *työ*. ]
+  image("../images/energy/bullet exploding.png", width: 100%), caption: [Ampuma-aseessa osa kemiallisen reaktion tuotteena syntyvästä lämpöenergiasta muuttuu liike-energiaksi prosessissa nimeltä *työ*. ],
+  gap: 1.2em
 )<bullet>
 ]
 
@@ -497,23 +499,28 @@ Mikäli olomuodonmuutos tapahtuu toiseen suuntaan, sitoutunut energia *vapautuu*
 Myös veden jäätyminen vapauttaa energiaa. Järvien ja merten jäätyessä vapautuu suuri määrä energiaa pitäen pakkasukon loitolla. Keväällä vaikutus menee päinvastoin: jään sulaminen sitoo valtavasti energiaa, mikä hidastaa rannikkoalueiden lämpenemistä.
 ]
 
-#columns(2)[
+
 == Haihtuminen
 
-Kiehuessaan vesi höyrystyy, mutta höyrystymistä tapahtuu myös kiehumispistettä alhaisemmissa lämpötiloissa. Tätä ilmiötä kutsutaan haihtumiseksi. Samoin kuin kiehuminen, myös haihtuminen sitoo energiaa. Siksi haihtuva neste jäähtyy.
+#columns(1)[Kiehuessaan vesi höyrystyy, mutta höyrystymistä tapahtuu myös kiehumispistettä alhaisemmissa lämpötiloissa. Tätä ilmiötä kutsutaan haihtumiseksi. Samoin kuin kiehuminen, myös haihtuminen sitoo energiaa. Siksi haihtuva neste jäähtyy.
 
 Hikoilu on elimistön tapa jäähdyttää elimistöä. Iholta haihtuva hiki, joka on pääosin vettä, jäähtyy, jolloin lämpöenergiaa siirtyy ihosta veteen.
 
 Ilmiön huomaa erityisesti käytettäessä käsiendesinfiointiaineita. Desinfiointiaineissa oleva alkoholi haihtuu huomattavasti nopeammin kuin vesi. Tästä syystä desinfiointiaineet tuntuvat viileältä iholla.
-#colbreak()
+]
+
+#v(1em)
 == Energian määrä olomuodonmuutoksissa
+
+Kun aine sulaa tai höyrystyy, tarvitaan tietty määrä energiaa yhtä ainekilogrammaa kohti. Tätä energian määrää kuvataan suureilla sulamislämpöä ja höyrystymislämpö.
 
 #important[*Ominaissulamislämpö* tarkoittaa sitä energiamäärää, joka tarvitaan (tarkemmin sitoutuu), kun yksi kilogramma ainetta sulaa.]
 
 Esimerkiksi veden ominaissulamislämpö on n. 330 kJ/kg. Jään sulaessa siis sitoutuu 330 kilojoulea energiaa, kun 1 kilogramma jäätä sulaa.
 
 #important[*Ominaishöyrystymislämpö* tarkoittaa sitä energiamäärää, joka sitoutuu, kun yksi kilogramma ainetta höyrystyy.]
-]
+
+#v(1em)
 == Lämmön siirtyminen
 
 #grid(
@@ -533,6 +540,8 @@ Lämpöenergia voi siirtyä kolmella eri tavalla.
   
 ]
 
+#pagebreak()
+
 == Lämmönsiirtymisnopeus
 
 Aiemmin ilmeni, että lämpöenergia siirtyy kolmella tavalla: johtumalla, säteilemällä ja konvektion välityksellä. Lämpöenergian siirtymistavan lisäksi tärkeää on usein myös lämmön siirtymisnopeus.
@@ -545,8 +554,6 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
 - Kosketuspinta-ala
 - Aineen tai aineiden lämmönjohtokyky
 ]
-#pagebreak()
-
 
 
 #grid(
@@ -572,15 +579,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
 
   Eri aineilla on erilainen kyky johtaa lämpöä. Metalleilla on hyvä *lämmönjohtokyky*, kun taas esimerkiksi puu ja muovi johtavat huonosti lämpöä. Tästä syystä edellä mainitut jäähdytyssiilet valmistetaan metallista. Saunakauhan kahva puolestaan valmistetaan yleensä puusta, jotta lämpö ei johtuisi helposti käteen.
 
-  Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaalista, jonka sisään jää paljon ilmaa. Koska ilma johtaa lämpöä huonosti, lämpö siirtyy hitaasti kehosta ympäristöön. Eläinten karvapeite toimii samalla periaatteella kuin toppatakki: karvojen väliin jäävä ilma eristää tehokkaasti lämpöä.
   
-  #extra(title: "Ihmisen lämpöaisti ei aisti lämpötilaa")[
-  
-    Ihmisen lämpöaisti ei aisti varsinaisesti lämpötilaa vaan sitä, kuinka nopeasti lämpöä siirtyy ihon ja ympäristön välillä.
-
-    Jos kosketat huoneenlämpöistä metallikappaletta, se tuntuu kylmemmältä kuin huoneenlämpöinen puukappale, vaikka niiden lämpötilat ovat yhtä suuret. Metallilla on parempi lämmönjohtokyky kuin puulla, joten ihosta siirtyy nopeammin lämpöenergiaa metallikappaleeseen kuin puukappaleeseen.
-    
-  ]
   
 ][
 
@@ -605,14 +604,23 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
         
       ), caption: [Kuvaaja, joka esittää kuuman kahvin jäähtymistä huoneenlämpötilassa.]
   )<coffee_mug_cools>
-
+  #v(2em)
   #figure(
-    image("../images/energy/heat sink.png", width: 80%), caption: [Jäähdytyssiilen suuri pinta-ala parantaa lämmön siirtymistä ympäristöön.]
+    image("../images/energy/heat sink.png", width: 80%), caption: [Jäähdytyssiilen suuri pinta-ala parantaa lämmön siirtymistä ympäristöön.],
+    gap: 1.5em
   )<heat_sink>
 ]
 
+Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaalista, jonka sisään jää paljon ilmaa. Koska ilma johtaa lämpöä huonosti, lämpö siirtyy hitaasti kehosta ympäristöön. Eläinten karvapeite toimii samalla periaatteella kuin toppatakki: karvojen väliin jäävä ilma eristää tehokkaasti lämpöä.
 #pagebreak()
+  #extra(title: "Ihmisen lämpöaisti ei aisti lämpötilaa")[
+  
+    Ihmisen lämpöaisti ei aisti varsinaisesti lämpötilaa vaan sitä, kuinka nopeasti lämpöä siirtyy ihon ja ympäristön välillä.
 
+    Jos kosketat huoneenlämpöistä metallikappaletta, se tuntuu kylmemmältä kuin huoneenlämpöinen puukappale, vaikka niiden lämpötilat ovat yhtä suuret. Metallilla on parempi lämmönjohtokyky kuin puulla, joten ihosta siirtyy nopeammin lämpöenergiaa metallikappaleeseen kuin puukappaleeseen.
+    
+  ]
+#v(2em)
 == Lämpölaajeneminen
 #grid(
   columns: (1.2fr, 1fr), gutter: 2em
