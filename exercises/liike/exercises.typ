@@ -14,7 +14,7 @@
 
 
 #enum()[
-  Yhdistä termi ja selitys
+  Yhdistä termi ja selitys.
   
   #answer(optional: answer-line())[*H*] SI-järjestelmä
   
@@ -65,14 +65,14 @@
 
   ]
 ][
-  Hieman yksikkömuunnoksia. Muunna yksiköt *perusyksikköön*.
+  Hieman yksikkömuunnoksia. Muunna suureiden arvot yksiköihin, joissa *ei ole etuliitettä*.
 
   #enum_abc[
-    1,5 km = #answer[1 500 km]
+    1,5 km = #answer[1 500 m]
   ][
     12 cm = #answer[0,12 m]
   ][
-    4 kV =  #answer[4000 V]
+    4 kV =  #answer[4 000 V]
   ][
     8 GW = #answer[8 000 000 000 W]
   ][
@@ -109,7 +109,7 @@
     $t = 9 "s"$
 
     $
-      v = s/t = frac("50 cm", "9 s") = 5.55... thin "m"/"s" approx 5.6 thin "m"/"s"
+      v = s/t = frac("50 cm", "9 s") = 5.55... thin "cm"/"s" approx 5.6 thin "cm"/"s"
     $
   ]
   ],
@@ -168,7 +168,7 @@
 
   [Auto ajaa ensimmäiset 2 tuntia nopeudella 80 km/h ja seuraavat 3 tuntia nopeudella 100 km/h. Laske auton keskinopeus koko matkalla.
 
-  *Vinkki!* Laske auton kulkema kokonaismatka ja jaa se kokonaisajalla. Voit olla käyttämättä suureiden tunnuksia, pelkät laskulausekkeet riittää.
+  *Vinkki!* Laske auton kulkema kokonaismatka ja jaa se kokonaisajalla. Voit olla käyttämättä suureiden tunnuksia. Pelkät laskulausekkeet riittävät.
   #answer[$
     frac("2 h" dot  "80 km/h" + "3 h" dot  "100 km/h","2 h" + "3 h") = frac("160 km" + "300 km", "5 h") = frac("460 km", "5 h") = 92 med frac("km", "h")
   $]],
@@ -198,7 +198,7 @@
 
     #align(center)[#image("two ladybugs race.png", width: 80%)]
     #grid(columns: (1fr, 1.5fr), gutter: 1em)[
-      Kuinka kauan kestää, että musta leppäkerttu saavuttaa punaisen leppäkertun ja kuinka pitkän matkan musta leppäkerttu tällöin on juossut? Tehtävän voi ratkaista kahdella tavalla.
+      Kuinka kauan kestää, että musta leppäkerttu saavuttaa punaisen leppäkertun, ja kuinka pitkän matkan musta leppäkerttu tällöin on juossut? Tehtävän voi ratkaista kahdella tavalla.
 
       #enum_abc[
       Ratkaise tehtävä piirtämällä leppäkerttujen liikettä esittävät kuvaajat viereiseen koordinaatistoon.
@@ -231,7 +231,7 @@
     a) Kuinka kauan kuluu, että junat kohtaavat?
     
     #answer[
-      Olkoon $t$ aika, joka kuluu siihen että junat kohtaavat. Junien nopeudet ovat $v_("A")$ ja $v_("B")$.
+      Olkoon $t$ aika, joka kuluu siihen, että junat kohtaavat. Junien nopeudet ovat $v_("A")$ ja $v_("B")$.
 
       Junan A kulkema matka ajan $t$ kuluttua: $s_("A") = v_("A") dot t $
       
@@ -246,7 +246,7 @@
 
     
   ],[
-    Jos kappaleen nopeus on $v$ ja kappaleen sijainti ajanhetkellä 0 on $s_0$, muodosta lauseke kappaleen sijainnille $$ ajanhetkellä $t$.
+    Jos kappaleen nopeus on $v$ ja kappaleen sijainti ajanhetkellä 0 on $s_0$, muodosta lauseke kappaleen sijainnille $s$ ajanhetkellä $t$.
     #answer[
       $
         s = s_0 + v dot t
@@ -281,7 +281,7 @@
       
     )
   ],[
-    Totea, että saat saman tuloksen nopeudelle valitsemalla kaksi eri pistettä suoralta, joiden avulla lasket nopeudet.
+    Totea, että saat nopeudelle saman tuloksen valitsemalla suoralta eri pistepareja.
 
     #cplot(
       xmin: 0, xmax: 6,
@@ -302,7 +302,7 @@
     )
     \
     ], [
-      Alice ja Bob tutkivat miten pitkä aika radio-ohjattavalla autolla kuluu eri pituisiin matkoihin.
+      Alice ja Bob tutkivat, miten pitkä aika radio-ohjattavalla autolla kuluu eri pituisiin matkoihin.
 
       #enum_abc[Piirrä pisteet koordinaatistoon ja sovita pisteisiin origon kautta kulkeva suora.][
         Määritä sovitetun suoran avulla radio-ohjattavan auton nopeus.
@@ -390,7 +390,7 @@
 ],
 )
 
-#h2[Nopeuden määritys kuvaajasta - yleinen tapaus]
+#h2[Nopeuden määritys kuvaajasta – yleinen tapaus]
 #enum([
   Määritä kuvaajista kappaleiden nopeudet. Voit tehdä tehtävät monisteeseen.
   #columns(2)[
@@ -456,10 +456,10 @@
   #answer[
     $Delta t = 20 "s" - 10 "s" = 10 "s"$
     
-    $Delta s = 70 "m" - 45 "m" = 35 "m"$
+    $Delta s = 70 "m" - 45 "m" = 25 "m"$
 
     $
-      v = frac(Delta s, Delta t) = frac(35 "m", 10 "s" ) = 3.5 thin "m"/"s"
+      v = frac(Delta s, Delta t) = frac(25 "m", 10 "s") = 2.5 thin "m"/"s"
     $
   ]
   #colbreak()
@@ -484,11 +484,12 @@
     #answer[
       $Delta t = 6 "s" - 2 "s" = 4 "s"$
       
-      $Delta s = 22 "m" - 14 "m" = 8 "m"$
+      $Delta s = 14 "m" - 22 "m" = -8 "m"$
   
       $
-        v = frac(Delta s, Delta t) = frac(8 "m", 4 "s" ) = 2 thin "m"/"s"
+        v = frac(Delta s, Delta t) = frac(-8 "m", 4 "s") = -2 thin "m"/"s"
       $
+      Nopeuden suuruus on 2 m/s.
     ]
   
 ]
@@ -497,20 +498,20 @@
 \
 \
 ],[
-  Autoilija lähti ajamaan Helsingistä kohti Tamperetta. Klo 11.30 auto oli 80 km päässä Helsingistä. Klo 11.45 auto oli 100 km päässä Helsingistä. Laske auton nopeus tällä aikavälillä yksikössä km/h.
+  Autoilija lähti ajamaan Helsingistä kohti Tamperetta. Klo 11.30 auto oli 80 km:n päässä Helsingistä. Klo 11.45 auto oli 100 km:n päässä Helsingistä. Laske auton nopeus tällä aikavälillä yksikössä km/h.
 
   #answer[
     $Delta s = 100 "km" - 80 "km" = 20 "km"$
 
-    $Delta t = 15 "min" = 0.25 "h"$ (Huomaa, että 15 min on vartti eli neljäsosatunti)
+    $Delta t = 15 "min" = 0.25 "h"$ (Huomaa, että 15 min on vartti eli neljäsosa tunnista.)
 
     $
-      v = frac(Delta s, Delta t) = frac(20 "km", 0.25 "h") = 120 thin "km"/"h"
+      v = frac(Delta s, Delta t) = frac(20 "km", 0.25 "h") = 80 thin "km"/"h"
     $
   ]
 
   ],[
-  Juna lähti Helsingistä kohti Turkua. 20 minuutin kuluttua juna oli 30 km päässä Helsingistä. 50 minuutin kuluttua lähdöstä juna oli 90 km päässä Helsingistä. Laske junan nopeus tällä aikavälillä yksikössä km/h.
+  Juna lähti Helsingistä kohti Turkua. 20 minuutin kuluttua juna oli 30 km:n päässä Helsingistä. 50 minuutin kuluttua lähdöstä juna oli 90 km:n päässä Helsingistä. Laske junan nopeus tällä aikavälillä yksikössä km/h.
 
   #answer[
     $Delta s = 90 "km" - 30 "km" = 60 "km"$
@@ -526,11 +527,11 @@
 
 #pagebreak()
 
-#enum(start: 5, [Oheisessa kuvassa on esitetty miten Zolt-taksilla tehdyn matkan hinta riippuu kuljetusta matkasta.
+#enum(start: 5, [Oheisessa kuvassa on esitetty, miten Zolt-taksilla tehdyn matkan hinta riippuu kuljetusta matkasta.
 
 #enum_abc([Kuinka suuri on aloitusmaksu?], [
 
-  Määritä kilometrihinta (yksikkö: €/km). Ei tarvitse käyttää suureiden tunnuksia, pelkkä laskulauseke ja kuvaajaan piirretty apukolmio riittää.])
+  Määritä kilometrihinta (yksikkö: €/km). Ei tarvitse käyttää suureiden tunnuksia. Pelkkä laskulauseke ja kuvaajaan piirretty apukolmio riittävät.])
    #cplot(
             xmin: 0, xmax: 9,
             ymin: 0, ymax: 18,
@@ -554,9 +555,9 @@
 
   *Vinkki!* Katso esimerkistä #example-ref(optional: "1.11",<using_symbols>) mallia suureiden tunnusten käytöstä (sivu #pageref(optional: 10, <using_symbols_page>)).
   
-], [ Tutkittiin, miten vedenkeittimessä olevan veden lämpötila muuttui, kun vedenkeitin laitettiin päälle. Ensimmäisen 20 sekunnin aikana veden lämpötila kasvaa tasaisesti. 
+], [ Tutkittiin, miten vedenkeittimessä olevan veden lämpötila muuttui, kun vedenkeitin laitettiin päälle. Ensimmäisen 20 sekunnin aikana veden lämpötila kasvoi tasaisesti.
 
-#enum_abc[Määritä lämpenemisnopeus ($degree"C/s"$) ensimmäisen 20 sekunnin aikana.][Määritä keskimääräinen lämpenemisnopeus aikavälillä 20... 50 s.]
+#enum_abc[Määritä lämpenemisnopeus ($degree"C/s"$) ensimmäisen 20 sekunnin aikana.][Määritä keskimääräinen lämpenemisnopeus aikavälillä 20–50 s.]
 
 Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötila ja $t$ = aika.
 
@@ -585,16 +586,16 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
 #h2[Kiihtyvä liike ja kiihtyvyys]
 
 #enum([
-  Mikä on kiihtyvyyden suureen tunnus?],
-  [Kiihtyvyyden SI-järjestelmän yksikkö on $frac("m/s", "s")$ . Mikä on toinen tapa kirjoittaa tämä yksikkö?],
+  Mikä on kiihtyvyyden tunnus?],
+  [Kiihtyvyyden SI-järjestelmän yksikkö on $frac("m/s", "s")$. Mikä on toinen tapa kirjoittaa tämä yksikkö?],
   [
-    Jos putoavan omenan liike on tasaisesti kiihtyvää ja kappaleen kiihtyvyys on $10 thin frac("m", " s"^2 )$, päättele kuinka suuri nopeus omenalla on, kun se on pudonnut 8 sekuntia. 
+    Jos putoavan omenan liike on tasaisesti kiihtyvää ja kappaleen kiihtyvyys on $10 thin frac("m", "s"^2)$, päättele, kuinka suuri nopeus omenalla on, kun se on pudonnut 8 sekuntia.
   ],
   [
     Kappale lähtee paikoiltaan liikkeelle. Alla on kappaleen liikettä esittävä kuvaaja aika-matka–koordinaatistossa. 
     
-    #enum_abc[Kuvaile kappaleen liikettä aikaväleillä 0…4 s ja 4 … 8 s.][
-      Määritä kappaleen nopeus välillä 4 ... 8 s.
+    #enum_abc[Kuvaile kappaleen liikettä aikaväleillä 0–4 s ja 4–8 s.][
+      Määritä kappaleen nopeus välillä 4–8 s.
     ]
 
     #cplot(
@@ -654,7 +655,7 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
     )
     \
   ],[
-    Audin nopeus on 15 m/s. Audi-kuski näkee edessään köyh.... hidastelevan Ford Fiestan ja Audi-kuski painaa tallan pohjaan ohittaakseen Fiestan. 2,5 sekunnin kuluttua Audin nopeus on 25  m/s. Laske Audin kiihtyvyys.
+    Audin nopeus on 15 m/s. Audi-kuski näkee edessään köyh… hidastelevan Ford Fiestan ja Audi-kuski painaa tallan pohjaan ohittaakseen Fiestan. 2,5 sekunnin kuluttua Audin nopeus on 25 m/s. Laske Audin kiihtyvyys.
   ],[
     Putoavan omenan nopeus 2,0 sekunnin kuluttua putoamisen alkamishetkestä on 20 m/s. 5,0 sekunnin kuluttua nopeus on 49 m/s.
 
@@ -663,13 +664,16 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
     Auton nopeus on 100 km/h (noin 28 m/s) ja auto törmää kallioleikkaukseen. Törmäys kestää 120 ms. Laske auton kiihtyvyys yksikössä m/s#super[2].
 
     #answer[
-      $Delta v = 28 thin "m"/"s" - 0 thin "m"/"s" = 28 thin "m"/"s"$
+      Oletetaan, että auto pysähtyy törmäyksessä, ja valitaan alkuperäinen liikesuunta positiiviseksi.
+
+      $Delta v = 0 thin "m"/"s" - 28 thin "m"/"s" = -28 thin "m"/"s"$
       
       $Delta t = 120 "ms" = 0.120 "s"$
     
       $
-        a = frac(Delta v, Delta t) = frac(28 thin "m"/"s", 0.120 "s") = 233.33 ... "m"/"s" approx 230 thin "m"/"s"^2 
+        a = frac(Delta v, Delta t) = frac(-28 thin "m"/"s", 0.120 "s") = -233.33... thin "m"/"s"^2 approx -230 thin "m"/"s"^2
       $
+      Kiihtyvyyden suuruus on noin 230 m/s#super[2].
     ]
   ],[
     #grid(columns: (1fr, 1fr), gutter: 1em, [
@@ -681,7 +685,7 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
         \
         
         ],
-        [Kuinka suuri oli kappaleen nopeus on ajanhetkellä 0?
+        [Kuinka suuri kappaleen nopeus oli ajanhetkellä 0?
           
         \
           
@@ -715,27 +719,27 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
 
     #grid(columns: (1fr, 1fr), gutter: 1em )[
       #enum_abc[
-        Määritä keskikiihtyvyys välillä 1...7 s
+        Määritä keskikiihtyvyys välillä 1–7 s.
         
         \
         \
         \
         
       ][
-        Määritä kiihtyvyys välillä 3..5 s
+        Määritä kiihtyvyys välillä 3–5 s.
         
         \
         \
         \
         
       ][
-        Millaista bussin liike vaikuttaa olevan aikavälillä 3...5 s?
+        Millaista bussin liike vaikuttaa olevan aikavälillä 3–5 s?
 
     
         \
 
       ][
-        Pohdi miksi bussikuskin pitää höllätä jarrupoljinta jarrutuksen lopussa?
+        Pohdi, miksi bussikuskin pitää höllätä jarrupoljinta jarrutuksen lopussa.
         
         \
       ]
@@ -776,11 +780,11 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
     )[
       Tutkittiin radio-ohjattavan auton liikettä ultraäänianturin avulla.
       #enum_abc[
-        Kuvaile kappaleen liikettä aikaväleillä 0...2 s, 2...4 s ja 4...9 s.
+        Kuvaile kappaleen liikettä aikaväleillä 0–2 s, 2–4 s ja 4–9 s.
       ][
-        Määritä nopeus aikavälillä 4...9 s.
+        Määritä nopeus aikavälillä 4–9 s.
       ][
-        Piirrä kuvaaja, joka esittää kappaleen liikettä *aika-nopeus*–koordinaatistossa. Oletetaan että aikavälillä 2...4 s kappaleen liike on tasaisesti kiihtyvää.
+        Piirrä kuvaaja, joka esittää kappaleen liikettä *aika-nopeus*–koordinaatistossa. Oletetaan, että aikavälillä 2–4 s kappaleen liike on tasaisesti kiihtyvää.
       ]
     ][
     #cplot(
