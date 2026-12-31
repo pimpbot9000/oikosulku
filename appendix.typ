@@ -48,5 +48,5 @@ _Muista lisäksi paristojen ja vastusten sarjaan- ja rinnankytkennät!_
 
 * Piirikaaviosymbolit*
 #figure(
-  image("symbols.png", width: 80%), 
+  image("images/circuits/symbols.png", width: 80%),
 )
