@@ -776,7 +776,7 @@ _Aika-matka_-koordinaatiston kuvaajasta ei voida ainakaan silmämääräisesti n
 == Esimerkkejä suureen kasvunopeuden määrittämisestä
 
 #numbered-example(title: "Lämpenemisnopeus", label: <using_symbols>, extra: true)[
-  Tutkittiin vedenkeittimessä olevan veden lämpötilan muuttumista. Ajanhetkellä 10 s vedenkeitin kytkettiin päälle. Lasketaan veden keskimääräinen lämpenemisnopeus aikavälillä 0 ... 100 $degree$C.
+  Tutkittiin vedenkeittimessä olevan veden lämpötilan muuttumista. Ajanhetkellä 10 s vedenkeitin kytkettiin päälle. Lasketaan veden keskimääräinen lämpenemisnopeus aikavälillä 10 ... 60 s.
 
   #v(0.8em)
   
@@ -831,7 +831,7 @@ _Aika-matka_-koordinaatiston kuvaajasta ei voida ainakaan silmämääräisesti n
 ]
 #v(1em)
 #numbered-example(title: "Mäyriksen kasvunopeus",extra: true)[
-  Mäyräkoiran painoi 1 kuukauden vanhana 600 g. Puolen vuoden ikäisenä mäyräkoira painoi 2,5 kg. Lasketaan mäyräkoiran keskimääräinen kasvunopeus tällä aikavälillä.
+  Mäyräkoiran painoi 1 kuukauden ikäisenä 600 g. Puolen vuoden ikäisenä mäyräkoira painoi 2,5 kg. Lasketaan mäyräkoiran keskimääräinen kasvunopeus tällä aikavälillä yksikössä grammaa per kuukausi.
 
   Merkitään kasvunopeutta tunnuksella $g$ (*growth* rate), painoa tunnuksellla $m$ ja aikaa tunnuksella $t$.
 

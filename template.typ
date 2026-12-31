@@ -299,7 +299,7 @@
   ..args,
 )
 
-#let enum_abc(space: false, ..items) = enum(
+#let enum_abc(space: true, ..items) = enum(
   numbering: "a)",
   spacing: if space { 1em } else { auto },
   ..items,

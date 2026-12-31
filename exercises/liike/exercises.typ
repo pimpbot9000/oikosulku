@@ -65,7 +65,7 @@
 
   ]
 ][
-  Hieman yksikkömuunnoksia. Muunna suureiden arvot yksiköihin, joissa *ei ole etuliitettä*.
+  Hieman yksikkömuunnoksia. Muunna suureiden arvot perusyksikköön.
 
   #enum_abc[
     1,5 km = #answer[1 500 m]
@@ -549,15 +549,17 @@
           )
 
 ], [
+
+  *Vinkki!* Katso tehtävään mallia esimerkistä #example-ref(optional: "1.11",<using_symbols>) (sivu #pageref(optional: 10, <using_symbols_page>))
+  
   Kissanpennun syntymäpaino oli 100 grammaa. Kahdeksan viikon ikäisenä se painoi 900 grammaa. Laske kissanpennun keskimääräinen kasvunopeus yksikössä g/vko.
 
   Käytä seuraavia suureiden tunnuksia: $g$ = kasvunopeus (engl. _growth rate_), $m$ = kissanpennun massa ja $t$ = aika.
 
-  *Vinkki!* Katso esimerkistä #example-ref(optional: "1.11",<using_symbols>) mallia suureiden tunnusten käytöstä (sivu #pageref(optional: 10, <using_symbols_page>)).
   
 ], [ Tutkittiin, miten vedenkeittimessä olevan veden lämpötila muuttui, kun vedenkeitin laitettiin päälle. Ensimmäisen 20 sekunnin aikana veden lämpötila kasvoi tasaisesti.
 
-#enum_abc[Määritä lämpenemisnopeus ($degree"C/s"$) ensimmäisen 20 sekunnin aikana.][Määritä keskimääräinen lämpenemisnopeus aikavälillä 20–50 s.]
+#enum_abc(space: true)[Määritä lämpenemisnopeus ($degree"C/s"$) ensimmäisen 20 sekunnin aikana.][Määritä keskimääräinen lämpenemisnopeus aikavälillä 20–50 s.]
 
 Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötila ja $t$ = aika.
 
@@ -682,7 +684,6 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
         [Millaista on kappaleen liike kuvaajan perusteella? 
         
         \ 
-        \
         
         ],
         [Kuinka suuri kappaleen nopeus oli ajanhetkellä 0?
@@ -723,19 +724,13 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
         
         \
         \
-        \
         
-      ][
-        Määritä kiihtyvyys välillä 3–5 s.
-        
-        \
-        \
-        \
         
       ][
         Millaista bussin liike vaikuttaa olevan aikavälillä 3–5 s?
 
     
+        \
         \
 
       ][
@@ -757,7 +752,7 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
             axis-x-pos: "bottom",
             axis-y-pos: "left",
             width: 6.5,
-            height: 6,
+            height: 5.5,
             (fn:
               t => {
                 if t <= 1 {
@@ -779,7 +774,7 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
       columns: (1fr, 1fr), gutter: 1em
     )[
       Tutkittiin radio-ohjattavan auton liikettä ultraäänianturin avulla.
-      #enum_abc[
+      #enum_abc(space: true)[
         Kuvaile kappaleen liikettä aikaväleillä 0–2 s, 2–4 s ja 4–9 s.
       ][
         Määritä nopeus aikavälillä 4–9 s.
