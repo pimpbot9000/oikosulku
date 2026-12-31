@@ -1,14 +1,17 @@
 #import "@preview/wrap-it:0.1.1"
 #import "@preview/simple-plot:1.0.0": plot, scatter, line-plot
 
-#let save_taxpayer_money = true
-#let show-answers = false
+// Shared settings for the chapters and exercises included by main.typ.
+#let book-settings = state("oikosulku-settings", (
+  save_taxpayer_money: true,
+  show_answers: false,
+))
 #let cols = 2
-#let example_bg_color = if save_taxpayer_money { rgb("#fff") } else { rgb("#fcfeff") } 
+#let example_bg_color() = if book-settings.get().save_taxpayer_money { rgb("#fff") } else { rgb("#fcfeff") }
 
 #let example_border_color = rgb("#4a90e2")
 #let extra_border_color = rgb("#9bc4a6")
-#let extra_color = if save_taxpayer_money { rgb("#f0faf3") } else {rgb("#d5f0dc")}
+#let extra_color() = if book-settings.get().save_taxpayer_money { rgb("#f0faf3") } else {rgb("#d5f0dc")}
 /*
 #eef7ff – alkuperäinen
 #f4faff – hieman vaaleampi
@@ -17,7 +20,7 @@
 */
 #let example-counter = counter("example")
 
-#let oikosulku(body) = {
+#let oikosulku(body, save_taxpayer_money: true, show_answers: false) = {
     
   set page(
     paper: "a4",
@@ -149,6 +152,10 @@
   
     equation
   }
+  book-settings.update((
+    save_taxpayer_money: save_taxpayer_money,
+    show_answers: show_answers,
+  ))
   body
 }
 
@@ -166,29 +173,31 @@
 #let fig_num(label) = ref(label, supplement: [])
 
 #let important_border_color = rgb("#4a90e2")
-#let important-bg-color = if save_taxpayer_money {rgb("#fcfeff")} else {rgb("#EAF0F9")}
+#let important-bg-color() = if book-settings.get().save_taxpayer_money {rgb("#fcfeff")} else {rgb("#EAF0F9")}
 
-#let important = block.with(
-  fill: important-bg-color,
-  stroke: (
-    left: 0.5pt + rgb("#5BA9B8"),
-    right: 1pt + rgb("#5BA9B8"),
-    top: 0.5pt + rgb("#5BA9B8"),
-    bottom: 1.5pt + rgb("#5BA9B8")
-  ),
-  radius: 1pt,
-  inset: 10pt,
-  width: 100%,
-  //above: 1.5em,
-  //below: 1.5em,
-)
+#let important(..args) = context {
+  block.with(
+    fill: important-bg-color(),
+    stroke: (
+      left: 0.5pt + rgb("#5BA9B8"),
+      right: 1pt + rgb("#5BA9B8"),
+      top: 0.5pt + rgb("#5BA9B8"),
+      bottom: 1.5pt + rgb("#5BA9B8")
+    ),
+    radius: 1pt,
+    inset: 10pt,
+    width: 100%,
+    //above: 1.5em,
+    //below: 1.5em,
+  )(..args)
+}
 
 
-#let extra(title: none, body) = {
+#let extra(title: none, body) = context {
   set text(size:9.5pt)
 
   block(
-    fill: extra_color,
+    fill: extra_color(),
     stroke: (
       left: 0.5pt + extra_border_color,
       right: 1pt + extra_border_color,
@@ -205,7 +214,7 @@
 }
 
 
-#let numbered-example(title: "", label: none, extra: false, body) = {
+#let numbered-example(title: "", label: none, extra: false, body) = context {
   example-counter.step()
 
 
@@ -213,7 +222,7 @@
   align(center)[
     #box(width: 100%)[
       #block(
-        fill: if extra { extra_color } else { example_bg_color },
+        fill: if extra { extra_color() } else { example_bg_color() },
         stroke: (
           left: 0.5pt + example_border_color,
           right: 1pt + example_border_color,
@@ -304,12 +313,13 @@
 
 
 #let answer(optional: none, body) = context {
-  if show-answers { 
+  if book-settings.get().show_answers {
     text(fill: red)[#body]
   } else {optional}
 }
 
-#let a(default, answer) = if show-answers { 
+// Evaluate inside context when selecting non-content values, such as plot colors.
+#let a(default, answer) = if book-settings.get().show_answers {
     answer
   } else {default}
 

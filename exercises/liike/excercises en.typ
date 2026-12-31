@@ -132,7 +132,7 @@
       ][Try to solve the problem using an equation!]
     
     ][
-    #cplot(
+    #context cplot(
       xmin: 0, xmax: 5,
       ymin: 0, ymax: 17,
       xtick-step: 1,
@@ -252,7 +252,7 @@
             ],
         [
       
-          #cplot(
+          #context cplot(
             xmin: 0, xmax: 5,
             ymin: 0, ymax: 6,
             xtick-step: 1,
@@ -280,7 +280,7 @@
 #enum([
   The figure shows the positions of the ladybirds at time 0. The black ladybird moves to the right at 4 cm/s and the red ladybird moves to the left at 2 cm/s. a) Draw graphs representing their motion in the coordinate system below. b) At what position on the ruler do the ladybirds meet?
   #align(center)[#image("two ladybugs.png",width: 80%)]
-  #align(center)[#cplot(
+  #align(center)[#context cplot(
             xmin: 0, xmax: 5,
             ymin: 0, ymax: 20,
             ytick-step: 2,
