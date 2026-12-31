@@ -638,7 +638,7 @@ Newtonin mekaniikassa esiintyy usein tärkeä tapaus, jolloin kappaleeseen vaiku
 
 
 #v(1em)
-#extra[
+#extra(title: "Vektorien summa")[
   Miten määritetään kokonaisvoima tilanteessa, jossa voimat sojottavat sattumanvaraisiin suuntiin?
 
   Voima on *vektorisuure*, eli voimalla on suuruus ja suunta. Yksittäisten voimavektoreiden muodostama kokonaisvoima eli vektoreiden summa voidaan määrittää seuraavasti: Asetellaan nuolet peräkkäin ja kokonaisvoima on vektori, jonka alkupiste on ensimmäisen nuolen alkupiste ja vektorin kärki jälkimmäisen (tai viimeisen) nuolen kärki.
@@ -706,7 +706,7 @@ Tarkastellaan vielä mikä yhteys Newtonin laeilla on liikkeen eri kategorioihin
 #grid(
   columns: (1.6fr, 1fr), gutter: 1em
 )[
-Newtonin 1. lain toinen nimi on *jatkavuuden laki*. Newtonin 1. laki pohjimmiltaan kuvaa sitä, että kappaleiden ”luontainen pyrkimys” on jatkaa liikettään samaan suuntaan vakionopeudella tai pysyä paikoillaan, ellei kappale ole vuorovaikutuksessa muiden kappaleiden kanssa. Mitä liikkeeseen tulee, kappaleet ovat siis kauheita *änkyröitä!* Massa on suure, joka kuvaa sitä kuinka kova änkyrä kappale on.
+Newtonin 1. lain toinen nimi on *jatkavuuden laki*. Newtonin 1. laki pohjimmiltaan kuvaa sitä, että kappaleiden ”luontainen pyrkimys” on jatkaa liikettään samaan suuntaan vakionopeudella tai pysyä paikoillaan, ellei kappale ole vuorovaikutuksessa muiden kappaleiden kanssa. Mitä liikkeeseen tulee, kappaleet ovat siis kauheita *änkyröitä!*#footnote[Älä sinä kuitenkaan ole änkyrä. Änkyrä ei esimerkiksi suostu keräämään dataa ylös!] Massa on suure, joka kuvaa sitä kuinka kova änkyrä kappale on.
 
 Newtonin 1. laki voi olla vaikea ymmärtää, sillä se jollain tavalla vaikuttaa olevan ristiriidassa arkipäivän kokemusten kanssa: polkupyörää pitää koko ajan polkea, muuten se pysähtyy ja lattialla liukuva kappale pysähtyy itsestään. Arkisten kokemusten valossa vaikuttaa siltä että, jotta kappale pysyisi liikkeessä, täytyy sen liikettä jollain tavalla ylläpitää.
 
@@ -815,7 +815,7 @@ Kappaleen paino on voima, jolla maapallo vetää kappaletta puoleensa.
 Koska paino on voima, joka vaikuttaa (maapallolla) kaikkiin kappaleisiin, sille on annettu ikioma suureen tunnus $G$. Suureen tunnus tulee sanasta (engl.) _gravitational force_.
 
 #important[
-  Kappaleen paino (newtoneina) voidaan laskea seuraavasti#footnote[Tämä perustuu Newtonin 2. lain matemaattiseen muotoon $F_("kok") = m dot a$. Matemaattinen muoto on jätetty tässä materiaalissa käsittelemättä.]:
+  Kappaleen paino (newtoneina) voidaan laskea seuraavasti#footnote[Tämä perustuu Newtonin 2. lain matemaattiseen muotoon $F_("kok") = m dot a$.]:
   $
   G = m dot g,
   $
@@ -879,7 +879,7 @@ Kitkasta on sekä haittaa että hyötyä.
 = Tiheys
 
 #important[
-  Tiheys on aineelle ominainen suure#footnote[tietyissä olosuhteissa voidaan tiheyden olevan ainekohtainen vakio], joka ilmaisee aineen massan yhtä tilavuusyksikköä kohti.
+  Tiheys on aineelle ominainen #footnote[tietyissä olosuhteissa voidaan tiheyden olettaa olevan ainekohtainen vakio] suure, joka ilmaisee aineen massan yhtä tilavuusyksikköä kohti.
 ]
 
 Arkikielisesti ilmaistuna tiheys kuvaa sitä, kuinka "painavaa" tai "raskasta" tietty aine on. Esimerkiksi veden tiheys on 1 kg/L. Yhden vesilitran massa on siis 1 kg, tai arkikielisemmin ilmaistuna yksi litra vettä painaa yhden kilogramman.

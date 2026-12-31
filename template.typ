@@ -6,7 +6,8 @@
 #let cols = 2
 #let example_bg_color = if save_taxpayer_money { rgb("#fff") } else { rgb("#fcfeff") } 
 
-
+#let example_border_color = rgb("#4a90e2")
+#let extra_border_color = rgb("#9bc4a6")
 #let extra_color = if save_taxpayer_money { rgb("#f0faf3") } else {rgb("#d5f0dc")}
 /*
 #eef7ff – alkuperäinen
@@ -182,7 +183,7 @@
   //below: 1.5em,
 )
 
-#let extra_border_color = rgb("#9bc4a6")
+
 #let extra(title: none, body) = {
   set text(size:9.5pt)
 
@@ -203,14 +204,16 @@
   )
 }
 
-#let example_border_color = rgb("#4a90e2")
-#let numbered-example(title: "", label: none, body) = {
+
+#let numbered-example(title: "", label: none, extra: false, body) = {
   example-counter.step()
 
+
+  let example_border_color = if extra { rgb("#9bc4a6") } else { example_border_color }
   align(center)[
     #box(width: 100%)[
       #block(
-        fill: example_bg_color,
+        fill: if extra { extra_color } else { example_bg_color },
         stroke: (
           left: 0.5pt + example_border_color,
           right: 1pt + example_border_color,

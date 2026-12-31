@@ -500,9 +500,8 @@ Vastuksen jännitehäviön ja sen läpi kulkevan sähkövirran välistä riippuv
 
   
   #context{
-    extra[
-      
-      Miten yksiköstä näkee, että kyseessä on resistanssi?
+    extra(title: [Miten varrannollisuuskertoimen $k$ yksiköstä näkee, että kyseessä on resistanssi?])[
+            
       
       Verrannollisuuskertoimen yksikkö on _volttia (yhtä) ampeeria kohti_.
       
@@ -758,8 +757,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   
 ]
 
-#extra[
-  *Hyvä tietää*\
+#extra(title: "Hyvä tietää!")[
   Paristoilla, joita kytketään rinnan, tulee olla sama lähdejännite. Tästä syystä kaukosäätimeen tulee vaihtaa kaikki paristot kerralla. Älä sekoita vanhoja ja uusia paristoja! Vanhojen paristojen jännite on pienempi kuin uusien.
 ]
 

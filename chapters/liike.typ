@@ -41,8 +41,8 @@ Edellä esitetty määritelmä kappaleen nopeudelle voidaan esittää käyttäm�
   
 ]
 
-#extra[#set text(size: 9.9pt)
-  *Vauhti ja nopeus* 
+#extra(title: "Vauhti ja nopeus")[#set text(size: 9.9pt)
+
 
   Joskus yläkoulun fysiikan kirjoissa käytetään erikseen termejä vauhti ja nopeus. Lyhyesti: Vauhti on *skalaarisuure*, jolla on ominaisuutena ainoastaan suuruus. Nopeus taas on *vektorisuure*, jolla on ominaisuuksina suuruus ja suunta. Tässä materiaalissa on hieman oikaistu ja käytetään termiä nopeus kuvaamaan myös edellä mainittua skalaarisuuretta eli vauhtia.
 
@@ -177,7 +177,7 @@ Kun kappaleen liike on tasaista, _aika-matka_–koordinaatistosta voidaan määr
       axis-x-pos: "bottom",
       axis-y-pos: "left",
       (fn: x => 2.5*x, stroke: blue + 1.5pt),
-      /*line-plot(
+      line-plot(
         ((4,0), (4, 10), (0, 10)), mark-size: 0, stroke: (paint: black, dash: "dashed")
       ),
       scatter(
@@ -186,7 +186,7 @@ Kun kappaleen liike on tasaista, _aika-matka_–koordinaatistosta voidaan määr
         mark-fill: black,
         mark-stroke: black,
         mark-size: 0.1,
-      ),*/
+      ),
       width: 5,
       height: 5
       )
@@ -330,8 +330,8 @@ $
 Nokkela lukija huomaa, että leppäkertun liike on tasaista, joten tässä tilanteessa ei ole merkitystä millä aikavälillä nopeus määritetään.
 ]
 
-#extra[
-  *Suureen muutoksen laskeminen*
+#extra(title:"Suureen muutoksen laskeminen")[
+  
 
   Olkoon kyseessä suure $a$. Suureen muutos tulisi periaatteessa aina laskea alkutilanteen ($a_("alku")$) ja lopputilanteen ($a_("loppu")$) avulla seuraavasti:
   
@@ -391,10 +391,18 @@ Tarkastellaan vielä, miten nopeus tietyllä aikavälillä määritetään kuvaa
 ]
 
 #v(1em)
-Tätä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi. Kulmakerroin voidaan siis määrittää kuvaajasta riippumatta siitä mitä kuvaaja esittää (kunhan kyseessä on suora).
+Tätä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi. 
+#extra(title: "Kulmakertoimen avulla voidaan määrittää suureen kasvunopeus")[Kulmakerroin määritellään seuraavasti:
+
+$
+  k = frac(Delta y, Delta x)
+$
+]
+
+
 #v(1em)
 
-#numbered-example[
+#numbered-example(extra: true)[
 
 Oheinen kuvaaja esittää miten Tier-sähköpotkulaudalla tehdyn matkan hinta riippuu matkaan käytetystä ajasta. Määritetään kuvaajasta *kulmakerroin* ($k$).
 
@@ -432,8 +440,7 @@ Oheinen kuvaaja esittää miten Tier-sähköpotkulaudalla tehdyn matkan hinta ri
         \
         Saadun tuloksen yksikköä tutkailemalla huomaa, että kulmakerroin on tässä tilanteessa sähköpotkulaudalla matkustamisen *minuuttihinta*.
 
-        Huomaa, että tällä kerralla tyydyttiin käyttämään geneerisiä#footnote[geneerinen = yleinen, yleisluonteinen] suureen tunnuksia $x$ ja $y$.
-        
+        Huomaa, että tässä käytettiin _geneerisiä_ suureen tunnuksia $x$ ja $y$.
   ])
 ]
 
@@ -451,8 +458,7 @@ Aiemmat osiot käsittelivät ainoastaan tasaista liikettä. Nyt siirrämme miele
 
 
 
-#extra[#set text(size: 10pt)
-  *Miksi liikesuunnan muutos on kiihtyvää liikettä?*
+#extra(title: "Miksi liikesuunnan muutos on kiihtyvää liikettä?")[#set text(size: 10pt)
   
   Jos tarkkoja ollaan, kappaleen nopeus on *vektorisuure*: nopeudella on *suuruus* ja *suunta*. Jos liikkeen suunta muuttuu, nopeusvektorin suunta muuttuu, ts. nopeus muuttuu. Näin ollen myös se, että kappaleen liikesuunta muuttuu, luokitellaan kiihtyvyydeksi. Tässä materiaalissa kuitenkin nopeutta on käsitelty ainoastaan *skalaarisuureena*, eli suureena, jolla on vain yksi ominaisuus, suuruus. 
 ]
@@ -681,17 +687,19 @@ $
   Tuloksen mukaan auton nopeus siis kasvaa (keskimäärin) n. 1.4 m/s jokaisen sekunnin aikana.
 ]
 
-#extra[
-  *Miten kiihtyvyyden yksiköt vastaavat toisiaan?*
+#v(1em)
+
+#extra(title: "Miten kiihtyvyyden yksiköt vastaavat toisiaan?")[
+
   
   Aloitetaan laventamalla sekunnilla, jonka seurauksena osoittajassa sekunnit supistuvat.
   $
     attach(frac(frac("m", "s"), "s"), tl: "s)") = frac("s" dot "m"/"s", "s" dot "s") = frac("m", med  med "s"^2 )
   $
 ]
+#v(1em)
+#extra(title: "Fun fact!")[
 
-#extra[
-  *Fun fact!*
   #grid(columns: (3fr, 1fr), gutter: 1em, [
   Miksi $Delta$, eli kreikan kielen iso d, on valittu aikoinaan kuvaamaan suureen muutosta#footnote[...älä sekoita tätä suomalaiseen laulajalegendaan (Iso D eli Danny)]? Oletettavasti, koska jonkin suureen muutos on yhtä suuri kuin kahden suuren arvon erotus, joka on englanniksi _difference_ ja latinaksi _differentia_. 
   
@@ -702,6 +710,7 @@ $
   
 ]
 
+#pagebreak()
 
 == Tasaisesti kiihtyvä liike 
 
@@ -717,6 +726,9 @@ _Aika-matka_-koordinaatiston kuvaajasta ei voida ainakaan silmämääräisesti n
 ]
 
 #v(1em)
+
+
+
 
 #numbered-example[
   Määritetään *_aika-nopeus_–koordinaatiston* kuvaajasta kappaleen kiihtyvyys.
@@ -761,10 +773,10 @@ _Aika-matka_-koordinaatiston kuvaajasta ei voida ainakaan silmämääräisesti n
   
 ]<using_symbols_page>
 
-\
+== Esimerkkejä suureen kasvunopeuden määrittämisestä
 
-#numbered-example(title: "Suureiden tunnusten kanssa pelaaminen", label: <using_symbols>)[
-  Tutkittiin vedenkeittimessä olevan veden lämpötilan muuttumista. Ajanhetkellä 10 s vedenkeitin kytkettiin päälle. Ajanhetkellä 60 s vesi saavutti 100 celsiusasteen lämpötilan. Lasketaan veden keskimääräinen lämpenemisnopeus (yksikössä $degree"C/s"$).
+#numbered-example(title: "Lämpenemisnopeus", label: <using_symbols>, extra: true)[
+  Tutkittiin vedenkeittimessä olevan veden lämpötilan muuttumista. Ajanhetkellä 10 s vedenkeitin kytkettiin päälle. Lasketaan veden keskimääräinen lämpenemisnopeus aikavälillä 0 ... 100 $degree$C.
 
   #v(0.8em)
   
@@ -817,4 +829,28 @@ _Aika-matka_-koordinaatiston kuvaajasta ei voida ainakaan silmämääräisesti n
     ]
     
 ]
+#v(1em)
+#numbered-example(title: "Mäyriksen kasvunopeus",extra: true)[
+  Mäyräkoiran painoi 1 kuukauden vanhana 600 g. Puolen vuoden ikäisenä mäyräkoira painoi 2,5 kg. Lasketaan mäyräkoiran keskimääräinen kasvunopeus tällä aikavälillä.
+
+  Merkitään kasvunopeutta tunnuksella $g$ (*growth* rate), painoa tunnuksellla $m$ ja aikaa tunnuksella $t$.
+
+  Painon muutos:
+
+  $Delta m = 2500 "g" - 600 "g" = "1 900 g"$
+  
+  #v(0.8em)
+
+  Aikaväli:
+
+  $Delta t  = "6 kk" - "1 kk" = "5 kk" $
+  #v(0.8em)
+  Kasvunopeus:
+
+  $
+  g = frac(Delta m, Delta t) = frac("1 900 g", "5 kk") = 380 thin frac("g", "kk")
+  $
+  #v(1em)
+]
+
 #pagebreak()

@@ -343,7 +343,7 @@ Mallin käyttökelpoisuuden määrittää se, kuinka hyvin sen avulla voidaan te
 
 #columns[
 Aiemmin esitettiin miten yksinkertainen kokeellinen tutkimus suoritettiin. 
-Pelkkä yksittäisten ilmiöiden tutkiminen ei kuitenkaan ole tapa, jolla tiede on kehittynyt.
+Pelkkä yksittäisten ilmiöiden tutkiminen ei kuitenkaan riitä:
 
 #important[
   Tiede kehittyy ennen kaikkea, kun muodostetaan *teorioita*, jotka selittävät yksittäisiä havaintoja tai ilmiöitä. Teoria pyrkii antamaan selityksen suurelle joukolle toisiinsa liittyviä ilmiöitä. 
@@ -373,9 +373,11 @@ Monet fysiikan ja yleensä tieteen tärkeimmistä teorioista on syntynyt niin, e
 
 Osa hypoteeseista on osoittautunut vääriksi, mutta monet aikanaan mahdottomilta kuulostaneet ajatukset ovat nykyään tieteellisen tiedon kulmakiviä.
 
-Tieteen historiaan mahtuu kuitenkin myös valtavasti hiljaista puurtamista, vähittäistä kehitystä ja aikaisempien tutkimustulosten tarkentamista. Suuretkin tieteelliset läpimurrot rakentuvat aina aiemman tutkimuksen varaan. 
+Oppikirjoista saattaa usein saada sellaisen käsityksen, että tieteen historia on vain joukko yksittäisten sankaritiedemiesten neronleimauksia. Tämä ei kuitenkaan ei pidä paikkaansa.
 
-Oppikirjoista saattaa usein saada sellaisen käsityksen, että tieteen historia on vain joukko yksittäisten sankaritiedemiesten neronleimauksia.
+Tieteen historiaan mahtuu myös valtavasti hiljaista puurtamista, vähittäistä kehitystä ja aikaisempien tutkimustulosten tarkentamista. Suuretkin tieteelliset läpimurrot rakentuvat aina aiemman tutkimuksen varaan. 
+
+
 ]
 ]
 
@@ -640,7 +642,7 @@ Jotta suureen arvo voidaan määrittää, täytyy määritellä mittayksikkö. *
 SI-järjestelmän yksiköistä muodostetaan uusia yksiköitä, eli *johdannaisyksiköitä*. Fysiikassa esimerkiksi käytetään nopeudelle useimmiten yksikköä $"m"/"s"$ eli ”metriä sekunnissa”. Yksikkö on muodostettu kahdesta SI-järjestelmässä määritellystä yksiköstä.
 
 
-#extra[*Kuinka paljon on yksi kilogramma?*
+#extra(title: "Kuinka paljon on yksi kilogramma?")[
   
   #grid(
   columns: (4fr, 1.2fr),
@@ -660,8 +662,7 @@ SI-järjestelmän yksiköistä muodostetaan uusia yksiköitä, eli *johdannaisyk
 ])
 ]
 
-#extra[
-  *SI-järjestelmän yksiköt kytketään muuttumattomiin luonnonilmiöihin*
+#extra(title: "SI-järjestelmän yksiköt kytketään muuttumattomiin luonnonilmiöihin")[
 
   Metrin nykyinen määritelmä:
 

@@ -6,7 +6,7 @@
 
 
 
-#include "cover.typ"
+//#include "cover.typ"
 
 #set text(font: "IBM Plex Sans", weight: "regular")
 #outline(title: [
@@ -24,10 +24,10 @@
 //#include "lukijalle.typ"
 
 
-#include "chapters/fysiikka luonnontieteenä.typ"
+//#include "chapters/fysiikka luonnontieteenä.typ"
 //#include "exercises/fysiikka luonnontieteenä/fysiikka luonnontieteenä.typ"
 //#include "exercises/fysiikka luonnontieteenä/extra-exercises.typ"
-//#include "chapters/fysiikan peruskäsitteet.typ"
+#include "chapters/fysiikan peruskäsitteet.typ"
 //#include "chapters/liike-esipuhe.typ"
 #include "chapters/liike.typ"
 
@@ -42,6 +42,6 @@
 
 //#include "chapters/työ.typ"
 //#include "chapters/energia.typ"
-//#include "circuits.typ"
+#include "circuits.typ"
 //#include "power and energy.typ"
 //#include "appendix.typ"

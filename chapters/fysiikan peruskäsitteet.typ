@@ -7,7 +7,7 @@
 #figure(
 image("../images/intro to physics/pencil2.png", width: 50%), caption: "Eräs lyijykynään liittyvä suure on pituus.")
 
-*Malli* on yksinkertaistettu todellisuuden kuvaus. Mallien avulla kuvataan fysiikassa luonnon toimintaa. Fysiikan lait ovat aina pohjimmiltaan malleja, sillä luonnon toimintaa ei voida tietää absoluuttisen tarkasti.
+*Malli* on yksinkertaistettu todellisuuden kuvaus. Mallien avulla kuvataan fysiikassa luonnon toimintaa. 
 
 
 #grid(
@@ -132,14 +132,13 @@ Edellinen yksikkö on siis muodostettu käyttäen hyväksi kahta SI-järjestelm�
 \
 
 
-#extra[
-  *Laki, malli, teoria vai hypoteesi?*
+#extra(title: "Laki, malli, teoria vai hypoteesi?")[
   
   *Teorialla* usein tarkoitetaan laajasti hyväksyttyä selitysmallia jollekin ilmiölle tai ilmiöjoukolle. 
   
   *Lain* voidaan ajatella tarkoittavan yksittäiseen tilanteeseen tai ilmiöön liittyvää säännönmukaisuutta. 
   
-  *Hypoteesi* on jonkinlainen oletus tai ehdotettu selitys jollekin ilmiölle.
+  *Hypoteesi* on jonkinlainen oletus tai ehdotettu selitys jollekin ilmiölle. Hypoteesista tulee voida johtaa ennusteita joita voidaan verrata havaintoihin. Hypoteesia on siis pystyttävä testaamaan.
 
 ]
 #pagebreak()
