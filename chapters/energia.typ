@@ -514,11 +514,11 @@ Ilmiön huomaa erityisesti käytettäessä käsiendesinfiointiaineita. Desinfioi
 
 Kun aine sulaa tai höyrystyy, tarvitaan tietty määrä energiaa yhtä ainekilogrammaa kohti. Tätä energian määrää kuvataan suureilla sulamislämpöä ja höyrystymislämpö.
 
-#important[*Ominaissulamislämpö* tarkoittaa sitä energiamäärää, joka tarvitaan (tarkemmin sitoutuu), kun yksi kilogramma ainetta sulaa.]
+#important[*Ominaissulamislämpö* on energiamäärä, joka tarvitaan (tarkemmin sitoutuu), kun yksi kilogramma ainetta sulaa.]
 
 Esimerkiksi veden ominaissulamislämpö on n. 330 kJ/kg. Jään sulaessa siis sitoutuu 330 kilojoulea energiaa, kun 1 kilogramma jäätä sulaa.
 
-#important[*Ominaishöyrystymislämpö* tarkoittaa sitä energiamäärää, joka sitoutuu, kun yksi kilogramma ainetta höyrystyy.]
+#important[*Ominaishöyrystymislämpö* on energiamäärä, joka sitoutuu, kun yksi kilogramma ainetta höyrystyy.]
 
 #v(1em)
 == Lämmön siirtyminen
