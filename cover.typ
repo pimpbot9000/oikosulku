@@ -14,7 +14,7 @@
    
   #v(-3.4em)
   9.~lk fysiikka
-  #image("kortslutning 3.png", width: 50%)
+  #image("images/circuits/kortslutning 3.png", width: 50%)
   #text(size: 10pt,  font: "Roboto")[
     //Teoria
   ]

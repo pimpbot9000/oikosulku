@@ -8,7 +8,7 @@ Sähkövirran avulla voidaan siirtää energiaa. Virtapiirissä energia siirtyy 
 
 
 #figure(
-  image("images/circuit transfers energy.png", width: 59%),
+  image("images/circuits/circuit transfers energy.png", width: 59%),
   caption: [
     Paristossa vapautuva kemiallinen energia siirtyy sähkövirran välityksellä lamppuun, jossa se muuttuu lämmöksi ja valoksi. LED-lampunkin hyötysuhde on melko alhainen: vain noin viidesosa sen kuluttamasta energiasta muuttuu valoksi.
   ],
@@ -30,7 +30,7 @@ Sähkövirran avulla voidaan siirtää energiaa. Virtapiirissä energia siirtyy 
 ]
 
 #figure(
-  image("images/electic grid and transformer.png", width: 90%),
+  image("images/circuits/electic grid and transformer.png", width: 90%),
   caption: [
     _Vasemmalla_: Voimaloissa sähkövirtaa tuotetaan generaattorien avulla, joka muuttaa liikkeen sähkövirraksi. Kodin sähkölaitteissa alkuperäisen energialähteen energia muuttuu eri energialajeiksi. _Oikealla_: Muuntaja kaikessa yksinkertaisuudessaan koostuu kahdesta käämistä ja rautasydämestä.
   ],
@@ -211,7 +211,7 @@ Käytännössä laturin hyötysuhde ei koskaan ole 100 %. Tarkastellaan esimerkk
 ]
 ]
 #figure(
-  image("images/efficiency.svg", width: 50%),
+  image("images/circuits/efficiency.svg", width: 50%),
   caption: [
     Jos kännykän laturin ottoteho on 25 W ja antoteho (”latausteho”) on 22 W, laturin kuluttamasta energiasta 3 watin häviöteho muuttuu pääosin lämpöenergiaksi. Laturin hyötysuhde on 88 % eli 12 % laturin kuluttamasta energiasta muuttuu laturissa lämpöenergiaksi eli menee harakoille.
   ],
@@ -234,7 +234,7 @@ Tarkastellaan lopuksi kuvan #fig_num(<input_output>) esimerkkiä, jossa on jäll
   $
 ]
 #figure(
-  image("images/input and output.svg", width: 50%),
+  image("images/circuits/input and output.svg", width: 50%),
   caption: [
     Laturin arvokilven tietojen ja mitatun ottotehon avulla voidaan laskea laturin hyötysuhde.
   ],
