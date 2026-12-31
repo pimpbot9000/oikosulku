@@ -83,7 +83,7 @@
     24 mV = #answer[0,024 V]
   ]
 ]
-#answer[#pagebreak()]
+#pagebreak()
 #h2[Nopeus]
 #enum(
   [Auton nopeus on 85 km/h. Kuinka pitkän matkan auto kulkee kolmessa tunnissa?
@@ -109,7 +109,7 @@
     $t = 9 "s"$
 
     $
-      v = s/t = frac("50 cm", "9 s") = 5,55... thin "m"/"s" approx 5,6 thin "m"/"s"
+      v = s/t = frac("50 cm", "9 s") = 5.55... thin "m"/"s" approx 5.6 thin "m"/"s"
     $
   ]
   ],
@@ -122,7 +122,7 @@
     $t = 15 "min" = 900 "s"$
 
     $
-      s = v dot t = 1.4 med "m"/"s" dot 900 "s" = 1260 "m" = 1.26 "km" approx 1.3 "km"
+      s = v dot t = 1.4 med "m"/"s" dot 900 "s" = 1260 "m" approx 1.3 "km"
     $
   ]
   ],
@@ -145,7 +145,7 @@
   #answer[
     $s = 180 "km"$
 
-    $t = 2 "h" + 30 "min" = 2.5 "h"$
+    $t = 2 "h" 30 "min" = 2.5 "h"$
 
     $
       v = s/t = frac(180 "km", 2.5 "h") = 72 med "km"/"h"
@@ -161,24 +161,37 @@
     $t = 8 "s"$
 
     $
-      s = v dot t = 340 med "m"/"s" dot 8 "s" = 2720 "m" = 2.72 "km" approx 2.7 "km"
+      s = v dot t = 340 med "m"/"s" dot 8 "s" = 2720 "m" approx 2.7 "km"
     $
   ]
   ],
 
   [Auto ajaa ensimmäiset 2 tuntia nopeudella 80 km/h ja seuraavat 3 tuntia nopeudella 100 km/h. Laske auton keskinopeus koko matkalla.
 
-  *Vinkki!* Laske auton kulkema kokonaismatka ja jaa se kokonaisajalla. Voit olla käyttämättä suureiden tunnuksia, pelkät laskulausekkeet riittää.],
+  *Vinkki!* Laske auton kulkema kokonaismatka ja jaa se kokonaisajalla. Voit olla käyttämättä suureiden tunnuksia, pelkät laskulausekkeet riittää.
+  #answer[$
+    frac("2 h" dot  "80 km/h" + "3 h" dot  "100 km/h","2 h" + "3 h") = frac("160 km" + "300 km", "5 h") = frac("460 km", "5 h") = 92 med frac("km", "h")
+  $]],
 
   [
     a) Muunna 120 km/h yksikköön metriä sekunnissa.
 
     Alla hieman vinkkiä:
 
-    $120 med "km"/"h" = frac(120 "km", 1 "h") = frac("120 000 m", ? ) =$
+    #answer(optional: [$
+    120 med "km"/"h" = frac(120 "km", 1 "h") = frac("120 000 m", "? s" ) =
+    $])[
+      $
+      120 med "km"/"h" = frac(120 "km", 1 "h") = frac("120 000 m", "3600 s") =33.33... frac("m", "s") approx 33 med frac("m", "s")
+      $
+    ]
     
     b) Muunna 100 km/h yksikköön metriä sekunnissa.
-
+    #answer[
+      $
+      100 med "km"/"h" = frac(100 "km", 1 "h") = frac("100 000 m", "3600 s") =27.77... frac("m", "s") approx 28 med frac("m", "s")
+      $
+    ]
   ],
   [
     Kaksi leppäkerttua ottaa juoksukisan. Musta leppis juoksee nopeudella 4 cm/s ja punainen leppäkerttu nopeudella 2 cm/s. Alla on kuva leppäkerttujen sijainneista juoksukilpailun lähtölaukauksessa.
@@ -217,11 +230,28 @@
     
     a) Kuinka kauan kuluu, että junat kohtaavat?
     
+    #answer[
+      Olkoon $t$ aika, joka kuluu siihen että junat kohtaavat. Junien nopeudet ovat $v_("A")$ ja $v_("B")$.
+
+      Junan A kulkema matka ajan $t$ kuluttua: $s_("A") = v_("A") dot t $
+      
+      Junan B kulkema matka: $s_("B") = v_("B") dot t $
+
+      Kun junat kohtaavat: $s_("A") + s_("B") = 600 "km" => v_("A") dot t + v_("B") dot t = 600 "km"$. 
+
+      Yllä olevasta yhtälöstä voidaan ratkaista aika $t$.
+    ]
+    
     b) Kuinka kaukana Helsingistä junat kohtaavat?
 
     
   ],[
     Jos kappaleen nopeus on $v$ ja kappaleen sijainti ajanhetkellä 0 on $s_0$, muodosta lauseke kappaleen sijainnille $$ ajanhetkellä $t$.
+    #answer[
+      $
+        s = s_0 + v dot t
+      $
+    ]
   ]
     
   
@@ -362,7 +392,7 @@
 
 #h2[Nopeuden määritys kuvaajasta - yleinen tapaus]
 #enum([
-  Määritä kuvaajista kappaleiden nopeudet
+  Määritä kuvaajista kappaleiden nopeudet. Voit tehdä tehtävät monisteeseen.
   #columns(2)[
   #cplot(
             xmin: 0, xmax: 5,
@@ -624,7 +654,11 @@ Käytä seuraavia suureiden tunnuksia: $r$ = lämpenemisnopeus, $T$ = lämpötil
     )
     \
   ],[
-    Audin nopeus on 15 m/s. Audi-kuski näkee edessään hidastelevan Ford Fiestan ja Audi-kuski painaa tallan pohjaan ohittaakseen Fiestan. 2,5 sekunnin kuluttua Audin nopeus on 25  m/s. Laske Audin kiihtyvyys.
+    Audin nopeus on 15 m/s. Audi-kuski näkee edessään köyh.... hidastelevan Ford Fiestan ja Audi-kuski painaa tallan pohjaan ohittaakseen Fiestan. 2,5 sekunnin kuluttua Audin nopeus on 25  m/s. Laske Audin kiihtyvyys.
+  ],[
+    Putoavan omenan nopeus 2,0 sekunnin kuluttua putoamisen alkamishetkestä on 20 m/s. 5,0 sekunnin kuluttua nopeus on 49 m/s.
+
+    Laske putoamiskiihtyvyys.
   ], [
     Auton nopeus on 100 km/h (noin 28 m/s) ja auto törmää kallioleikkaukseen. Törmäys kestää 120 ms. Laske auton kiihtyvyys yksikössä m/s#super[2].
 

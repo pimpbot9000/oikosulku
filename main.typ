@@ -1,5 +1,5 @@
 #let save_taxpayer_money = true
-#let show_answers = true
+#let show_answers = false
 
 #set page(
   header: none,
