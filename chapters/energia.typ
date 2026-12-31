@@ -582,7 +582,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
   
   
 ][
-
+  #v(2em)
   #figure(
     cplot(
         xmin: 0, xmax: 60,
@@ -604,7 +604,7 @@ Johtumisessa *lämmön siirtymisnopeuteen* vaikuttaa kolme tekijää:
         
       ), caption: [Kuvaaja, joka esittää kuuman kahvin jäähtymistä huoneenlämpötilassa.]
   )<coffee_mug_cools>
-  #v(2em)
+  #v(0.5em)
   #figure(
     image("../images/energy/heat sink.png", width: 80%), caption: [Jäähdytyssiilen suuri pinta-ala parantaa lämmön siirtymistä ympäristöön.],
     gap: 1.5em
@@ -645,14 +645,17 @@ Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaali
     
     Tämän ansiosta järvien pohjalla säilyy talvellakin noin 4 °C:n lämpötila, jossa monet vesieliöt voivat selviytyä talven yli.
 
+    Lisäksi vesi jäätyessään laajenee, eli jään tiheys on pienempi kuin nestemäisen veden tiheys. Jää siis kelluu eikä painu pohjaan.
+
+    Nämä tekijät yhdessä mahdollistavat vesieliöiden selviytymisen vesistöjen pohjassa talvella.
   ]
 
 ][
-  #v(0em)
+  #v(1em)
   // https://commons.wikimedia.org/wiki/File%3ATrack_joint.jpg
   #figure(image("../images/energy/track joint.png", width: 75%), caption: [Lähikuva kahden kiskopalkin liitoskohdasta. Lämpölaajenemisen vuoksi palkkien väliin on jätetty rako, muuten kiskot menisivät mutkalle laajetessaan.])
 
-  #v(1em)
+  #v(4em)
   
   #figure(
     cplot(
