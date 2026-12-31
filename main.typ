@@ -1,5 +1,5 @@
 #let save_taxpayer_money = true
-#let show_answers = false
+#let show_answers = true
 
 #set page(
   header: none,
@@ -37,7 +37,7 @@
 #include "chapters/liike.typ"
 
 //#include "chapters/motion.typ"
-//#include "exercises/liike/exercises.typ"
+#include "exercises/liike/exercises.typ"
 //#include "exercises/liike/excercises en.typ"
 //#pagebreak()
 //#include "chapters/liike-sanasto.typ"

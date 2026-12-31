@@ -68,21 +68,22 @@
   Hieman yksikkömuunnoksia. Muunna yksiköt *perusyksikköön*.
 
   #enum_abc[
-    1,5 km = 
+    1,5 km = #answer[1 500 km]
   ][
-    12 cm =
+    12 cm = #answer[0,12 m]
   ][
-    4 kV =
+    4 kV =  #answer[4000 V]
   ][
-    8 GW =
+    8 GW = #answer[8 000 000 000 W]
   ][
-    8 mA =
+    8 mA = #answer[0,008 A]
   ][
-    2,4 MW =
+    2,4 MW = #answer[2 400 000 W]
   ][
-    24 mV =
+    24 mV = #answer[0,024 V]
   ]
 ]
+#answer[#pagebreak()]
 #h2[Nopeus]
 #enum(
   [Auton nopeus on 85 km/h. Kuinka pitkän matkan auto kulkee kolmessa tunnissa?
@@ -100,7 +101,18 @@
 
   ],
 
-  [Muurahainen kipittää 50 senttimetrin pituisen matkan yhdeksässä sekunnissa. Laske muurahaisen nopeus.],
+  [Muurahainen kipittää 50 senttimetrin pituisen matkan yhdeksässä sekunnissa. Laske muurahaisen nopeus.
+  #answer[
+    
+    $s = 50 "cm"$
+
+    $t = 9 "s"$
+
+    $
+      v = s/t = frac("50 cm", "9 s") = 5,55... thin "m"/"s" approx 5,6 thin "m"/"s"
+    $
+  ]
+  ],
 
   [Alicen keskimääräinen kävelynopeus on n. 1,4 m/s. Laske, kuinka pitkän matkan Alice kävelee vartissa. Ilmoita vastaus kilometreinä.],
   
