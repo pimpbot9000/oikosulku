@@ -42,6 +42,6 @@
 
 //#include "chapters/työ.typ"
 //#include "chapters/energia.typ"
-#include "circuits.typ"
-//#include "power and energy.typ"
+#include "chapters/circuits.typ"
+//#include "chapters/power and energy.typ"
 //#include "appendix.typ"
