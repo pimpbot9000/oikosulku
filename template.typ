@@ -92,7 +92,7 @@
 
   set grid.vline(stroke: 0.4pt + luma(220))
 
-  show columns.where(count: 2): it => block(
+show columns.where(count: 2): it => block(
   width: 100%,
   inset: 0pt,
   above: 0.8em,
@@ -100,8 +100,8 @@
   fill: gradient.linear(
     (rgb("#ffffff00"), 0%),
     (rgb("#ffffff00"), 49.94%),
-    (luma(220), 49.95%),
-    (luma(220), 50.05%),
+    (luma(200), 49.95%),
+    (luma(200), 50.05%),
     (rgb("#ffffff00"), 50.06%),
     (rgb("#ffffff00"), 100%),
     angle: 0deg,

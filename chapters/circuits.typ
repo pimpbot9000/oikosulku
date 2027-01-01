@@ -60,7 +60,7 @@
 )
 
 #roadmap(
-  [Virtapiirit ja sähkövirta],
+  [Virtapiirit ja sähkövirta - Tiekartta],
   electricity-roadmap,
   mode: "answers"
 
@@ -127,7 +127,7 @@
 #columns(2)[
   
 
-  #important[Sähkövirta on sähkövarausten liikettä.]
+  #important[Sähkövirta on sähkövarauksellisten hiukkasten liikettä.]
   
   Metalleista valmistetuissa johtimissa sähkövirta on elektronien liikettä.
   
@@ -174,7 +174,7 @@ Sähkövirta voidaan mitata virtamittarin avulla. Virtamittari kytketään osaks
     image("../images/circuits/measuring current.png", width: 90%),
     caption: [
       Vasemmanpuoleisessa kytkennässä virtamittari mittaa hehkulampun läpi kulkevaa sähkövirtaa. Oikeanpuoleisessa kytkennässä virtamittari mittaa ylemmän hehkulampun läpi kulkevaa sähkövirtaa.
-    ],) <measuring_current>
+    ], gap: 1em) <measuring_current>
 ]
 
 == Sähkövirran häviämättömyys
@@ -192,7 +192,7 @@ Edelliselle ominaisuudelle on olemassa hieno nimikin, Kirchhoffin 1. laki.
     image("../images/circuits/conservation of current.png", width: 110%),
     caption: [
       _Vasemmalla_: Yksinkertaisessa haarattomassa virtapiirissä kulkee kaikkialla samansuuruinen sähkövirta. _Oikealla_: Sähkövirta voi haarautua mutta sen kokonaismäärä ei muutu.
-    ],) <conservation_of_current>
+    ],gap: 1em) <conservation_of_current>
 ]
 
 
@@ -540,13 +540,14 @@ Ohmin laki yksi keskeisimmistä virtapiireihin liittyvistä fysiikan laeista, si
     "V"/"A" = Omega 
   $
 ]
-
+#v(1em)
+#columns(2)[
 On huomioitava, että kaikki komponentit eivät suinkaan noudata Ohmin lakia. Esimerkiksi hehkulampun resistanssi kasvaa sen lämpötilan noustessa eli hehkulampun läpi kulkeva jännitehäviö ja sen läpi kulkeva sähkövirta eivät ole suoraan verrannolliset.
 
 Se että komponentti noudattaa Ohmin lakia ja se, että komponentilla on vakioresistanssi, on oikeastaan sama asia ilmaistuna eri tavalla. 
-
+#colbreak()
 On kuitenkin olemassa komponentteja, jotka noudattavat Ohmin lakia, mutta joiden resistanssi saattaa riippua jostain ulkoisesta tekijästä. Esimerkiksi LDR (light-dependent resistor) eli fotoresistori on vastus, jonka resistanssi riippuu siihen kohdistuvan valon määrästä. Kuitenkin kun fotoresistoriin kohdistuvan valon määrä on vakio, fotoresistorin resistanssi on vakio.
-
+]
 == Ohmin lain soveltaminen
 
 Ohmin lakia voidaan siis soveltaa yksittäiseen komponenttiin, mutta myös koko virtapiiriin. Edellisessä tapauksessa $U$ on komponentin jännitehäviö, jälkimmäisessä tapauksessa $U$ on virtapiirin lähdejännite.
@@ -722,6 +723,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
 
 
 
+#v(1em)
 #numbered-example[
   Esimerkkejä paristosysteemeistä ja niiden lähdejännitteistä.
   
@@ -733,6 +735,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
 ]
 
 
+#v(1em)
 
 #numbered-example[
   Lasketaan kuvan virtapiirissä kulkeva sähkövirta, jos yksittäisen pariston lähdejännite on 1,5 volttia ja yksittäisen vastuksen resistanssi on 330 ohmia.
@@ -757,7 +760,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   
   
 ]
-
+#v(1em)
 #extra(title: "Hyvä tietää!")[
   Paristoilla, joita kytketään rinnan, tulee olla sama lähdejännite. Tästä syystä kaukosäätimeen tulee vaihtaa kaikki paristot kerralla. Älä sekoita vanhoja ja uusia paristoja! Vanhojen paristojen jännite on pienempi kuin uusien.
 ]
@@ -817,7 +820,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
 
   #figure(
     image("../images/circuits/fuses.png",width: 95%),
-    caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa (kuten fysiikan tunneilta tutuissa _yleismittareissa_) käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake, jonka voi palauttaa vipstaakista vääntämällä.]
+    caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa  käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake, jonka voi palauttaa vipstaakista vääntämällä.]
   )<fuses>
 
   

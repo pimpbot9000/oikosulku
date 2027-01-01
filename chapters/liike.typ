@@ -568,7 +568,7 @@ Alla olevassa kuvassa on havainnollisettu sitä, miten aika-matka—koordinaatis
 #figure(
   cplot(
         xmin: 0, xmax: 6,
-        ymin: 0, ymax: 15,
+        ymin: 0, ymax: 14,
         xtick-step: 1,
         ytick-step: 2,
         //xtick-labels: (),
@@ -726,6 +726,7 @@ $
 
 == Tasaisesti kiihtyvä liike 
 
+#v(1em)
 #important[
    Kun kappaleen nopeus kasvaa tai pienenee saman pituisina aikaväleinä yhtä paljon, kyseessä on *tasaisesti kiihtyvä liike*. Tällöin kappaleen *kiihtyvyys on vakio*.
 ]

@@ -12,7 +12,7 @@
 
 #set text(font: "IBM Plex Sans", weight: "regular")
 #outline(title: [
-  Liike
+  Sähköoppi
   
   \
 ])
@@ -34,10 +34,10 @@
 //#include "exercises/fysiikka luonnontieteenä/extra-exercises.typ"
 //#include "chapters/fysiikan peruskäsitteet.typ"
 //#include "chapters/liike-esipuhe.typ"
-#include "chapters/liike.typ"
+//#include "chapters/liike.typ"
 
 //#include "chapters/motion.typ"
-#include "exercises/liike/exercises.typ"
+//#include "exercises/liike/exercises.typ"
 //#include "exercises/liike/excercises en.typ"
 //#pagebreak()
 //#include "chapters/liike-sanasto.typ"
@@ -47,7 +47,7 @@
 
 
 //#include "chapters/energia.typ"
-//#include "chapters/circuits.typ"
-//#include "chapters/power and energy.typ"
+#include "chapters/circuits.typ"
+#include "chapters/power and energy.typ"
 //#include "chapters/sähkömagnetismi.typ"
 //#include "appendix.typ"
