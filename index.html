@@ -15,8 +15,8 @@
     .book-title::after { content:""; display:block; width:64px; height:1px; background:var(--muted); margin:28px 0 0; }
     .book-grade { margin:22px 0 0; font-size:clamp(.65rem,1.15vw,1.05rem); color:var(--muted); letter-spacing:.22em; }
     .book-art { margin:0; }
-    .book-art img { display:block; width:100%; height:auto; }
-    .book-art figcaption { padding:12px clamp(16px,2vw,32px) 0; font-size:.72rem; color:var(--muted); line-height:1.5; }
+    .book-art img { display:block; width:100%; height:auto; max-height:max(120px, min(52svh, calc(100svh - 260px))); object-fit:contain; object-position:left bottom; }
+    .book-art figcaption { padding:0 clamp(16px,2vw,32px) 12px; font-size:.85rem; color:var(--text); line-height:1.5; }
     .book-art figcaption a:hover { color:var(--accent); }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
@@ -68,7 +68,7 @@
       .book-grade { margin-top:12px; font-size:.8rem; }
       .book-title::after { margin-top:18px; }
       .book-art img { max-height:220px; object-fit:contain; object-position:left center; }
-      .book-art figcaption { padding:8px 0 0; }
+      .book-art figcaption { padding:0 0 8px; }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
       .theory { gap:8px; }
@@ -89,8 +89,8 @@
       <p class="book-grade">7.–9. LUOKKA</p>
     </div>
     <figure class="book-art">
+      <figcaption>Kuva: <strong>Chris Smith</strong>, <a href="https://www.flickr.com/photos/cjsmithphotography/8800645088">Day 19: Chladni Plates</a> (2013) · <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a></figcaption>
       <img src="web/chladni.jpg" width="1024" height="683" alt="Kuusi erilaista Chladni-kuviota värähtelevällä metallilevyllä.">
-      <figcaption>Kuva: Chris Smith, <a href="https://www.flickr.com/photos/cjsmithphotography/8800645088">Day 19: Chladni Plates</a> (2013) · <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a></figcaption>
     </figure>
   </aside>
   <div class="page">
