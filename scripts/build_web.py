@@ -107,7 +107,7 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(76vw,112svh); }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(60.8vw,89.6svh); }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
     .book { position:fixed; inset:0 auto 0 0; width:var(--sidebar-width); padding:clamp(32px,9vh,110px) 0 0; pointer-events:none; }
@@ -168,7 +168,7 @@ def index_html(topics):
       .book-name { font-size:clamp(1.8rem,8vw,3rem); }
       .book-grade { margin-top:12px; font-size:.8rem; }
       .book-title::after { margin-top:18px; }
-      .book-art img { width:100%; height:auto; opacity:.14; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
+      .book-art img { width:80%; height:auto; opacity:.14; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
       .book-art figcaption { position:relative; width:auto; padding:14px 0 0; background:none; font-size:.78rem; color:var(--muted); }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
