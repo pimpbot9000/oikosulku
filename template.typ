@@ -131,7 +131,7 @@ show columns.where(count: 2): it => block(
       breakable: false,
       sticky: true,
       grid(
-        columns: (5pt, auto, 1fr),
+        columns: (16pt, auto, 1fr),
         column-gutter: 4pt,
         align: left + horizon,
         rect(width: 100%, height: 3pt, fill: accent, stroke: none),
