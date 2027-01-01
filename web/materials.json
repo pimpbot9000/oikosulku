@@ -53,7 +53,7 @@
     "exercise_label": "Tehtävät – tiheys",
     "combined_label": "Teoria ja tiheystehtävät",
     "glossary": [
-      "chapters/vuorovaikutus ja voima sanasto.typ"
+      "glossaries/vuorovaikutus-ja-voima-fi-en.typ"
     ],
     "number": 3,
     "storytime": [
@@ -153,7 +153,8 @@
           "glossaries/vuorovaikutus-ja-voima-pt.typ"
         ]
       }
-    ]
+    ],
+    "glossary_label": "Sanasto – FI–EN"
   },
   {
     "title": "Energia",

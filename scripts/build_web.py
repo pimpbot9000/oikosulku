@@ -25,7 +25,7 @@ def variants(topic):
     for extra in topic.get("extras", []):
         yield slug + "-" + extra["slug"] + ".pdf", extra["label"], extra["files"], extra.get("outline", False), "extra", extra["label"]
     if topic.get("glossary"):
-        yield slug + "-sanasto.pdf", title + " – Sanasto", topic["glossary"], False, "glossary", "Sanasto"
+        yield slug + "-sanasto.pdf", title + " – " + topic.get("glossary_label", "Sanasto"), topic["glossary"], False, "glossary", topic.get("glossary_label", "Sanasto")
     for variant in topic.get("glossary_variants", []):
         yield slug + "-sanasto-" + variant["slug"] + ".pdf", title + " – Sanasto – " + variant["label"], variant["files"], False, "glossary-language", variant["label"]
     if topic.get("storytime"):
@@ -224,6 +224,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 

@@ -28,3 +28,24 @@
   )
 }
 
+
+#let make-bilingual-glossary() = {
+  let data = json("vuorovaikutus-ja-voima.json")
+  heading(level: 2, numbering: none, outlined: false, [Sanasto – Suomi–englanti])
+  set text(size: 10.5pt)
+  set par(leading: 0.3em, justify: false)
+  let cells = ()
+  for term in data.terms {
+    cells.push(text(lang: "fi", term.fi))
+    cells.push(text(lang: "en", term.en))
+  }
+  table(
+    columns: (1fr, 1fr),
+    inset: (x: 4pt, y: 4pt),
+    stroke: 0.5pt + gray,
+    align: left + horizon,
+    table.header([*Suomi*], [*English*]),
+    ..cells,
+  )
+}
+
