@@ -118,10 +118,7 @@
   
   set heading(numbering: "1.")
 
-  show heading.where(level: 2): set block(
-    above: 1.3em,
-    
-  )
+
   
   show heading.where(level: 2): it => [
     #set text(size: 13pt)

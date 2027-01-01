@@ -79,11 +79,12 @@ Liike voidaan luokitella eri lajeihin. Esimerkiksi kärpäsen pörrääminen sin
 Yleisemmin kappaleen liike voidaan luokitella kahteen ryhmään. Joko kappaleen liikkeessä ei tapahdu muutoksia (_tasainen liike_) tai sitten kappaleen liike muuttuu (_kiihtyvä liike_). Kiihtyväksi liikkeeksi luokitellaan myös liike, jossa liikesuunta muuttuu.
 
 #figure(
-  image("../images/motion/categories of motion.png", width: 70%),
+  image("../images/motion/categories of motion.png", width: 80%),
   caption: [Liike voidaan luokitella sen mukaan tapahtuuko kappaleen liikkeessä muutoksia vai ei.]
 )
 
-//#pagebreak()
+#pagebreak()
+
 == Tasainen liike
 
 #important[Jos kappaleen liike on suoraviivaista ja kappale liikkuu yhtä pitkinä aikaväleinä yhtä pitkän matkan, kappaleen liike on *tasaista* eli kappale liikkuu *vakionopeudella*.]
@@ -233,14 +234,14 @@ Tyydymme kuitenkin tarkastelemaan 1-ulotteista liikettä, eli suoraviivaista lii
 Alla on esimerkkinä 1-ulotteisesta liikkeestä kahden leppäkertun juoksukilpailu. Kuvattaessa ilmiötä on luontevaa päättää, että *origo* on punaisen leppäkertun lähtöpiste.
 
 #figure(pad(right: 3em,
-  image("../images/motion/uniform motion two lady bugs.png",width: 85%),), caption: [Kaksi leppäkerttua ottaa juoksukilpailun. Mustalla leppäkertulla on 5 cm:n etumatka. Kuvassa on leppäkerttujen sijainnit *sekunnin välein* ensimmäisen 4 sekunnin aikana. Punaisen leppäkertun lähtöpiste on valittu *origoksi*. Pohdi, voiko leppäkertun sijainti olla negatiivinen?]
+  image("../images/motion/uniform motion two lady bugs.png",width: 85%),), caption: [Kaksi leppäkerttua ottaa juoksukilpailun. Mustalla leppäkertulla on 5 cm:n etumatka. Kuvassa on leppäkerttujen sijainnit *sekunnin välein* ensimmäisen 4 sekunnin aikana. ]
 
 )
 #figure(kind: image,
   grid(
   columns: (1fr, 1fr))[
     #set text(size: 9pt)
-    #v(2em)
+    #v(0.5em)
 
     #table(columns: (6em, 6em, 6em),
           stroke: 0.5pt,
@@ -285,8 +286,8 @@ Alla on esimerkkinä 1-ulotteisesta liikkeestä kahden leppäkertun juoksukilpai
         mark-stroke: black,
         mark-size: 0.12,
       ),
-      width: 5.2,
-      height: 5.3
+      width: 8,
+      height: 8
     )
     
   ], caption: [Punaisen ja mustan leppäkertun sijainnit taulukoituna ja kuvaajana. Huomaa, että mustan leppäkertun liikettä kuvaava suora ei lähde origosta, sillä  sen sijainti ajanhetkellä 0 on 5 cm.  ]
@@ -312,9 +313,9 @@ Kun suureen tunnuksen eteen laitetaan symboli $Delta$, tällöin tarkoitetaan ky
 Esimerkiksi, jos tunnus $s$ tarkoittaa kappaleen _sijaintia_, tunnus $Delta s$ tarkoittaa _sijainnin muutosta._
 
 #figure(
-  image("../images/motion/uniform motion 2.png", width: 75%), caption: [Kuvassa 2 on leppäkertun sijainnit 2 sekunnin välein. Laskuesimerkissä #example-ref(<ladybug_velocity>) on laskettu leppäkertun nopeus aikavälillä 4...8 s.]
+  image("../images/motion/uniform motion 2.png", width: 80%), caption: [Kuvassa 2 on leppäkertun sijainnit 2 sekunnin välein. Laskuesimerkissä #example-ref(<ladybug_velocity>) on laskettu leppäkertun nopeus aikavälillä 4...8 s.]
 )<uniform_motion_2>
-
+#pagebreak()
 Tarkastellaan laskuesimerkkinä kuvan #fig_num(<uniform_motion_2>) tilannetta.
 #numbered-example(label: <ladybug_velocity>)[
 Leppäkertun nopeus aikavälillä 4...8 s:
@@ -341,6 +342,8 @@ Nokkela lukija huomaa, että leppäkertun liike on tasaista, joten tässä tilan
   Näin suureen muutos on positiivinen, jos suure kasvaa ja negatiivinen, jos suure pienenee.  
   
 ]
+
+\
 
 == Nopeuden määritys kuvaajasta - yleinen tapaus
 Tarkastellaan vielä, miten nopeus tietyllä aikavälillä määritetään kuvaajasta. Huomaa, että tällä menetelmällä voidaan määrittää nopeus myös tapauksissa, joissa kappaleen sijainti ajanhetkellä 0 ei ole origossa (vrt. esimerkki #example-ref(<determine_velocity_from_graph>)).
@@ -390,6 +393,7 @@ Tarkastellaan vielä, miten nopeus tietyllä aikavälillä määritetään kuvaa
 ])
 ]
 
+#pagebreak()
 #v(1em)
 Tätä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi. 
 #extra(title: "Kulmakertoimen avulla voidaan määrittää suureen kasvunopeus")[Kulmakerroin määritellään seuraavasti:
@@ -397,6 +401,7 @@ Tätä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi
 $
   k = frac(Delta y, Delta x)
 $
+#v(1em)
 ]
 
 
@@ -458,10 +463,7 @@ Aiemmat osiot käsittelivät ainoastaan tasaista liikettä. Nyt siirrämme miele
 
 
 
-#extra(title: "Miksi liikesuunnan muutos on kiihtyvää liikettä?")[#set text(size: 10pt)
-  
-  Jos tarkkoja ollaan, kappaleen nopeus on *vektorisuure*: nopeudella on *suuruus* ja *suunta*. Jos liikkeen suunta muuttuu, nopeusvektorin suunta muuttuu, ts. nopeus muuttuu. Näin ollen myös se, että kappaleen liikesuunta muuttuu, luokitellaan kiihtyvyydeksi. Tässä materiaalissa kuitenkin nopeutta on käsitelty ainoastaan *skalaarisuureena*, eli suureena, jolla on vain yksi ominaisuus, suuruus. 
-]
+
 
 == Kiihtyvä liike koordinaatistossa
 
@@ -559,7 +561,10 @@ Alla olevassa kuvassa on havainnollisettu sitä, miten aika-matka—koordinaatis
     ],caption: [Leppäkertun sijainnit tasaisin väliajoin kun leppäkertun liike on kiihtyvää. Huomataan jälleen, että yhtä pitkinä aikaväleinä kuljettu matka kasvaa nopeuden kasvaessa. ]
   )
 ]
-
+#extra(title: "Miksi liikesuunnan muutos on kiihtyvää liikettä?")[#set text(size: 10pt)
+  
+  Jos tarkkoja ollaan, kappaleen nopeus on *vektorisuure*: nopeudella on *suuruus* ja *suunta*. Jos liikkeen suunta muuttuu, nopeusvektorin suunta muuttuu, ts. nopeus muuttuu. Näin ollen myös se, että kappaleen liikesuunta muuttuu, luokitellaan kiihtyvyydeksi. Tässä materiaalissa kuitenkin nopeutta on käsitelty ainoastaan *skalaarisuureena*, eli suureena, jolla on vain yksi ominaisuus, suuruus. 
+]
 #figure(
   cplot(
         xmin: 0, xmax: 6,

@@ -29,13 +29,6 @@ Energian säilymislaki yleisessä muodossaan on fysiikassa vakiintunut vasta 180
   )
   
 ])
-#extra(title: "Noetherin teoreema")[
-  1900-luvun alun fysiikan uusien teorioiden (kvanttimekaniikka ja  suhteellisuusteoria) myötä syntyi tarve ymmärtää tarkemmin fysiikassa esiintyviä säilymislakeja#footnote[Fysiikassa on muitakin säilymislakeja kuin energian säilymislaki, kuten esimerkiksi _liikemäärän_ säilymislaki.].
-  
-  Vuonna 1918 *Emmy Noether* julkaisi teorian, jota nykyään kutsutaan Noetherin teoreemaksi. Noetherin teoreeman mukaan energian säilymislaki on seurausta luonnon aikasymmetriasta: fysiikan lait eivät muutu ajan myötä.
-  
-  Noetherin teoria antoi fysiikan säilymislaeille syvemmän teoreettisen perustan ja uudisti ymmärrystä fysiikan peruslaeista.
-]
 
 == Energian yksikkö
 
@@ -61,6 +54,14 @@ Joule yksikkönä on siis lyhenne kovin hankalan näköiselle SI-järjestelmän 
     image("../images/energy/joule.jpg"), caption: [James Joule tutki erityisesti lämpöön liittyviä ilmiöitä.]
   )
 ])
+
+#extra(title: "Noetherin teoreema")[
+  1900-luvun alun fysiikan uusien teorioiden (kvanttimekaniikka ja  suhteellisuusteoria) myötä syntyi tarve ymmärtää tarkemmin fysiikassa esiintyviä säilymislakeja#footnote[Fysiikassa on muitakin säilymislakeja kuin energian säilymislaki, kuten esimerkiksi _liikemäärän_ säilymislaki.].
+  
+  Vuonna 1918 *Emmy Noether* julkaisi teorian, jota nykyään kutsutaan Noetherin teoreemaksi. Noetherin teoreeman mukaan energian säilymislaki on seurausta luonnon aikasymmetriasta: fysiikan lait eivät muutu ajan myötä.
+  
+  Noetherin teoria antoi fysiikan säilymislaeille syvemmän teoreettisen perustan ja uudisti ymmärrystä fysiikan peruslaeista.
+]
 
 #pagebreak()
 
@@ -149,9 +150,9 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   image("../images/energy/conservation of energy 2.png",width: 70%), caption: [Polttomoottoriin liittyvä energiakaavio. Kemiallinen energia tarkoittaa polttoaineeseen varastoitunutta energiaa, joka vapautuu polttoaineen palaessa.]
 )],[
   
-    #v(0.5em)
+    #v(1em)
     #figure(
-      image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.],
+      image("../images/energy/potential energy 4.png", width: 100%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.],
       gap: 1.5em,
     )
   
@@ -426,18 +427,18 @@ Eri aineilla on erilainen kyky varastoida lämpöenergiaa. Tätä aineen ominais
 Ominaislämpökapasiteetin SI-järjestelmän mukainen yksikkö on
 
 $
-  frac("J", "kg" dot "K") = frac("J", "kg" dot degree"C")
+  frac("J", "kg" dot degree"C")
 $
 
 
 
-Yksikkö on melko hankalan näköinen, mutta käytännössä ominaislämpökapasiteetti SI-järjestelmän yksikön avulla ilmaistuna kertoo, *kuinka paljon kappaleeseen siirtyy lämpöenergiaa yhtä kilogrammaa kohti, kun kappaleen lämpötila kasvaa yhden celsiusasteen.*
+Yksikkö on melko hankalan näköinen, mutta käytännössä ominaislämpökapasiteetti SI-järjestelmän yksikön avulla ilmaistuna kertoo, kuinka paljon tiettyä ainetta olevaan  kappaleeseen siirtyy lämpöenergiaa yhtä kilogrammaa kohti, kun kappaleen lämpötila kasvaa yhden celsiusasteen.
 
 Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (tai siitä pois siirtyneen) lämpöenergian määrä laskea:
 
 #important[
 
-  Kappaleeseen siirtyneen tai kappaleesta pois siirtyneen *lämpöenergian määrä* voidaan laskea seuraavasti:
+  Kappaleeseen siirtyneen tai kappaleesta pois siirtyneen lämpöenergian määrä voidaan laskea seuraavasti:
 
   $
     Delta E = c dot m dot Delta T,
@@ -469,16 +470,8 @@ Vedellä on moniin muihin aineisiin verrattuna suuri ominaislämpökapasiteetti 
 Tunnusta $Delta E$ käytetään kuvaamaan kappaleeseen siirtyneen lämpöenergian määrää, koska kyseessä on kappaleeseen varastoituneen lämpöenergian muutos. Joissain oppikirjoissa käytetään tälle tunnusta $Q$.
   
 ]
-#pagebreak()
-#extra(title: "Ominaislämpökapasiteetti vs. lämpökapasiteetti")[
 
-Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan, kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
 
-$
-  C = c dot m = 4.19 frac("kJ", cancel("kg") dot degree"C") dot 100 med cancel("kg") = 419 thin frac("kJ", degree"C")
-$
-Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo, kuinka paljon kyseiseen vesimäärään siirtyy energiaa, kun sen lämpötila kasvaa yhden celsiusasteen.
-]
 == Aineen olomuodot
 
 Aine esiintyy tavallisimmin kolmessa olomuodossa, jotka ovat *kiinteä, neste* ja *kaasu*. Aineella on myös muitakin olomuotoja kuten plasma tai supraneste, jolla ei ole lainkaan "sisäistä kitkaa" eli viskositeettia. Supraneste pysyy jatkuvasti liikkeessä eikä edes suostu pysymään astiassa vaan karkaa!
@@ -491,13 +484,22 @@ Aine esiintyy tavallisimmin kolmessa olomuodossa, jotka ovat *kiinteä, neste* j
 #columns(2)[
 Jos vettä keittää kattilassa, vesi alkaa kiehumaan 100 celsiusasteen lämpötilassa. Kiehuessa veden lämpötila ei enää nouse. Kuitenkin kuumalta liedeltä siirtyy koko ajan energiaa veteen. Mihin tämä energia menee?
 
-Kuten kuvassa #fig_num(<phases>) on esitetty, energiaa *sitoutuu* eli varastoituu, kun vesi _höyrystyy_. Voidaan ajatella, että tämä energia käytetään vesimolekyylien välisten sidosten rikkomiseen, jotta vesimolekyylit pääsevät karkaamaan. Toisaalta ilmiö voidaan ymmärtää niin, että höyrystyneellä vedellä on *potentiaalienergiaa* nestemäisen olomuodon suhteen.
+Kuten kuvassa #fig_num(<phases>) on esitetty, energiaa *sitoutuu* eli varastoituu, kun vesi _höyrystyy_. Voidaan ajatella, että tämä energia käytetään vesimolekyylien välisten sidosten rikkomiseen, jotta vesimolekyylit pääsevät karkaamaan. Toisaalta ilmiö voidaan ymmärtää niin, että höyrystyneellä vedellä on *potentiaalienergiaa* nestemäisen olomuodon suhteen. #colbreak()
 
 Mikäli olomuodonmuutos tapahtuu toiseen suuntaan, sitoutunut energia *vapautuu*. Esimerkiksi kuuma vesihöyry _tiivistyy_ joutuessaan kosketukseen ihon kanssa.  Tällöin höyrystymisessä sitoutunut suuri määrä energiaa vapautuu ja iho palaa, auts!
 
 Myös veden jäätyminen vapauttaa energiaa. Järvien ja merten jäätyessä vapautuu suuri määrä energiaa pitäen pakkasukon loitolla. Keväällä vaikutus menee päinvastoin: jään sulaminen sitoo valtavasti energiaa, mikä hidastaa rannikkoalueiden lämpenemistä.
 ]
 
+#extra(title: "Ominaislämpökapasiteetti vs. lämpökapasiteetti")[
+
+Ominaislämpökapasiteetti kuvaa tietyn _aineen_ kykyä varastoida lämpöenergiaa, lämpökapasiteetti kuvaa tietyn _kappaleen_ kykyä varastoida lämpöenergiaa. Kappaleen lämpökapasiteetti saadaan, kun kerrotaan ominaislämpökapasiteetti kappaleen massalla. Lasketaan esimerkkinä veden lämpökapasiteetti, kun vettä on 100 litraa (100 kg):
+
+$
+  C = c dot m = 4.19 frac("kJ", cancel("kg") dot degree"C") dot 100 med cancel("kg") = 419 thin frac("kJ", degree"C")
+$
+Huomaa, että kilogrammat supistuivat laskussa. Tuloksen yksikköä tutkailemalla voi päätellä, että saatu lämpökapasiteetti siis kertoo, kuinka paljon kyseiseen vesimäärään siirtyy energiaa, kun sen lämpötila kasvaa yhden celsiusasteen.
+]
 
 == Haihtuminen
 
