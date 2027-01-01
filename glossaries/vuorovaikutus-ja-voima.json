@@ -515,7 +515,45 @@
         "diferença de pressão",
         "empuxo"
       ]
+    },
+    "vi": {
+      "label": "Vietnam",
+      "header": "Tiếng Việt",
+      "lang": "vi",
+      "rtl": false,
+      "terms": [
+        "đại lượng vật lý",
+        "đơn vị",
+        "tương tác",
+        "lực",
+        "mũi tên biểu diễn lực",
+        "đại lượng vectơ",
+        "hợp lực",
+        "chuyển động đều",
+        "chuyển động có gia tốc",
+        "vận tốc",
+        "gia tốc",
+        "khối lượng",
+        "lực hấp dẫn",
+        "định luật I Newton",
+        "định luật II Newton",
+        "định luật III Newton",
+        "lực phản tác dụng",
+        "trọng lượng",
+        "gia tốc rơi tự do",
+        "ma sát",
+        "lực cản không khí",
+        "lực cản lăn",
+        "lực pháp tuyến",
+        "khối lượng riêng",
+        "thể tích",
+        "áp suất",
+        "mét vuông",
+        "diện tích",
+        "áp suất khí quyển",
+        "chênh lệch áp suất",
+        "lực đẩy Archimedes"
+      ]
     }
   }
 }
-

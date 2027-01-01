@@ -619,7 +619,56 @@
         "múltiplo ou submúltiplo de uma unidade",
         "conversão de unidades"
       ]
+    },
+    "vi": {
+      "label": "Vietnam",
+      "header": "Tiếng Việt",
+      "lang": "vi",
+      "rtl": false,
+      "terms": [
+        "vật lý học",
+        "khoa học tự nhiên",
+        "khoa học tự nhiên thực nghiệm",
+        "hiện tượng tự nhiên",
+        "phương pháp khoa học",
+        "quan sát",
+        "nghiên cứu thực nghiệm",
+        "thí nghiệm",
+        "tính khách quan",
+        "khả năng tái lập",
+        "giả thuyết",
+        "kiểm nghiệm giả thuyết",
+        "lý thuyết",
+        "định luật vật lý",
+        "mô hình",
+        "phạm vi áp dụng của mô hình",
+        "dự đoán",
+        "phép đo",
+        "kết quả đo",
+        "điểm dữ liệu",
+        "sai số đo",
+        "hệ tọa độ",
+        "đồ thị",
+        "mối quan hệ giữa các đại lượng",
+        "quan hệ tuyến tính",
+        "quan hệ phi tuyến",
+        "khớp đường cong",
+        "quá khớp",
+        "khớp chưa đủ",
+        "thí nghiệm có kiểm soát",
+        "thay đổi",
+        "giữ không đổi",
+        "đại lượng vật lý",
+        "giá trị số",
+        "đơn vị",
+        "Hệ đơn vị quốc tế (SI)",
+        "đại lượng cơ bản",
+        "đại lượng dẫn xuất",
+        "đơn vị dẫn xuất",
+        "tiền tố đơn vị",
+        "đơn vị bội hoặc ước",
+        "chuyển đổi đơn vị"
+      ]
     }
   }
 }
-

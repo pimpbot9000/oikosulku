@@ -473,7 +473,42 @@
         "delta (Δ)",
         "inclinação"
       ]
+    },
+    "vi": {
+      "label": "Vietnam",
+      "header": "Tiếng Việt",
+      "lang": "vi",
+      "rtl": false,
+      "terms": [
+        "đại lượng vật lý",
+        "đơn vị",
+        "đồ thị",
+        "phép đo",
+        "điểm dữ liệu",
+        "mô hình",
+        "phạm vi áp dụng của mô hình",
+        "lý thuyết",
+        "định luật",
+        "giả thuyết",
+        "vận tốc",
+        "vận tốc trung bình",
+        "chuyển động đều",
+        "chuyển động có gia tốc",
+        "chuyển động có gia tốc không đổi",
+        "gia tốc",
+        "vị trí",
+        "thời gian",
+        "thời điểm",
+        "khoảng thời gian",
+        "gốc tọa độ",
+        "hệ tọa độ",
+        "chuyển động một chiều",
+        "chuyển động hai chiều",
+        "chuyển động ba chiều",
+        "độ dịch chuyển",
+        "delta (Δ)",
+        "hệ số góc"
+      ]
     }
   }
 }
-
