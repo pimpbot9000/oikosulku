@@ -26,6 +26,8 @@ def variants(topic):
         yield slug + "-" + extra["slug"] + ".pdf", extra["label"], extra["files"], extra.get("outline", False), "extra", extra["label"]
     if topic.get("glossary"):
         yield slug + "-sanasto.pdf", title + " – Sanasto", topic["glossary"], False, "glossary", "Sanasto"
+    for variant in topic.get("glossary_variants", []):
+        yield slug + "-sanasto-" + variant["slug"] + ".pdf", title + " – Sanasto – " + variant["label"], variant["files"], False, "glossary-language", variant["label"]
     if topic.get("storytime"):
         yield slug + "-storytime.pdf", title + " – Storytime", topic["storytime"], False, "storytime-archive" if topic.get("storytime_variants") else "storytime", "Storytime"
     for variant in topic.get("storytime_variants", []):
@@ -57,7 +59,7 @@ def wrapper(title, paths, outline, kind, topic_title, lang):
     ]
     if lang == "en":
         lines.append('#set text(lang: "en")')
-    if kind == "glossary":
+    if kind in ("glossary", "glossary-language"):
         lines.append('#set text(size: 10pt)')
         lines.append(f'#text(size: 17pt, weight: "bold")[{topic_title}]')
     elif kind == "exercises" and not any("exercises.typ" in p for p in paths):
@@ -82,12 +84,15 @@ def index_html(topics):
         esc = html.escape
         display_title = f'{topic["number"]}. {topic["title"]}' if "number" in topic else topic["title"]
         rows = []
+        language_rows = [f'<a class="material" href="pdf/{esc(filename)}"><span>{esc(label)}</span><span class="format">PDF <span aria-hidden="true">↓</span></span></a>' for filename, _, _, _, kind, label in data if kind == "glossary-language"]
         for filename, _, _, _, kind, label in data[1:]:
-            if kind == "storytime-archive":
+            if kind in ("storytime-archive", "glossary-language"):
                 continue
             rows.append(
                 f'<a class="material" href="pdf/{esc(filename)}"><span>{esc(label)}</span><span class="format">PDF <span aria-hidden="true">↓</span></span></a>'
             )
+            if kind == "glossary" and language_rows:
+                rows.append('<details class="language-list"><summary>Sanastot eri kielillä</summary>' + "".join(language_rows) + "</details>")
         note = f'<p class="note">{esc(topic["note"])}</p>' if topic.get("note") else ""
         cards.append(f'''<section class="topic" aria-labelledby="{esc(topic["slug"])}">
           <h2 id="{esc(topic["slug"])}"><a class="theory" href="pdf/{esc(theory[0])}"><span>{esc(display_title)}</span><span class="rule"></span><span class="format">Teoria · PDF <span aria-hidden="true">↓</span></span></a></h2>
@@ -131,6 +136,10 @@ def index_html(topics):
     .material::before { content:""; width:4px; height:4px; background:var(--accent); opacity:.75; border-radius:50%; flex:none; }
     .material > span:first-child { flex:1; }
     .material:hover { background:#151a1b; color:var(--ink); }
+    .language-list { margin:2px 0 3px 16px; }
+    .language-list summary { cursor:pointer; padding:8px 0; color:var(--text); }
+    .language-list summary:hover { color:var(--accent); }
+    .language-list .material { padding-left:16px; }
     .note { margin:0 0 3px; color:var(--muted); font-size:.84rem; }
     footer { border-top:1px solid var(--line); margin-top:42px; padding:22px 0 0; color:var(--muted); font-size:.8rem; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
     footer a { text-decoration:none; }
@@ -215,6 +224,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 

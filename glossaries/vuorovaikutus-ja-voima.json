@@ -1,0 +1,521 @@
+{
+  "terms": [
+    {
+      "fi": "suure",
+      "en": "physical quantity"
+    },
+    {
+      "fi": "yksikkö",
+      "en": "unit"
+    },
+    {
+      "fi": "vuorovaikutus",
+      "en": "interaction"
+    },
+    {
+      "fi": "voima",
+      "en": "force"
+    },
+    {
+      "fi": "voimanuoli",
+      "en": "force arrow"
+    },
+    {
+      "fi": "vektorisuure",
+      "en": "vector quantity"
+    },
+    {
+      "fi": "kokonaisvoima",
+      "en": "net force"
+    },
+    {
+      "fi": "tasainen liike",
+      "en": "uniform motion"
+    },
+    {
+      "fi": "kiihtyvä liike",
+      "en": "accelerated motion"
+    },
+    {
+      "fi": "nopeus",
+      "en": "velocity"
+    },
+    {
+      "fi": "kiihtyvyys",
+      "en": "acceleration"
+    },
+    {
+      "fi": "massa",
+      "en": "mass"
+    },
+    {
+      "fi": "painovoima",
+      "en": "gravity"
+    },
+    {
+      "fi": "Newtonin 1. laki",
+      "en": "Newton's first law"
+    },
+    {
+      "fi": "Newtonin 2. laki",
+      "en": "Newton's second law"
+    },
+    {
+      "fi": "Newtonin 3. laki",
+      "en": "Newton's third law"
+    },
+    {
+      "fi": "vastavoima",
+      "en": "reaction force"
+    },
+    {
+      "fi": "paino",
+      "en": "weight"
+    },
+    {
+      "fi": "putoamiskiihtyvyys",
+      "en": "acceleration of gravity"
+    },
+    {
+      "fi": "kitka",
+      "en": "friction"
+    },
+    {
+      "fi": "ilmanvastus",
+      "en": "air resistance"
+    },
+    {
+      "fi": "vierintävastus",
+      "en": "rolling resistance"
+    },
+    {
+      "fi": "tukivoima",
+      "en": "normal force"
+    },
+    {
+      "fi": "tiheys",
+      "en": "density"
+    },
+    {
+      "fi": "tilavuus",
+      "en": "volume"
+    },
+    {
+      "fi": "paine",
+      "en": "pressure"
+    },
+    {
+      "fi": "neliömetri",
+      "en": "square metre"
+    },
+    {
+      "fi": "pinta-ala",
+      "en": "area"
+    },
+    {
+      "fi": "ilmanpaine",
+      "en": "atmospheric pressure"
+    },
+    {
+      "fi": "paine-ero",
+      "en": "pressure difference"
+    },
+    {
+      "fi": "noste",
+      "en": "buoyancy"
+    }
+  ],
+  "languages": {
+    "selkosuomi": {
+      "label": "Selkosuomi",
+      "header": "Selkosuomi",
+      "lang": "fi",
+      "rtl": false,
+      "terms": [
+        "mitattava ominaisuus",
+        "mittaamisen sovittu yksikkö",
+        "kappaleet vaikuttavat toisiinsa",
+        "työntö tai veto",
+        "nuoli, joka näyttää voiman suunnan ja suuruuden",
+        "suure, jolla on suuruus ja suunta",
+        "kaikkien voimien vektorisumma",
+        "nopeus ja liikkeen suunta pysyvät samoina",
+        "nopeus tai liikkeen suunta muuttuu",
+        "liikkeen nopeus ja suunta",
+        "nopeuden muuttuminen ajan kuluessa",
+        "kappaleen hitauden mitta",
+        "kappaleita toisiaan kohti vetävä voima",
+        "ilman kokonaisvoimaa liike ei muutu",
+        "kokonaisvoima aiheuttaa kiihtyvyyden",
+        "voimat ovat yhtä suuret ja vastakkaissuuntaiset",
+        "toiseen kappaleeseen kohdistuva voimaparin voima",
+        "voima, jolla esimerkiksi Maa vetää kappaletta",
+        "kiihtyvyys vapaassa putoamisessa",
+        "pintojen liukumista vastustava voima",
+        "ilman aiheuttama vastus",
+        "vierimistä vastustava voima",
+        "pinnan kappaleeseen kohdistama kohtisuora voima",
+        "massa jaettuna tilavuudella",
+        "kappaleen tai aineen viemä tila",
+        "voima jaettuna pinta-alalla",
+        "pinta-alan yksikkö (m²)",
+        "pinnan suuruus",
+        "ilman aiheuttama paine",
+        "kahden paineen erotus",
+        "nesteen tai kaasun kappaleeseen kohdistama nostava voima"
+      ]
+    },
+    "uk": {
+      "label": "Ukraina",
+      "header": "Українська",
+      "lang": "uk",
+      "rtl": false,
+      "terms": [
+        "фізична величина",
+        "одиниця вимірювання",
+        "взаємодія",
+        "сила",
+        "стрілка, що позначає силу",
+        "векторна величина",
+        "рівнодійна сил",
+        "рівномірний рух",
+        "рух з прискоренням",
+        "швидкість",
+        "прискорення",
+        "маса",
+        "сила тяжіння",
+        "перший закон Ньютона",
+        "другий закон Ньютона",
+        "третій закон Ньютона",
+        "сила протидії",
+        "вага",
+        "прискорення вільного падіння",
+        "тертя",
+        "опір повітря",
+        "опір коченню",
+        "сила нормальної реакції опори",
+        "густина",
+        "об’єм",
+        "тиск",
+        "квадратний метр",
+        "площа",
+        "атмосферний тиск",
+        "різниця тисків",
+        "виштовхувальна сила"
+      ]
+    },
+    "ru": {
+      "label": "Venäjä",
+      "header": "Русский",
+      "lang": "ru",
+      "rtl": false,
+      "terms": [
+        "физическая величина",
+        "единица измерения",
+        "взаимодействие",
+        "сила",
+        "стрелка силы",
+        "векторная величина",
+        "равнодействующая сил",
+        "равномерное движение",
+        "движение с ускорением",
+        "скорость",
+        "ускорение",
+        "масса",
+        "сила тяжести",
+        "первый закон Ньютона",
+        "второй закон Ньютона",
+        "третий закон Ньютона",
+        "сила противодействия",
+        "вес",
+        "ускорение свободного падения",
+        "трение",
+        "сопротивление воздуха",
+        "сопротивление качению",
+        "сила нормальной реакции опоры",
+        "плотность",
+        "объём",
+        "давление",
+        "квадратный метр",
+        "площадь",
+        "атмосферное давление",
+        "разность давлений",
+        "выталкивающая сила"
+      ]
+    },
+    "ar": {
+      "label": "Arabia",
+      "header": "العربية",
+      "lang": "ar",
+      "rtl": true,
+      "terms": [
+        "كمية فيزيائية",
+        "وحدة قياس",
+        "تفاعل",
+        "قوة",
+        "سهم القوة",
+        "كمية متجهة",
+        "محصلة القوى",
+        "حركة منتظمة",
+        "حركة متسارعة",
+        "سرعة متجهة",
+        "تسارع",
+        "كتلة",
+        "قوة الجاذبية",
+        "قانون نيوتن الأول",
+        "قانون نيوتن الثاني",
+        "قانون نيوتن الثالث",
+        "قوة رد الفعل",
+        "وزن",
+        "تسارع السقوط الحر",
+        "احتكاك",
+        "مقاومة الهواء",
+        "مقاومة التدحرج",
+        "القوة العمودية",
+        "كثافة",
+        "حجم",
+        "ضغط",
+        "متر مربع",
+        "مساحة",
+        "ضغط جوي",
+        "فرق الضغط",
+        "قوة الطفو"
+      ]
+    },
+    "so": {
+      "label": "Somali",
+      "header": "Soomaali",
+      "lang": "so",
+      "rtl": false,
+      "terms": [
+        "tiro fiisigis ah oo la cabbiri karo",
+        "halbeeg",
+        "isdhexgal",
+        "xoog",
+        "fallaarta xoogga",
+        "cabbir leh baaxad iyo jiho",
+        "xoogga natiijada (wadarta xoogagga)",
+        "dhaqdhaqaaq xawaarihiisu iyo jihadiisu joogto yihiin",
+        "dhaqdhaqaaq leh dardargelin",
+        "xawaare jiho leh",
+        "dardargelin",
+        "cuf",
+        "xoogga cufisjiidadka",
+        "sharciga koowaad ee Newton",
+        "sharciga labaad ee Newton",
+        "sharciga saddexaad ee Newton",
+        "xoogga falcelinta",
+        "miisaan",
+        "dardargelinta dhicista xorta ah",
+        "isjiidjiid",
+        "iska caabbinta hawada",
+        "iska caabbinta rogrogashada",
+        "xoogga taageerada ee ku qotoma dusha",
+        "cufnaan",
+        "mug",
+        "cadaadis",
+        "mitir laba jibbaaran",
+        "bed",
+        "cadaadiska jawiga",
+        "farqiga cadaadiska",
+        "xoogga sabbaynta"
+      ]
+    },
+    "et": {
+      "label": "Viro",
+      "header": "Eesti",
+      "lang": "et",
+      "rtl": false,
+      "terms": [
+        "füüsikaline suurus",
+        "mõõtühik",
+        "vastastikmõju",
+        "jõud",
+        "jõunool",
+        "vektoriaalne suurus",
+        "resultantjõud",
+        "ühtlane liikumine",
+        "kiirendusega liikumine",
+        "kiirus",
+        "kiirendus",
+        "mass",
+        "raskusjõud",
+        "Newtoni I seadus",
+        "Newtoni II seadus",
+        "Newtoni III seadus",
+        "vastasjõud",
+        "kaal",
+        "vaba langemise kiirendus",
+        "hõõrdumine",
+        "õhutakistus",
+        "veeretakistus",
+        "toereaktsioon",
+        "tihedus",
+        "ruumala",
+        "rõhk",
+        "ruutmeeter",
+        "pindala",
+        "õhurõhk",
+        "rõhkude vahe",
+        "üleslükkejõud"
+      ]
+    },
+    "fa": {
+      "label": "Persia (farsi)",
+      "header": "فارسی",
+      "lang": "fa",
+      "rtl": true,
+      "terms": [
+        "کمیت فیزیکی",
+        "یکای اندازه‌گیری",
+        "برهم‌کنش",
+        "نیرو",
+        "پیکان نیرو",
+        "کمیت برداری",
+        "نیروی خالص",
+        "حرکت یکنواخت",
+        "حرکت شتاب‌دار",
+        "سرعت برداری",
+        "شتاب",
+        "جرم",
+        "نیروی گرانش",
+        "قانون اول نیوتن",
+        "قانون دوم نیوتن",
+        "قانون سوم نیوتن",
+        "نیروی واکنش",
+        "وزن",
+        "شتاب سقوط آزاد",
+        "اصطکاک",
+        "مقاومت هوا",
+        "مقاومت غلتشی",
+        "نیروی عمودی سطح",
+        "چگالی",
+        "حجم",
+        "فشار",
+        "متر مربع",
+        "مساحت",
+        "فشار جو",
+        "اختلاف فشار",
+        "نیروی شناوری"
+      ]
+    },
+    "sv": {
+      "label": "Ruotsi",
+      "header": "Svenska",
+      "lang": "sv",
+      "rtl": false,
+      "terms": [
+        "fysikalisk storhet",
+        "enhet",
+        "växelverkan",
+        "kraft",
+        "kraftpil",
+        "vektorstorhet",
+        "resulterande kraft",
+        "likformig rörelse",
+        "accelererad rörelse",
+        "hastighet",
+        "acceleration",
+        "massa",
+        "tyngdkraft",
+        "Newtons första lag",
+        "Newtons andra lag",
+        "Newtons tredje lag",
+        "motkraft",
+        "tyngd",
+        "tyngdacceleration",
+        "friktion",
+        "luftmotstånd",
+        "rullmotstånd",
+        "normalkraft",
+        "densitet",
+        "volym",
+        "tryck",
+        "kvadratmeter",
+        "area",
+        "lufttryck",
+        "tryckskillnad",
+        "lyftkraft"
+      ]
+    },
+    "zh": {
+      "label": "Kiina",
+      "header": "中文",
+      "lang": "zh",
+      "rtl": false,
+      "terms": [
+        "物理量",
+        "单位",
+        "相互作用",
+        "力",
+        "力的箭头",
+        "矢量",
+        "合力",
+        "匀速直线运动",
+        "变速运动",
+        "速度",
+        "加速度",
+        "质量",
+        "重力",
+        "牛顿第一定律",
+        "牛顿第二定律",
+        "牛顿第三定律",
+        "反作用力",
+        "重量",
+        "重力加速度",
+        "摩擦力",
+        "空气阻力",
+        "滚动阻力",
+        "支持力",
+        "密度",
+        "体积",
+        "压强",
+        "平方米",
+        "面积",
+        "大气压",
+        "压强差",
+        "浮力"
+      ]
+    },
+    "pt": {
+      "label": "Portugali",
+      "header": "Português",
+      "lang": "pt",
+      "rtl": false,
+      "terms": [
+        "grandeza física",
+        "unidade",
+        "interação",
+        "força",
+        "seta de força",
+        "grandeza vetorial",
+        "força resultante",
+        "movimento uniforme",
+        "movimento acelerado",
+        "velocidade",
+        "aceleração",
+        "massa",
+        "gravidade",
+        "primeira lei de Newton",
+        "segunda lei de Newton",
+        "terceira lei de Newton",
+        "força de reação",
+        "peso",
+        "aceleração da gravidade",
+        "atrito",
+        "resistência do ar",
+        "resistência ao rolamento",
+        "força normal",
+        "densidade",
+        "volume",
+        "pressão",
+        "metro quadrado",
+        "área",
+        "pressão atmosférica",
+        "diferença de pressão",
+        "empuxo"
+      ]
+    }
+  }
+}
+

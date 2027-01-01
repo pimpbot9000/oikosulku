@@ -81,6 +81,78 @@
           "storytime/vuorovaikutus-ja-voima-selkosuomi.typ"
         ]
       }
+    ],
+    "glossary_variants": [
+      {
+        "slug": "selkosuomi",
+        "label": "Selkosuomi",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-selkosuomi.typ"
+        ]
+      },
+      {
+        "slug": "uk",
+        "label": "Ukraina",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-uk.typ"
+        ]
+      },
+      {
+        "slug": "ru",
+        "label": "Venäjä",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-ru.typ"
+        ]
+      },
+      {
+        "slug": "ar",
+        "label": "Arabia",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-ar.typ"
+        ]
+      },
+      {
+        "slug": "so",
+        "label": "Somali",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-so.typ"
+        ]
+      },
+      {
+        "slug": "et",
+        "label": "Viro",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-et.typ"
+        ]
+      },
+      {
+        "slug": "fa",
+        "label": "Persia (farsi)",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-fa.typ"
+        ]
+      },
+      {
+        "slug": "sv",
+        "label": "Ruotsi",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-sv.typ"
+        ]
+      },
+      {
+        "slug": "zh",
+        "label": "Kiina",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-zh.typ"
+        ]
+      },
+      {
+        "slug": "pt",
+        "label": "Portugali",
+        "files": [
+          "glossaries/vuorovaikutus-ja-voima-pt.typ"
+        ]
+      }
     ]
   },
   {
