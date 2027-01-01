@@ -71,9 +71,12 @@ def wrapper(title, paths, outline, kind, topic_title, lang):
 def index_html(topics):
     cards = []
     for topic in topics:
+        if not topic.get("listed", True):
+            continue
         data = list(variants(topic))
         theory = data[0]
         esc = html.escape
+        display_title = f'{topic["number"]}. {topic["title"]}' if "number" in topic else topic["title"]
         rows = []
         for filename, _, _, _, kind, label in data[1:]:
             rows.append(
@@ -81,7 +84,7 @@ def index_html(topics):
             )
         note = f'<p class="note">{esc(topic["note"])}</p>' if topic.get("note") else ""
         cards.append(f'''<section class="topic" aria-labelledby="{esc(topic["slug"])}">
-          <h2 id="{esc(topic["slug"])}"><a class="theory" href="pdf/{esc(theory[0])}"><span>{esc(topic["title"])}</span><span class="rule"></span><span class="format">PDF <span aria-hidden="true">↓</span></span></a></h2>
+          <h2 id="{esc(topic["slug"])}"><a class="theory" href="pdf/{esc(theory[0])}"><span>{esc(display_title)}</span><span class="rule"></span><span class="format">Teoria · PDF <span aria-hidden="true">↓</span></span></a></h2>
           {note}
           {''.join(rows)}
         </section>''')
@@ -93,28 +96,29 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --cover-width:min(42vw,76svh); }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
-    .page { width:min(1220px,100%); margin:auto; padding:0 40px 32px; }
-    .header { display:flex; align-items:center; justify-content:space-between; gap:30px; min-height:82px; margin-bottom:44px; border-bottom:1px solid var(--line); }
-    .brand { display:flex; align-items:baseline; gap:16px; }
+    .page { margin-left:var(--cover-width); padding:0 clamp(28px,4vw,86px) 32px; }
+    .header { display:flex; align-items:center; justify-content:space-between; gap:14px 28px; flex-wrap:wrap; min-height:82px; padding:16px 0; margin-bottom:44px; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
     h1 { margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
     .subtitle { margin:0; font-size:0.86rem; color:var(--muted); }
     .tools { display:flex; align-items:center; gap:24px; flex-wrap:wrap; }
     .tools a { display:flex; align-items:center; gap:5px; font-size:0.9rem; font-weight:550; color:var(--text); text-decoration:none; white-space:nowrap; }
     .tools a:hover { color:var(--accent); }
     .tools a span { color:var(--accent); font-size:.8rem; }
-    .layout { display:grid; grid-template-columns: minmax(230px, 360px) minmax(0, 1fr); gap:68px; align-items:start; }
-    aside { position:sticky; top:20px; }
-    .cover { display:block; width:100%; height:auto; aspect-ratio:1055/1491; object-fit:contain; background:var(--paper); }
-    .cover-wrap { width:100%; margin:0; }
+    .layout { display:block; }
+    aside { position:fixed; inset:0 auto 0 0; width:var(--cover-width); height:100vh; height:100svh; overflow:hidden; background:var(--paper); }
+    .cover { display:block; width:100%; height:100%; object-fit:cover; object-position:center bottom; background:var(--paper); }
+    .cover-wrap { width:100%; height:100%; margin:0; }
     .topic { padding:0 0 22px; margin:0 0 24px; border-bottom:1px solid var(--line); }
     .topic:last-child { margin-bottom:0; border-bottom:0; }
     .topic h2 { margin:0 0 6px; font-size:clamp(1.1rem,2.3vw,1.35rem); line-height:1.4; font-weight:700; color:var(--ink); }
     .theory { display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .theory > span:first-child { min-width:0; }
     .theory .rule { min-width:10px; flex:1; height:2px; background:var(--accent); opacity:.7; }
     .theory:hover { color:var(--accent); }
     .format { color:var(--accent); font-size:0.74rem; font-weight:600; white-space:nowrap; letter-spacing:.025em; }
@@ -127,20 +131,20 @@ def index_html(topics):
     footer { border-top:1px solid var(--line); margin-top:42px; padding:22px 0 0; color:var(--muted); font-size:.8rem; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
     footer a { text-decoration:none; }
     footer a:hover { color:var(--accent); }
-    @media (max-width:950px) {
+    @media (max-width:1250px) {
       .brand { flex-direction:column; gap:4px; align-items:start; }
-      .layout { grid-template-columns:minmax(180px, 270px) minmax(0, 1fr); gap:35px; }
+      .header { margin-bottom:30px; }
       .tools { gap:16px; }
     }
-    @media (max-width:700px) {
-      .page { padding:0 20px 24px; }
+    @media (max-width:800px) {
+      .page { margin-left:0; padding:0 20px 24px; }
       .header { flex-direction:column; align-items:start; justify-content:center; gap:16px; padding:20px 0; margin-bottom:18px; }
       .brand { flex-direction:row; flex-wrap:wrap; gap:8px; align-items:baseline; }
       .tools { gap:18px; }
       .tools a { font-size:.86rem; }
-      .layout { grid-template-columns:1fr; gap:28px; }
-      aside { position:static; }
-      .cover-wrap { max-width:225px; }
+      aside { position:static; width:100%; height:auto; margin-bottom:28px; }
+      .cover-wrap { height:auto; }
+      .cover { height:auto; max-height:62svh; object-fit:contain; object-position:center; }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
       .theory { gap:8px; }
@@ -212,3 +216,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -1,10 +1,17 @@
 [
   {
+    "title": "Fysiikan peruskäsitteet",
+    "slug": "fysiikan-peruskasitteet",
+    "theory": [
+      "chapters/fysiikan peruskäsitteet.typ"
+    ],
+    "number": 0
+  },
+  {
     "title": "Fysiikka luonnontieteenä",
     "slug": "fysiikka-luonnontieteena",
     "theory": [
-      "chapters/fysiikka luonnontieteenä.typ",
-      "chapters/fysiikan peruskäsitteet.typ"
+      "chapters/fysiikka luonnontieteenä.typ"
     ],
     "exercises": [
       "exercises/fysiikka luonnontieteenä/fysiikka luonnontieteenä.typ"
@@ -17,7 +24,8 @@
           "exercises/fysiikka luonnontieteenä/extra-exercises.typ"
         ]
       }
-    ]
+    ],
+    "number": 1
   },
   {
     "title": "Liike",
@@ -30,7 +38,8 @@
     ],
     "glossary": [
       "chapters/liike-sanasto.typ"
-    ]
+    ],
+    "number": 2
   },
   {
     "title": "Vuorovaikutus ja voima",
@@ -45,17 +54,19 @@
     "combined_label": "Teoria ja tiheystehtävät",
     "glossary": [
       "chapters/vuorovaikutus ja voima sanasto.typ"
-    ]
+    ],
+    "number": 3
   },
   {
-    "title": "Energia ja lämpö",
+    "title": "Energia",
     "slug": "energia-ja-lampo",
     "theory": [
       "chapters/energia.typ"
-    ]
+    ],
+    "number": 4
   },
   {
-    "title": "Sähköoppi",
+    "title": "Sähkö",
     "slug": "sahkooppi",
     "theory": [
       "chapters/circuits.typ",
@@ -72,7 +83,8 @@
         ],
         "outline": true
       }
-    ]
+    ],
+    "number": 5
   },
   {
     "title": "Sähkömagnetismi",
@@ -80,7 +92,8 @@
     "theory": [
       "chapters/sähkömagnetismi.typ"
     ],
-    "note": "Materiaali täydentyy."
+    "note": "Materiaali täydentyy.",
+    "listed": false
   },
   {
     "title": "Motion (English)",
@@ -93,6 +106,7 @@
     ],
     "exercise_label": "Exercises",
     "combined_label": "Theory and exercises",
-    "lang": "en"
+    "lang": "en",
+    "listed": false
   }
 ]
