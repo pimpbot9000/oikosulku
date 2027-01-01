@@ -41,8 +41,8 @@
 //#include "exercises/liike/excercises en.typ"
 //#pagebreak()
 //#include "chapters/liike-sanasto.typ"
-//#include "chapters/vuorovaikutus ja voima.typ"
-//#include "chapters/vuorovaikutus ja voima sanasto.typ"
+#include "chapters/vuorovaikutus ja voima.typ"
+#include "chapters/vuorovaikutus ja voima sanasto.typ"
 //#include "exercises/mechanics/exercises easy.typ"
 
 

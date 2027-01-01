@@ -239,7 +239,7 @@ Alla on esimerkkinä 1-ulotteisesta liikkeestä kahden leppäkertun juoksukilpai
 )
 #figure(kind: image,
   grid(
-  columns: (1fr, 1fr))[
+  columns: (1fr, 1.4fr))[
     #set text(size: 9pt)
     #v(0.5em)
 
@@ -395,7 +395,8 @@ Tarkastellaan vielä, miten nopeus tietyllä aikavälillä määritetään kuvaa
 
 #pagebreak()
 #v(1em)
-Tätä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi. 
+Edellistä menetelmää matematiikassa kutsutaan *kulmakertoimen* määrittämiseksi. Fysikaalinen tulkinta kulmakertoimelle on suureen kasvunopeuden määritys.
+#v(1em)
 #extra(title: "Kulmakertoimen avulla voidaan määrittää suureen kasvunopeus")[Kulmakerroin määritellään seuraavasti:
 
 $

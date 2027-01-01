@@ -250,7 +250,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
     caption: [
       Jos kaksi hehkulamppua kytketään sarjaan, niiden muodostama kokonaisresistanssi on suurempi kuin yksittäisen lampun resistanssi, joten piirissä kulkee pienempi sähkövirta.  
     ],) <total_resistance>
-
+#v(1em)
 == Vastus on komponentti, jolla on vakioresistanssi
     
 #grid(
@@ -283,12 +283,12 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
   ],
 
   [
-    
+    #v(2em)
     #figure(
     image("../images/circuits/resistors.jpg", width: 90%),
     caption: [
       Vastuksia käsityön tunneilta kenties tuttuina _through hole_ -komponentteina. Raidat on värikoodeja, joista vastuksen resistanssin voi lukea. 
-    ],) <resistors>
+    ],gap: 2em) <resistors>
     
     
     \
@@ -298,7 +298,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
     caption: [
       _Ylhäällä_: vastuksen piirikaaviosymboli (IEC-standardi.) 
       _Alhaalla_: rityisesti Amerikassa käytettävä symboli vastukselle. Make Schematic Symbols Great Again!
-    ],) <resisstors2>
+    ],gap: 1.5em) <resisstors2>
   ]
 )
 #pagebreak()

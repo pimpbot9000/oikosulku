@@ -94,7 +94,7 @@
 
 show columns.where(count: 2): it => block(
   width: 100%,
-  inset: 0pt,
+  inset: 1pt,
   above: 0.8em,
   below: 0.8em,
   fill: gradient.linear(
