@@ -134,14 +134,14 @@
         columns: (8pt, auto, 1fr),
         column-gutter: 4pt,
         align: left + horizon,
-        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+        rect(width: 100%, height: 3pt, fill: accent, stroke: none),
         [
           #if it.numbering != none {
             counter(heading).display(it.numbering)
             h(0.3em)
           }#it.body
         ],
-        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+        rect(width: 100%, height: 3pt, fill: accent, stroke: none),
       ),
     )
   }
