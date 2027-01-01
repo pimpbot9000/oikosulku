@@ -69,8 +69,10 @@
   for (j, group) in groups.enumerate() {
     if j > 0 { pagebreak() }
     heading(level: 2, numbering: none, outlined: false, [Sanasto – #label])
-    text(weight: "semibold", size: 10.5pt, group.title)
-    v(3pt)
+    if j > 0 {
+      text(weight: "semibold", size: 10.5pt, group.title)
+      v(3pt)
+    }
     set text(size: 10.5pt)
     set par(leading: 0.3em, justify: false)
     let cells = ()
