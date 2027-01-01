@@ -109,7 +109,7 @@ def index_html(topics):
     .tools a span { color:var(--accent); font-size:.8rem; }
     .layout { display:grid; grid-template-columns: minmax(230px, 360px) minmax(0, 1fr); gap:68px; align-items:start; }
     aside { position:sticky; top:20px; }
-    .cover { display:block; width:100%; aspect-ratio:1055/1491; object-fit:contain; background:var(--paper); }
+    .cover { display:block; width:100%; height:auto; aspect-ratio:1055/1491; object-fit:contain; background:var(--paper); }
     .cover-wrap { width:100%; margin:0; }
     .topic { padding:0 0 22px; margin:0 0 24px; border-bottom:1px solid var(--line); }
     .topic:last-child { margin-bottom:0; border-bottom:0; }
