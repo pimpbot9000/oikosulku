@@ -114,42 +114,6 @@
     }
   ],
   "languages": {
-    "selkosuomi": {
-      "label": "Selkosuomi",
-      "header": "Selkosuomi",
-      "lang": "fi",
-      "rtl": false,
-      "terms": [
-        "mitattava ominaisuus",
-        "mittaamisen sovittu yksikkö",
-        "kuva, joka näyttää suureiden välisen yhteyden",
-        "suureen arvon selvittäminen mittaamalla",
-        "kuvaajaan merkitty mittaustulos",
-        "yksinkertaistettu kuvaus todellisuudesta",
-        "tilanteet, joissa malli toimii",
-        "tutkimukseen perustuva selitys",
-        "säännönmukaisuus luonnossa",
-        "arvaus, jota voidaan testata",
-        "liikkeen nopeus ja suunta",
-        "koko aikavälin keskimääräinen nopeus",
-        "nopeus ja liikkeen suunta pysyvät samoina",
-        "nopeus tai liikkeen suunta muuttuu",
-        "kiihtyvyys pysyy samana",
-        "nopeuden muuttuminen ajan kuluessa",
-        "paikka suhteessa sovittuun lähtöpisteeseen",
-        "tapahtumien kesto ja järjestys",
-        "tietty hetki",
-        "kahden ajanhetken välinen aika",
-        "koordinaatiston nollapiste",
-        "järjestelmä, jolla kuvataan sijainteja",
-        "liike suoraa pitkin",
-        "liike tasossa",
-        "liike avaruudessa",
-        "loppusijainnin ja alkusijainnin erotus",
-        "suureen muutosta kuvaava merkki",
-        "kuvaajan suoran jyrkkyyttä kuvaava luku"
-      ]
-    },
     "uk": {
       "label": "Ukraina",
       "header": "Українська",
