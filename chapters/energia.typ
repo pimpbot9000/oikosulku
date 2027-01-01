@@ -653,9 +653,10 @@ Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaali
 ][
   #v(1em)
   // https://commons.wikimedia.org/wiki/File%3ATrack_joint.jpg
-  #figure(image("../images/energy/track joint.png", width: 75%), caption: [Lähikuva kahden kiskopalkin liitoskohdasta. Lämpölaajenemisen vuoksi palkkien väliin on jätetty rako, muuten kiskot menisivät mutkalle laajetessaan.])
+  #figure(image("../images/energy/track joint.png", width: 85%), caption: [Lähikuva kahden kiskopalkin liitoskohdasta. Lämpölaajenemisen vuoksi palkkien väliin on jätetty rako, muuten kiskot menisivät mutkalle laajetessaan.],
+  gap: 1.5em)
 
-  #v(4em)
+  #v(2.5em)
   
   #figure(
     cplot(
