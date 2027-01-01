@@ -43,13 +43,6 @@
     "glossary_label": "Sanasto – FI–EN",
     "glossary_variants": [
       {
-        "slug": "selkosuomi",
-        "label": "Selkosuomi",
-        "files": [
-          "glossaries/liike-selkosuomi.typ"
-        ]
-      },
-      {
         "slug": "uk",
         "label": "Ukraina",
         "files": [
@@ -156,13 +149,6 @@
       }
     ],
     "glossary_variants": [
-      {
-        "slug": "selkosuomi",
-        "label": "Selkosuomi",
-        "files": [
-          "glossaries/vuorovaikutus-ja-voima-selkosuomi.typ"
-        ]
-      },
       {
         "slug": "uk",
         "label": "Ukraina",
@@ -282,4 +268,3 @@
     "listed": false
   }
 ]
-
