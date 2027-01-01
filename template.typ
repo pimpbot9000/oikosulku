@@ -118,7 +118,7 @@
   
   set heading(numbering: "1.")
 
-  // H2: uninterrupted pale cyan band behind the heading.
+  // H2: pale cyan band, interrupted by a white inset for the heading.
   show heading.where(level: 2): it => context {
     let accent = rgb("#AFE0EC")
     set text(size: 13pt, weight: "bold", fill: rgb("#102F3A"))
@@ -130,15 +130,20 @@
       below: 0.6em,
       breakable: false,
       sticky: true,
-    )[
-      #place(left + horizon, rect(width: 100%, height: 7pt, fill: accent, stroke: none))
-      #pad(left: 12pt, right: 4pt)[
-        #if it.numbering != none {
-          counter(heading).display(it.numbering)
-          h(0.3em)
-        }#it.body
-      ]
-    ]
+      grid(
+        columns: (8pt, auto, 1fr),
+        column-gutter: 4pt,
+        align: left + horizon,
+        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+        [
+          #if it.numbering != none {
+            counter(heading).display(it.numbering)
+            h(0.3em)
+          }#it.body
+        ],
+        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+      ),
+    )
   }
 
   // Numerointi muodossa luku.juokseva-numero
