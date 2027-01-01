@@ -1,4 +1,4 @@
-#let make-glossary(language, data-file: "vuorovaikutus-ja-voima.json") = {
+#let make-glossary(language, data-file: "vuorovaikutus-ja-voima.json", font-size: 10.5pt, row-inset: 4pt) = {
   let data = json(data-file)
   let choice = data.languages.at(language)
   let target-font = if choice.rtl {
@@ -10,7 +10,7 @@
   }
   let target(value) = text(font: target-font, lang: choice.lang, dir: if choice.rtl { rtl } else { ltr }, value)
   heading(level: 2, numbering: none, outlined: false, [Sanasto – #choice.label])
-  set text(size: 10.5pt)
+  set text(size: font-size)
   set par(leading: 0.3em, justify: false)
   let cells = ()
   for (i, term) in data.terms.enumerate() {
@@ -20,7 +20,7 @@
   }
   table(
     columns: (1fr, 1fr, 1.25fr),
-    inset: (x: 4pt, y: 4pt),
+    inset: (x: 4pt, y: row-inset),
     stroke: 0.5pt + gray,
     align: (left + horizon, left + horizon, if choice.rtl { right + horizon } else { left + horizon }),
     table.header([*Suomi*], [*English*], strong(target(choice.header))),
@@ -48,5 +48,6 @@
     ..cells,
   )
 }
+
 
 
