@@ -110,7 +110,7 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(60.8vw,89.6svh); }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#92999f; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(60.8vw,89.6svh); }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
     .book { position:fixed; inset:0 auto 0 0; width:var(--sidebar-width); padding:clamp(32px,9vh,110px) 0 0; pointer-events:none; }
