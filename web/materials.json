@@ -2,49 +2,95 @@
   {
     "title": "Fysiikka luonnontieteenä",
     "slug": "fysiikka-luonnontieteena",
-    "theory": ["chapters/fysiikka luonnontieteenä.typ", "chapters/fysiikan peruskäsitteet.typ"],
-    "exercises": ["exercises/fysiikka luonnontieteenä/fysiikka luonnontieteenä.typ"],
-    "extras": [{"label": "Lisätehtävät – koordinaatisto", "slug": "lisatehtavat", "files": ["exercises/fysiikka luonnontieteenä/extra-exercises.typ"]}]
+    "theory": [
+      "chapters/fysiikka luonnontieteenä.typ",
+      "chapters/fysiikan peruskäsitteet.typ"
+    ],
+    "exercises": [
+      "exercises/fysiikka luonnontieteenä/fysiikka luonnontieteenä.typ"
+    ],
+    "extras": [
+      {
+        "label": "Lisätehtävät – koordinaatisto",
+        "slug": "lisatehtavat",
+        "files": [
+          "exercises/fysiikka luonnontieteenä/extra-exercises.typ"
+        ]
+      }
+    ]
   },
   {
     "title": "Liike",
     "slug": "liike",
-    "theory": ["chapters/liike.typ"],
-    "exercises": ["exercises/liike/exercises.typ"],
-    "glossary": ["chapters/liike-sanasto.typ"],
-    "extras": [{"label": "Esipuhe", "slug": "esipuhe", "files": ["chapters/liike-esipuhe.typ"]}]
+    "theory": [
+      "chapters/liike.typ"
+    ],
+    "exercises": [
+      "exercises/liike/exercises.typ"
+    ],
+    "glossary": [
+      "chapters/liike-sanasto.typ"
+    ]
   },
   {
     "title": "Vuorovaikutus ja voima",
     "slug": "vuorovaikutus-ja-voima",
-    "theory": ["chapters/vuorovaikutus ja voima.typ"],
-    "exercises": ["exercises/mechanics/exercises easy.typ"],
+    "theory": [
+      "chapters/vuorovaikutus ja voima.typ"
+    ],
+    "exercises": [
+      "exercises/mechanics/exercises easy.typ"
+    ],
     "exercise_label": "Tehtävät – tiheys",
     "combined_label": "Teoria ja tiheystehtävät",
-    "glossary": ["chapters/vuorovaikutus ja voima sanasto.typ"]
+    "glossary": [
+      "chapters/vuorovaikutus ja voima sanasto.typ"
+    ]
   },
   {
     "title": "Energia ja lämpö",
     "slug": "energia-ja-lampo",
-    "theory": ["chapters/energia.typ"]
+    "theory": [
+      "chapters/energia.typ"
+    ]
   },
   {
     "title": "Sähköoppi",
     "slug": "sahkooppi",
-    "theory": ["chapters/circuits.typ", "chapters/power and energy.typ"],
-    "extras": [{"label": "Energia, lämpö ja sähköoppi", "slug": "energia-ja-sahkooppi", "files": ["chapters/energia.typ", "chapters/circuits.typ", "chapters/power and energy.typ"], "outline": true}]
+    "theory": [
+      "chapters/circuits.typ",
+      "chapters/power and energy.typ"
+    ],
+    "extras": [
+      {
+        "label": "Energia, lämpö ja sähköoppi",
+        "slug": "energia-ja-sahkooppi",
+        "files": [
+          "chapters/energia.typ",
+          "chapters/circuits.typ",
+          "chapters/power and energy.typ"
+        ],
+        "outline": true
+      }
+    ]
   },
   {
     "title": "Sähkömagnetismi",
     "slug": "sahkomagnetismi",
-    "theory": ["chapters/sähkömagnetismi.typ"],
+    "theory": [
+      "chapters/sähkömagnetismi.typ"
+    ],
     "note": "Materiaali täydentyy."
   },
   {
     "title": "Motion (English)",
     "slug": "motion-en",
-    "theory": ["chapters/motion.typ"],
-    "exercises": ["exercises/liike/excercises en.typ"],
+    "theory": [
+      "chapters/motion.typ"
+    ],
+    "exercises": [
+      "exercises/liike/excercises en.typ"
+    ],
     "exercise_label": "Exercises",
     "combined_label": "Theory and exercises",
     "lang": "en"

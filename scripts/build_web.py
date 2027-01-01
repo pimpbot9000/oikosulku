@@ -93,57 +93,64 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: light; --ink:#102f3a; --text:#28383e; --muted:#60737b; --accent:#afe0ec; --line:#dce7ea; --paper:#f8fafb; }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
     a { color:inherit; }
-    a:focus-visible { outline:3px solid #328c9f; outline-offset:4px; }
-    .page { width:min(1100px,100%); margin:auto; padding:48px 28px 32px; }
-    .header { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:33px; border-bottom:3px solid var(--accent); padding-bottom:18px; }
-    .brand { display:flex; align-items:baseline; gap:12px; }
-    h1 { margin:0; font-size:clamp(2rem,4vw,2.85rem); font-weight:750; letter-spacing:-.055em; line-height:1.05; color:var(--ink); }
-    .subtitle { margin:0; font-size:0.93rem; color:var(--muted); }
-    .layout { display:grid; grid-template-columns: minmax(210px, 300px) minmax(0, 1fr); gap:48px; align-items:start; }
-    aside { position:sticky; top:28px; }
-    .cover { display:block; width:100%; aspect-ratio:1055/1491; object-fit:cover; background:#000; box-shadow:0 10px 24px #102f3a26; border:1px solid #161616; }
-    .cover-wrap { max-width:300px; margin:0 auto 28px; }
-    .tools h2 { font-size:0.82rem; text-transform:uppercase; letter-spacing:.09em; color:var(--muted); margin:0 0 8px; }
-    .tools a { display:flex; align-items:center; justify-content:space-between; padding:11px 1px; border-bottom:1px solid var(--line); font-weight:600; color:var(--ink); text-decoration:none; }
-    .tools a:hover { color:#328c9f; }
-    .tools small { font-size:0.75rem; font-weight:400; color:var(--muted); }
-    .topic { padding:0 0 22px; margin:0 0 25px; border-bottom:1px solid var(--line); }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .page { width:min(1220px,100%); margin:auto; padding:0 40px 32px; }
+    .header { display:flex; align-items:center; justify-content:space-between; gap:30px; min-height:82px; margin-bottom:44px; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:baseline; gap:16px; }
+    h1 { margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
+    .subtitle { margin:0; font-size:0.86rem; color:var(--muted); }
+    .tools { display:flex; align-items:center; gap:24px; flex-wrap:wrap; }
+    .tools a { display:flex; align-items:center; gap:5px; font-size:0.9rem; font-weight:550; color:var(--text); text-decoration:none; white-space:nowrap; }
+    .tools a:hover { color:var(--accent); }
+    .tools a span { color:var(--accent); font-size:.8rem; }
+    .layout { display:grid; grid-template-columns: minmax(230px, 360px) minmax(0, 1fr); gap:68px; align-items:start; }
+    aside { position:sticky; top:20px; }
+    .cover { display:block; width:100%; aspect-ratio:1055/1491; object-fit:contain; background:var(--paper); }
+    .cover-wrap { width:100%; margin:0; }
+    .topic { padding:0 0 22px; margin:0 0 24px; border-bottom:1px solid var(--line); }
     .topic:last-child { margin-bottom:0; border-bottom:0; }
-    .topic h2 { margin:0 0 8px; font-size:clamp(1.05rem,2.2vw,1.35rem); line-height:1.4; font-weight:700; color:var(--ink); }
-    .theory { display:flex; align-items:center; gap:11px; text-decoration:none; }
-    .theory .rule { min-width:12px; flex:1; height:3px; background:var(--accent); }
-    .theory:hover { color:#267e91; }
-    .format { color:#3e7784; font-size:0.75rem; font-weight:600; white-space:nowrap; letter-spacing:.025em; }
-    .format span { font-size:1.08rem; margin-left:3px; }
-    .material { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:9px 0 9px 19px; text-decoration:none; color:var(--text); border-radius:4px; }
-    .material::before { content:""; width:4px; height:4px; background:#6baebd; border-radius:50%; flex:none; margin-right:0; }
+    .topic h2 { margin:0 0 6px; font-size:clamp(1.1rem,2.3vw,1.35rem); line-height:1.4; font-weight:700; color:var(--ink); }
+    .theory { display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .theory .rule { min-width:10px; flex:1; height:2px; background:var(--accent); opacity:.7; }
+    .theory:hover { color:var(--accent); }
+    .format { color:var(--accent); font-size:0.74rem; font-weight:600; white-space:nowrap; letter-spacing:.025em; }
+    .format span { font-size:1.05rem; margin-left:3px; }
+    .material { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 0 8px 16px; text-decoration:none; color:var(--text); border-radius:4px; }
+    .material::before { content:""; width:4px; height:4px; background:var(--accent); opacity:.75; border-radius:50%; flex:none; }
     .material > span:first-child { flex:1; }
-    .material:hover { background:#e9f4f6; color:var(--ink); }
+    .material:hover { background:#151a1b; color:var(--ink); }
     .note { margin:0 0 3px; color:var(--muted); font-size:.84rem; }
     footer { border-top:1px solid var(--line); margin-top:42px; padding:22px 0 0; color:var(--muted); font-size:.8rem; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
     footer a { text-decoration:none; }
-    footer a:hover { text-decoration:underline; }
-    @media (max-width:760px) {
-      .page { padding:25px 20px; }
-      .layout { grid-template-columns:1fr; gap:30px; }
-      aside { position:static; display:grid; grid-template-columns:minmax(104px,156px) minmax(0,1fr); gap:20px; align-items:start; }
-      .cover-wrap { margin:0; width:100%; }
-      .header { margin-bottom:22px; align-items:start; }
-      .brand { flex-direction:column; gap:6px; align-items:start; }
+    footer a:hover { color:var(--accent); }
+    @media (max-width:950px) {
+      .brand { flex-direction:column; gap:4px; align-items:start; }
+      .layout { grid-template-columns:minmax(180px, 270px) minmax(0, 1fr); gap:35px; }
+      .tools { gap:16px; }
+    }
+    @media (max-width:700px) {
+      .page { padding:0 20px 24px; }
+      .header { flex-direction:column; align-items:start; justify-content:center; gap:16px; padding:20px 0; margin-bottom:18px; }
+      .brand { flex-direction:row; flex-wrap:wrap; gap:8px; align-items:baseline; }
+      .tools { gap:18px; }
+      .tools a { font-size:.86rem; }
+      .layout { grid-template-columns:1fr; gap:28px; }
+      aside { position:static; }
+      .cover-wrap { max-width:225px; }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
-      .tools small { display:none; }
       .theory { gap:8px; }
       .theory .rule { min-width:4px; }
     }
     @media (max-width:360px) {
-      aside { grid-template-columns:100px 1fr; gap:12px; }
-      .page { padding:20px 14px; }
+      .page { padding:0 14px 20px; }
       .topic h2 { font-size:1rem; }
+      .tools { gap:12px; }
+      .tools a { font-size:.8rem; }
     }
   </style>
 </head>
@@ -151,16 +158,15 @@ def index_html(topics):
   <div class="page">
     <header class="header">
       <div class="brand"><h1>Oikosulku</h1><p class="subtitle">Fysiikan oppimateriaalit · 7.–9. luokka</p></div>
+      <nav class="tools" aria-label="Fysiikan työkalut">
+        <a href="https://fuzzplot.app/">FuzzPlot <span aria-hidden="true">↗</span></a>
+        <a href="https://fuzzmotion.app/">FuzzMotion <span aria-hidden="true">↗</span></a>
+        <a href="https://fuzzcircuit.app/">FuzzCircuit <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
     <div class="layout">
       <aside>
         <div class="cover-wrap"><img class="cover" src="web/kansi.webp" alt="Fysiikka 7.–9. luokka – kirjan kansi, jossa seisovien värähtelyjen Chladni-kuvioita" width="1055" height="1491"></div>
-        <nav class="tools" aria-label="Fysiikan työkalut">
-          <h2>Työkalut</h2>
-          <a href="https://fuzzplot.app/"><span>FuzzPlot <small> · Kuvaajat</small></span><span aria-hidden="true">↗</span></a>
-          <a href="https://fuzzmotion.app/"><span>FuzzMotion <small> · Liikeanalyysi</small></span><span aria-hidden="true">↗</span></a>
-          <a href="https://fuzzcircuit.app/"><span>FuzzCircuit <small> · Sähköpiirit</small></span><span aria-hidden="true">↗</span></a>
-        </nav>
       </aside>
       <main aria-label="Oppimateriaalit">
         ''' + "\n        ".join(cards) + '''
@@ -184,6 +190,10 @@ def main():
         return
     import typst
     (DIST / "pdf").mkdir(parents=True, exist_ok=True)
+    expected_pdfs = {variant[0] for topic in topics for variant in variants(topic)}
+    for old_pdf in (DIST / "pdf").glob("*.pdf"):
+        if old_pdf.name not in expected_pdfs:
+            old_pdf.unlink()
     (DIST / "web").mkdir(parents=True, exist_ok=True)
     (DIST / "index.html").write_text(index, encoding="utf-8")
     shutil.copyfile(ROOT / "web/kansi.webp", DIST / "web/kansi.webp")
