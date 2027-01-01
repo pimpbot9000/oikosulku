@@ -15,7 +15,7 @@
     .book-title::after { content:""; display:block; width:64px; height:1px; background:var(--muted); margin:28px 0 0; }
     .book-grade { margin:22px 0 0; font-size:clamp(.65rem,1.15vw,1.05rem); color:var(--muted); letter-spacing:.22em; }
     .book-art { margin:0; }
-    .book-art img { position:fixed; left:0; bottom:0; width:var(--art-width); height:auto; display:block; pointer-events:none; mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.32) 63%,transparent 100%),linear-gradient(to top,#000 0%,#000 38%,rgba(0,0,0,.7) 68%,transparent 100%); mask-composite:intersect; }
+    .book-art img { position:fixed; left:0; bottom:0; width:var(--art-width); height:auto; display:block; pointer-events:none; mask-image:linear-gradient(to right,#000 0,#000 calc(var(--sidebar-width) * .46),rgba(0,0,0,.58) calc(var(--sidebar-width) * .75),rgba(0,0,0,.12) var(--sidebar-width),rgba(0,0,0,.04) calc(var(--sidebar-width) + 14vw),transparent 100%),linear-gradient(to top,#000 0%,#000 38%,rgba(0,0,0,.7) 68%,transparent 100%); mask-composite:intersect; }
     .book-art figcaption { position:fixed; left:0; bottom:0; z-index:2; width:var(--sidebar-width); padding:26px clamp(16px,2vw,32px) 12px; background:linear-gradient(transparent,rgba(0,0,0,.88)); font-size:.8rem; color:#fff; line-height:1.5; text-shadow:0 1px 3px #000; pointer-events:auto; }
     .book-art figcaption a:hover { color:var(--accent); }
     a { color:inherit; }
@@ -67,7 +67,7 @@
       .book-name { font-size:clamp(1.8rem,8vw,3rem); }
       .book-grade { margin-top:12px; font-size:.8rem; }
       .book-title::after { margin-top:18px; }
-      .book-art img { width:100%; height:auto; opacity:.28; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
+      .book-art img { width:100%; height:auto; opacity:.14; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
       .book-art figcaption { position:relative; width:auto; padding:14px 0 0; background:none; font-size:.78rem; color:var(--muted); }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
