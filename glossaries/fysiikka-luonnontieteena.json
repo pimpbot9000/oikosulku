@@ -1,0 +1,173 @@
+{
+  "terms": [
+    {
+      "fi": "fysiikka",
+      "en": "physics"
+    },
+    {
+      "fi": "luonnontiede",
+      "en": "natural science"
+    },
+    {
+      "fi": "kokeellinen luonnontiede",
+      "en": "experimental natural science"
+    },
+    {
+      "fi": "luonnonilmiö",
+      "en": "natural phenomenon"
+    },
+    {
+      "fi": "tieteellinen menetelmä",
+      "en": "scientific method"
+    },
+    {
+      "fi": "havainto",
+      "en": "observation"
+    },
+    {
+      "fi": "kokeellinen tutkimus",
+      "en": "experimental research"
+    },
+    {
+      "fi": "koe",
+      "en": "experiment"
+    },
+    {
+      "fi": "objektiivisuus",
+      "en": "objectivity"
+    },
+    {
+      "fi": "toistettavuus",
+      "en": "reproducibility"
+    },
+    {
+      "fi": "hypoteesi",
+      "en": "hypothesis"
+    },
+    {
+      "fi": "hypoteesin testaaminen",
+      "en": "testing a hypothesis"
+    },
+    {
+      "fi": "teoria",
+      "en": "theory"
+    },
+    {
+      "fi": "fysiikan laki",
+      "en": "law of physics"
+    },
+    {
+      "fi": "malli",
+      "en": "model"
+    },
+    {
+      "fi": "mallin pätevyysalue",
+      "en": "domain of validity"
+    },
+    {
+      "fi": "ennuste",
+      "en": "prediction"
+    },
+    {
+      "fi": "mittaus",
+      "en": "measurement"
+    },
+    {
+      "fi": "mittaustulos",
+      "en": "measurement result"
+    },
+    {
+      "fi": "mittauspiste",
+      "en": "data point"
+    },
+    {
+      "fi": "mittausvirhe",
+      "en": "measurement error"
+    },
+    {
+      "fi": "koordinaatisto",
+      "en": "coordinate system"
+    },
+    {
+      "fi": "kuvaaja",
+      "en": "graph"
+    },
+    {
+      "fi": "suureiden välinen riippuvuus",
+      "en": "relationship between quantities"
+    },
+    {
+      "fi": "lineaarinen riippuvuus",
+      "en": "linear relationship"
+    },
+    {
+      "fi": "epälineaarinen riippuvuus",
+      "en": "nonlinear relationship"
+    },
+    {
+      "fi": "käyrän sovittaminen",
+      "en": "curve fitting"
+    },
+    {
+      "fi": "ylisovitus",
+      "en": "overfitting"
+    },
+    {
+      "fi": "alisovitus",
+      "en": "underfitting"
+    },
+    {
+      "fi": "kontrolloitu koe",
+      "en": "controlled experiment"
+    },
+    {
+      "fi": "varioida",
+      "en": "vary"
+    },
+    {
+      "fi": "vakioida",
+      "en": "keep constant"
+    },
+    {
+      "fi": "suure",
+      "en": "physical quantity"
+    },
+    {
+      "fi": "lukuarvo",
+      "en": "numerical value"
+    },
+    {
+      "fi": "yksikkö",
+      "en": "unit"
+    },
+    {
+      "fi": "SI-järjestelmä",
+      "en": "International System of Units (SI)"
+    },
+    {
+      "fi": "perussuure",
+      "en": "base quantity"
+    },
+    {
+      "fi": "johdannaissuure",
+      "en": "derived quantity"
+    },
+    {
+      "fi": "johdannaisyksikkö",
+      "en": "derived unit"
+    },
+    {
+      "fi": "etuliite",
+      "en": "unit prefix"
+    },
+    {
+      "fi": "kerrannaisyksikkö",
+      "en": "multiple or submultiple of a unit"
+    },
+    {
+      "fi": "yksikkömuunnos",
+      "en": "unit conversion"
+    }
+  ]
+}
+

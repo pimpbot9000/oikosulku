@@ -25,7 +25,11 @@
         ]
       }
     ],
-    "number": 1
+    "number": 1,
+    "glossary": [
+      "glossaries/fysiikka-luonnontieteena-fi-en.typ"
+    ],
+    "glossary_label": "Sanasto – FI–EN"
   },
   {
     "title": "Liike",
@@ -268,3 +272,4 @@
     "listed": false
   }
 ]
+
