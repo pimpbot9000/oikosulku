@@ -118,19 +118,33 @@
   
   set heading(numbering: "1.")
 
+  // H2: pale cyan band, interrupted by a white inset for the heading.
+  show heading.where(level: 2): it => context {
+    let accent = rgb("#AFE0EC")
+    set text(size: 13pt, weight: "bold", fill: rgb("#102F3A"))
+    set par(justify: false)
 
-  
-  show heading.where(level: 2): it => [
-    #set text(size: 13pt)
-    #it
-    
-    #v(-1.2em)
-    #line(
-      length: 100%,
-      stroke: 0.8pt + rgb("#5BA9B8"),
+    block(
+      width: 100%,
+      above: 1.3em,
+      below: 0.6em,
+      breakable: false,
+      sticky: true,
+      grid(
+        columns: (8pt, auto, 1fr),
+        column-gutter: 4pt,
+        align: left + horizon,
+        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+        [
+          #if it.numbering != none {
+            counter(heading).display(it.numbering)
+            h(0.3em)
+          }#it.body
+        ],
+        rect(width: 100%, height: 7pt, fill: accent, stroke: none),
+      ),
     )
-    #v(0.0em)
-  ]
+  }
 
   // Numerointi muodossa luku.juokseva-numero
   set figure(
