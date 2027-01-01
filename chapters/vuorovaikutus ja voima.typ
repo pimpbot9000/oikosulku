@@ -20,11 +20,11 @@ Tämä ajatus vaikutti myöhemmin myös *valistuksen ajan* filosofiaan ja yhteis
 Lyhyesti voidaan sanoa, että Newton jatkoi esimerkiksi *Galileo Galilein* viitoittamalla polulla mutta teki valtavan harppauksen eteenpäin. Newton antoikin tunnustuksen edeltäjilleen: "Jos olen nähnyt pitemmälle kuin muut, se johtuu siitä että olen seissyt jättiläisten hartioilla."
 ],[
   #figure(
-    image("../images/intro to physics/Newton portrait.jpg"), caption: [Newtonin muotokuva vuodelta papu. Newtonia yleisesti pidetään merkittävimpänä koskaan eläneenä tiedemiehenä.]
+    image("../images/intro to physics/Newton portrait.jpg"), caption: [Newtonin muotokuva vuodelta papu. Newtonia yleisesti pidetään merkittävimpänä koskaan eläneenä tiedemiehenä.], gap: 1.2em
   )
   #v(1em)
   #figure(
-    image("../images/intro to physics/Newtons principia.png"), caption: [Newton julkaisi mullistavat löytönsä vuonna 1687 kirjassaan _Luonnonfilosofian matemaattiset periaatteet_.]
+    image("../images/intro to physics/Newtons principia.png"), caption: [Newton julkaisi mullistavat löytönsä vuonna 1687 kirjassaan _Luonnonfilosofian matemaattiset periaatteet_.], gap: 1.2em
   )
   
 ])
@@ -300,8 +300,8 @@ Tarkastellaan vielä muutamia esimerkkejä tilanteista, joita on suhteellisen he
         axis-y-pos: "left",
 
         (fn: t => f(t)),
-        width: 6,
-        height: 5.5,
+        width: 5.5,
+        height: 5,
         line-plot(((0.5, 0), (0.5, 3)), mark-size: 0, stroke: (paint: black, dash: "dashed"),),
         line-plot(((0.6, 2.4),), mark-size: 0, stroke: (paint: black, dash: "dashed"), label: "vakionopeus"),
         line-plot(((0.7, 2.0),), mark-size: 0, stroke: (paint: black, dash: "dashed"), label: [$F_("kok") = 0$])
@@ -317,13 +317,13 @@ Tarkastellaan vielä muutamia esimerkkejä tilanteista, joita on suhteellisen he
     left: 15pt,
     right: 15pt,
   ),
-    image("../images/mechanics/supporting force.png"), width: 95%),caption: [Jos kappale on paikoillaan esimerkiksi pöydällä, kappaleeseen vaikuttavia voimia ovat paino ja pöydän kappaleeseen kohdistava voima eli *tukivoima*. Voimat ovat yhtä suuret, joten kokonaisvoima on 0.]
+    image("../images/mechanics/supporting force.png"), width: 88%),caption: [Jos kappale on paikoillaan esimerkiksi pöydällä, kappaleeseen vaikuttavia voimia ovat paino ja pöydän kappaleeseen kohdistava voima eli *tukivoima*. Voimat ovat yhtä suuret, joten kokonaisvoima on 0.]
   )
   
 ]
 #v(1em)
 #figure(
-  image("../images/mechanics/buck.png", width: 45%),
+  image("../images/mechanics/buck.png", width: 35%),
   caption: [Jäällä liukuvaan jääkiekkoon vaikuttaa kolme voimaa: paino, tukivoima ja kitka (minimaalista ilmanvastusta ei ole huomioitu). Huomaa että mitään oikealle suuntautuvaa "liikettä ylläpitävää voimaa" ei ole. Sen sijaan kitka jarruttaa kiekon liikettä (Newtonin 2. laki). Paino ja tukivoima kumoavat toisensa.]
 )
 #pagebreak()
