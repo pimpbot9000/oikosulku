@@ -36,10 +36,10 @@ Edellä esitetty määritelmä kappaleen nopeudelle voidaan esittää käyttäm�
   Yllä olevassa yhtälössä $v$ = nopeus, $t$ = aika ja $s$ = matka.
 ]
 
-#important[
+
 *Huom*! Tässä kirjassa noudatetaan standardin mukaista merkintätapaa: suureen tunnukset kirjoitetaan _kursiivilla_, kun taas yksiköt kirjoitetaan tavallisella kirjasintyylillä.
   
-]
+
 
 #extra(title: "Vauhti ja nopeus")[#set text(size: 9.9pt)
 
@@ -663,6 +663,12 @@ Jos ymmärsi edellisen, voi ymmärtää myös kiihtyvyyden SI-järjestelmän muk
 
 Kiihtyvyyden SI-järjestelmän yksikkö kuitenkin kirjoitetaan useimmiten sen matemaattisesti yhtäpitävässä muodossa, joka on esitelty alla.
 
+
+
+
+
+#v(1em)
+
 #important[*Kiihtyvyyden SI-järjestelmän yksikön* eri esitystavat:
 
 $
@@ -673,7 +679,7 @@ $
 ]
 
 
-
+#v(1em)
 #numbered-example[
   Auto liikkuu nopeudella 10 m/s. Autoilija aikoo ohittaa edellä kulkevan auton ja autoilija painaa kaasua. 3,5 sekunnin kuluttua auton nopeus on 15 m/s. Lasketaan auton kiihtyvyys.
 
@@ -697,11 +703,11 @@ $
     attach(frac(frac("m", "s"), "s"), tl: "s)") = frac("s" dot "m"/"s", "s" dot "s") = frac("m", med  med "s"^2 )
   $
 ]
-#v(2em)
+#v(1em)
 #extra(title: "Fun fact!")[
 
   #grid(columns: (2.5fr, 1fr), gutter: 1em, [
-  #v(0.51em)
+  #v(0.5em)
   Miksi $Delta$, eli kreikan kielen iso d, on valittu aikoinaan kuvaamaan suureen muutosta#footnote[...älä sekoita tätä suomalaiseen laulajalegendaan (Iso D eli Danny)]? Oletettavasti, koska jonkin suureen muutos on yhtä suuri kuin kahden suuren arvon erotus, joka on englanniksi _difference_ ja latinaksi _differentia_. 
   
   Delta taas tarkoittaa monessa kielessä _suistoa_, eli jokimuodostelmaa jonka jotkin isot joet tekevät laskeutuessaan mereen. Suisto on nimetty kreikan kielen kirjaimen mukaan. Kuvasta ehkä huomaat samankaltaisuuden kirjaimen ja luonnonmuodostelman välillä.], [

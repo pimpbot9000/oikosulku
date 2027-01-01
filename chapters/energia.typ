@@ -444,7 +444,7 @@ Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (t
   $
   missä $c$ on aineen ominaislämpökapasiteetti, $m$ kappaleen massa ja $Delta T$ kappaleen lämpötilan muutos.
 ]
-
+#v(1em)
 #numbered-example[
   Lasketaan, kuinka paljon veteen siirtyy energiaa, jos vettä on 1,5 litraa, sen lämpötila on 25 $degree$C ja vesi kuumennetaan kiehuvaksi. Veden ominaislämpökapasiteetti tunnetaan.
 
@@ -453,18 +453,17 @@ Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (t
   Vesimäärän massa: $m = 1.5 "kg"$
 
   Veden ominaislämpökapasiteetti: $c = 4.19 frac("kJ", "kg" dot degree"C")$
-
-  \
   $
     Delta E = c dot m dot Delta T = 4.19 frac("kJ", "kg" dot degree"C") dot 1.5 "kg" dot 75 med degree"C" = 471.375 "kJ" approx 470 "kJ" 
   $
 
   *Huom!* Nokkela lukija hoksaa, että kilogrammat ja celsiusasteet supistuvat!
 ]
+#v(1em)
 Mitä mitä suurempi aineen ominaislämpökapasiteetti on, sitä hitaammin kappale jäähtyy tai lämpenee.
 
 Vedellä on moniin muihin aineisiin verrattuna suuri ominaislämpökapasiteetti eli vesi varastoi paljon energiaa itseensä. Ihmisen ruumiista on 60 % vettä. Veden suuri ominaislämpökapasiteetti siis auttaa ihmisen elimistöä ylläpitämään vakiolämpötilaa.
-
+#v(1em)
 #extra(title: [Miksi $Delta E$?])[
 
 Tunnusta $Delta E$ käytetään kuvaamaan kappaleeseen siirtyneen lämpöenergian määrää, koska kyseessä on kappaleeseen varastoituneen lämpöenergian muutos. Joissain oppikirjoissa käytetään tälle tunnusta $Q$.
