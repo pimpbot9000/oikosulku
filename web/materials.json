@@ -320,18 +320,6 @@
       "chapters/circuits.typ",
       "chapters/power and energy.typ"
     ],
-    "extras": [
-      {
-        "label": "Energia, lämpö ja sähköoppi",
-        "slug": "energia-ja-sahkooppi",
-        "files": [
-          "chapters/energia.typ",
-          "chapters/circuits.typ",
-          "chapters/power and energy.typ"
-        ],
-        "outline": true
-      }
-    ],
     "number": 5,
     "glossary": [
       "glossaries/sahkooppi-fi-en.typ"
