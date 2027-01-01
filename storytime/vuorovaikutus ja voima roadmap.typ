@@ -1,3 +1,5 @@
+#import "../roadmap.typ": roadmap
+
 #let c = (
   (
     q: [Miten liike luokitellaan?],

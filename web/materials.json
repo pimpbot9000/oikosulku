@@ -55,7 +55,10 @@
     "glossary": [
       "chapters/vuorovaikutus ja voima sanasto.typ"
     ],
-    "number": 3
+    "number": 3,
+    "storytime": [
+      "storytime/vuorovaikutus ja voima roadmap.typ"
+    ]
   },
   {
     "title": "Energia",
@@ -110,3 +113,4 @@
     "listed": false
   }
 ]
+

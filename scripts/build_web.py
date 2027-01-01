@@ -26,6 +26,8 @@ def variants(topic):
         yield slug + "-" + extra["slug"] + ".pdf", extra["label"], extra["files"], extra.get("outline", False), "extra", extra["label"]
     if topic.get("glossary"):
         yield slug + "-sanasto.pdf", title + " – Sanasto", topic["glossary"], False, "glossary", "Sanasto"
+    if topic.get("storytime"):
+        yield slug + "-storytime.pdf", title + " – Storytime", topic["storytime"], False, "storytime", "Storytime"
 
 
 def typst_str(s):
@@ -209,5 +211,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
