@@ -1,0 +1,479 @@
+{
+  "terms": [
+    {
+      "fi": "suure",
+      "en": "physical quantity"
+    },
+    {
+      "fi": "yksikkö",
+      "en": "unit"
+    },
+    {
+      "fi": "kuvaaja",
+      "en": "graph"
+    },
+    {
+      "fi": "mittaus",
+      "en": "measurement"
+    },
+    {
+      "fi": "mittauspiste",
+      "en": "data point"
+    },
+    {
+      "fi": "malli",
+      "en": "model"
+    },
+    {
+      "fi": "mallin pätevyysalue",
+      "en": "domain of validity"
+    },
+    {
+      "fi": "teoria",
+      "en": "theory"
+    },
+    {
+      "fi": "laki",
+      "en": "law"
+    },
+    {
+      "fi": "hypoteesi",
+      "en": "hypothesis"
+    },
+    {
+      "fi": "nopeus",
+      "en": "velocity"
+    },
+    {
+      "fi": "keskinopeus",
+      "en": "average velocity"
+    },
+    {
+      "fi": "tasainen liike",
+      "en": "uniform motion"
+    },
+    {
+      "fi": "kiihtyvä liike",
+      "en": "accelerated motion"
+    },
+    {
+      "fi": "tasaisesti kiihtyvä liike",
+      "en": "uniformly accelerated motion"
+    },
+    {
+      "fi": "kiihtyvyys",
+      "en": "acceleration"
+    },
+    {
+      "fi": "sijainti",
+      "en": "position"
+    },
+    {
+      "fi": "aika",
+      "en": "time"
+    },
+    {
+      "fi": "ajanhetki",
+      "en": "point in time"
+    },
+    {
+      "fi": "aikaväli",
+      "en": "time interval"
+    },
+    {
+      "fi": "origo",
+      "en": "origin"
+    },
+    {
+      "fi": "koordinaatisto",
+      "en": "coordinate system"
+    },
+    {
+      "fi": "yksiulotteinen liike",
+      "en": "one-dimensional motion"
+    },
+    {
+      "fi": "kaksiulotteinen liike",
+      "en": "two-dimensional motion"
+    },
+    {
+      "fi": "kolmiulotteinen liike",
+      "en": "three-dimensional motion"
+    },
+    {
+      "fi": "sijainnin muutos",
+      "en": "displacement"
+    },
+    {
+      "fi": "delta (Δ)",
+      "en": "delta (Δ)"
+    },
+    {
+      "fi": "kulmakerroin",
+      "en": "slope"
+    }
+  ],
+  "languages": {
+    "selkosuomi": {
+      "label": "Selkosuomi",
+      "header": "Selkosuomi",
+      "lang": "fi",
+      "rtl": false,
+      "terms": [
+        "mitattava ominaisuus",
+        "mittaamisen sovittu yksikkö",
+        "kuva, joka näyttää suureiden välisen yhteyden",
+        "suureen arvon selvittäminen mittaamalla",
+        "kuvaajaan merkitty mittaustulos",
+        "yksinkertaistettu kuvaus todellisuudesta",
+        "tilanteet, joissa malli toimii",
+        "tutkimukseen perustuva selitys",
+        "säännönmukaisuus luonnossa",
+        "arvaus, jota voidaan testata",
+        "liikkeen nopeus ja suunta",
+        "koko aikavälin keskimääräinen nopeus",
+        "nopeus ja liikkeen suunta pysyvät samoina",
+        "nopeus tai liikkeen suunta muuttuu",
+        "kiihtyvyys pysyy samana",
+        "nopeuden muuttuminen ajan kuluessa",
+        "paikka suhteessa sovittuun lähtöpisteeseen",
+        "tapahtumien kesto ja järjestys",
+        "tietty hetki",
+        "kahden ajanhetken välinen aika",
+        "koordinaatiston nollapiste",
+        "järjestelmä, jolla kuvataan sijainteja",
+        "liike suoraa pitkin",
+        "liike tasossa",
+        "liike avaruudessa",
+        "loppusijainnin ja alkusijainnin erotus",
+        "suureen muutosta kuvaava merkki",
+        "kuvaajan suoran jyrkkyyttä kuvaava luku"
+      ]
+    },
+    "uk": {
+      "label": "Ukraina",
+      "header": "Українська",
+      "lang": "uk",
+      "rtl": false,
+      "terms": [
+        "фізична величина",
+        "одиниця вимірювання",
+        "графік",
+        "вимірювання",
+        "точка вимірювання",
+        "модель",
+        "область застосовності моделі",
+        "теорія",
+        "закон",
+        "гіпотеза",
+        "швидкість",
+        "середня швидкість",
+        "рівномірний рух",
+        "рух з прискоренням",
+        "рівноприскорений рух",
+        "прискорення",
+        "положення",
+        "час",
+        "момент часу",
+        "проміжок часу",
+        "початок координат",
+        "система координат",
+        "одновимірний рух",
+        "двовимірний рух",
+        "тривимірний рух",
+        "переміщення",
+        "дельта (Δ)",
+        "кутовий коефіцієнт"
+      ]
+    },
+    "ru": {
+      "label": "Venäjä",
+      "header": "Русский",
+      "lang": "ru",
+      "rtl": false,
+      "terms": [
+        "физическая величина",
+        "единица измерения",
+        "график",
+        "измерение",
+        "точка измерения",
+        "модель",
+        "область применимости",
+        "теория",
+        "закон",
+        "гипотеза",
+        "скорость",
+        "средняя скорость",
+        "равномерное движение",
+        "ускоренное движение",
+        "равноускоренное движение",
+        "ускорение",
+        "положение",
+        "время",
+        "момент времени",
+        "интервал времени",
+        "начало координат",
+        "система координат",
+        "одномерное движение",
+        "двумерное движение",
+        "трёхмерное движение",
+        "перемещение",
+        "дельта (Δ)",
+        "угловой коэффициент"
+      ]
+    },
+    "ar": {
+      "label": "Arabia",
+      "header": "العربية",
+      "lang": "ar",
+      "rtl": true,
+      "terms": [
+        "كمية فيزيائية",
+        "وحدة قياس",
+        "رسم بياني",
+        "قياس",
+        "نقطة قياس",
+        "نموذج",
+        "مجال الصلاحية",
+        "نظرية",
+        "قانون",
+        "فرضية",
+        "السرعة",
+        "السرعة المتوسطة",
+        "حركة منتظمة",
+        "حركة متسارعة",
+        "حركة بتسارع منتظم",
+        "التسارع",
+        "الموضع",
+        "الزمن",
+        "لحظة زمنية",
+        "الفترة الزمنية",
+        "نقطة الأصل",
+        "نظام الإحداثيات",
+        "حركة أحادية البعد",
+        "حركة ثنائية البعد",
+        "حركة ثلاثية الأبعاد",
+        "الإزاحة",
+        "دلتا (Δ)",
+        "الميل"
+      ]
+    },
+    "so": {
+      "label": "Somali",
+      "header": "Soomaali",
+      "lang": "so",
+      "rtl": false,
+      "terms": [
+        "tiro fiisigis ah oo la cabbiri karo",
+        "halbeeg",
+        "garaaf",
+        "cabbirid",
+        "barta xogta",
+        "moodeel (qaab tusaale ah)",
+        "xadka uu moodeelku ku shaqeeyo",
+        "aragti",
+        "sharci",
+        "mala-awaal la tijaabin karo",
+        "xawaare jiho leh",
+        "celceliska xawaaraha",
+        "dhaqdhaqaaq xawaarihiisu iyo jihadiisu joogto yihiin",
+        "dhaqdhaqaaq leh dardargelin",
+        "dhaqdhaqaaq leh dardargelin joogto ah",
+        "dardargelin",
+        "meel ama boos",
+        "waqti",
+        "waqti gaar ah",
+        "muddada u dhexaysa laba waqti",
+        "barta eber ee isku-duwayaasha",
+        "nidaamka isku-duwayaasha",
+        "dhaqdhaqaaq hal-cabbir ah",
+        "dhaqdhaqaaq laba-cabbir ah",
+        "dhaqdhaqaaq saddex-cabbir ah",
+        "isbeddelka booska",
+        "delta (Δ)",
+        "jiirada xariiqda"
+      ]
+    },
+    "et": {
+      "label": "Viro",
+      "header": "Eesti",
+      "lang": "et",
+      "rtl": false,
+      "terms": [
+        "füüsikaline suurus",
+        "mõõtühik",
+        "graafik",
+        "mõõtmine",
+        "mõõtepunkt",
+        "mudel",
+        "mudeli kehtivuspiirkond",
+        "teooria",
+        "seadus",
+        "hüpotees",
+        "kiirus",
+        "keskmine kiirus",
+        "ühtlane liikumine",
+        "kiirendusega liikumine",
+        "ühtlaselt kiirenev liikumine",
+        "kiirendus",
+        "asukoht",
+        "aeg",
+        "ajahetk",
+        "ajavahemik",
+        "koordinaatide alguspunkt",
+        "koordinaatsüsteem",
+        "ühemõõtmeline liikumine",
+        "kahemõõtmeline liikumine",
+        "kolmemõõtmeline liikumine",
+        "nihe",
+        "delta (Δ)",
+        "tõus"
+      ]
+    },
+    "fa": {
+      "label": "Persia (farsi)",
+      "header": "فارسی",
+      "lang": "fa",
+      "rtl": true,
+      "terms": [
+        "کمیت فیزیکی",
+        "یکای اندازه‌گیری",
+        "نمودار",
+        "اندازه‌گیری",
+        "نقطهٔ داده",
+        "مدل",
+        "دامنهٔ اعتبار مدل",
+        "نظریه",
+        "قانون",
+        "فرضیه",
+        "سرعت برداری",
+        "سرعت برداری متوسط",
+        "حرکت یکنواخت",
+        "حرکت شتاب‌دار",
+        "حرکت با شتاب ثابت",
+        "شتاب",
+        "موقعیت",
+        "زمان",
+        "لحظهٔ زمانی",
+        "بازهٔ زمانی",
+        "مبدأ مختصات",
+        "دستگاه مختصات",
+        "حرکت یک‌بعدی",
+        "حرکت دوبعدی",
+        "حرکت سه‌بعدی",
+        "جابه‌جایی",
+        "دلتا (Δ)",
+        "شیب"
+      ]
+    },
+    "sv": {
+      "label": "Ruotsi",
+      "header": "Svenska",
+      "lang": "sv",
+      "rtl": false,
+      "terms": [
+        "fysikalisk storhet",
+        "enhet",
+        "graf",
+        "mätning",
+        "mätpunkt",
+        "modell",
+        "modellens giltighetsområde",
+        "teori",
+        "lag",
+        "hypotes",
+        "hastighet",
+        "medelhastighet",
+        "likformig rörelse",
+        "accelererad rörelse",
+        "likformigt accelererad rörelse",
+        "acceleration",
+        "läge",
+        "tid",
+        "tidpunkt",
+        "tidsintervall",
+        "origo",
+        "koordinatsystem",
+        "endimensionell rörelse",
+        "tvådimensionell rörelse",
+        "tredimensionell rörelse",
+        "förflyttning",
+        "delta (Δ)",
+        "riktningskoefficient"
+      ]
+    },
+    "zh": {
+      "label": "Kiina",
+      "header": "中文",
+      "lang": "zh",
+      "rtl": false,
+      "terms": [
+        "物理量",
+        "单位",
+        "图像",
+        "测量",
+        "测量点",
+        "模型",
+        "适用范围",
+        "理论",
+        "定律",
+        "假设",
+        "速度",
+        "平均速度",
+        "匀速运动",
+        "加速运动",
+        "匀加速运动",
+        "加速度",
+        "位置",
+        "时间",
+        "时刻",
+        "时间间隔",
+        "原点",
+        "坐标系",
+        "一维运动",
+        "二维运动",
+        "三维运动",
+        "位移",
+        "德尔塔（Δ）",
+        "斜率"
+      ]
+    },
+    "pt": {
+      "label": "Portugali",
+      "header": "Português",
+      "lang": "pt",
+      "rtl": false,
+      "terms": [
+        "grandeza física",
+        "unidade",
+        "gráfico",
+        "medição",
+        "ponto de medição",
+        "modelo",
+        "domínio de validade",
+        "teoria",
+        "lei",
+        "hipótese",
+        "velocidade",
+        "velocidade média",
+        "movimento uniforme",
+        "movimento acelerado",
+        "movimento uniformemente acelerado",
+        "aceleração",
+        "posição",
+        "tempo",
+        "instante",
+        "intervalo de tempo",
+        "origem",
+        "sistema de coordenadas",
+        "movimento unidimensional",
+        "movimento bidimensional",
+        "movimento tridimensional",
+        "deslocamento",
+        "delta (Δ)",
+        "inclinação"
+      ]
+    }
+  }
+}
+

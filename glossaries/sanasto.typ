@@ -1,5 +1,5 @@
-#let make-glossary(language) = {
-  let data = json("vuorovaikutus-ja-voima.json")
+#let make-glossary(language, data-file: "vuorovaikutus-ja-voima.json") = {
+  let data = json(data-file)
   let choice = data.languages.at(language)
   let target-font = if choice.rtl {
     ("Noto Sans Arabic", "Noto Naskh Arabic", "IBM Plex Sans")
@@ -29,8 +29,8 @@
 }
 
 
-#let make-bilingual-glossary() = {
-  let data = json("vuorovaikutus-ja-voima.json")
+#let make-bilingual-glossary(data-file: "vuorovaikutus-ja-voima.json") = {
+  let data = json(data-file)
   heading(level: 2, numbering: none, outlined: false, [Sanasto – Suomi–englanti])
   set text(size: 10.5pt)
   set par(leading: 0.3em, justify: false)
@@ -48,4 +48,5 @@
     ..cells,
   )
 }
+
 
