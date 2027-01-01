@@ -107,17 +107,17 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:clamp(300px,34vw,660px); }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:clamp(320px,40vw,800px); }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
-    .book { position:fixed; inset:0 auto 0 0; width:var(--sidebar-width); display:flex; flex-direction:column; justify-content:space-between; gap:24px; overflow:auto; padding:clamp(64px,12vh,140px) 0 22px; background:var(--paper); }
+    .book { position:fixed; inset:0 auto 0 0; width:var(--sidebar-width); display:flex; flex-direction:column; justify-content:space-between; gap:24px; overflow:auto; padding:clamp(32px,9vh,110px) 0 0; background:var(--paper); }
     .book-title { margin:0 clamp(24px,4vw,80px); color:var(--ink); }
     .book-name { margin:0; font-size:clamp(1.7rem,3.8vw,4.2rem); line-height:1.15; font-weight:300; letter-spacing:.19em; }
     .book-title::after { content:""; display:block; width:64px; height:1px; background:var(--muted); margin:28px 0 0; }
     .book-grade { margin:22px 0 0; font-size:clamp(.65rem,1.15vw,1.05rem); color:var(--muted); letter-spacing:.22em; }
-    .book-art { margin:0; }
-    .book-art img { display:block; width:100%; height:auto; max-height:max(120px, min(52svh, calc(100svh - 260px))); object-fit:contain; object-position:left bottom; }
-    .book-art figcaption { padding:0 clamp(16px,2vw,32px) 12px; font-size:.85rem; color:var(--text); line-height:1.5; }
+    .book-art { margin:0; position:relative; flex-shrink:0; }
+    .book-art img { display:block; width:100%; height:auto; }
+    .book-art figcaption { position:absolute; inset:auto 0 0; padding:32px clamp(16px,2vw,32px) 14px; background:linear-gradient(transparent,rgba(0,0,0,.92)); font-size:.85rem; color:#fff; line-height:1.5; text-shadow:0 1px 3px #000; }
     .book-art figcaption a:hover { color:var(--accent); }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
@@ -168,8 +168,8 @@ def index_html(topics):
       .book-name { font-size:clamp(1.8rem,8vw,3rem); }
       .book-grade { margin-top:12px; font-size:.8rem; }
       .book-title::after { margin-top:18px; }
-      .book-art img { max-height:220px; object-fit:contain; object-position:left center; }
-      .book-art figcaption { padding:0 0 8px; }
+      .book-art img { width:100%; height:auto; }
+      .book-art figcaption { padding:28px 12px 10px; font-size:.78rem; }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
       .theory { gap:8px; }
