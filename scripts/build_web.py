@@ -27,7 +27,9 @@ def variants(topic):
     if topic.get("glossary"):
         yield slug + "-sanasto.pdf", title + " – Sanasto", topic["glossary"], False, "glossary", "Sanasto"
     if topic.get("storytime"):
-        yield slug + "-storytime.pdf", title + " – Storytime", topic["storytime"], False, "storytime", "Storytime"
+        yield slug + "-storytime.pdf", title + " – Storytime", topic["storytime"], False, "storytime-archive" if topic.get("storytime_variants") else "storytime", "Storytime"
+    for variant in topic.get("storytime_variants", []):
+        yield slug + "-storytime-" + variant["slug"] + ".pdf", title + " – " + variant["label"], variant["files"], False, "storytime", variant["label"]
 
 
 def typst_str(s):
@@ -81,6 +83,8 @@ def index_html(topics):
         display_title = f'{topic["number"]}. {topic["title"]}' if "number" in topic else topic["title"]
         rows = []
         for filename, _, _, _, kind, label in data[1:]:
+            if kind == "storytime-archive":
+                continue
             rows.append(
                 f'<a class="material" href="pdf/{esc(filename)}"><span>{esc(label)}</span><span class="format">PDF <span aria-hidden="true">↓</span></span></a>'
             )
@@ -211,6 +215,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 

@@ -58,6 +58,29 @@
     "number": 3,
     "storytime": [
       "storytime/vuorovaikutus ja voima roadmap.typ"
+    ],
+    "storytime_variants": [
+      {
+        "slug": "fi",
+        "label": "Storytime – suomi",
+        "files": [
+          "storytime/vuorovaikutus-ja-voima-fi.typ"
+        ]
+      },
+      {
+        "slug": "en",
+        "label": "Storytime – englanti",
+        "files": [
+          "storytime/vuorovaikutus-ja-voima-en.typ"
+        ]
+      },
+      {
+        "slug": "selkosuomi",
+        "label": "Storytime – selkosuomi",
+        "files": [
+          "storytime/vuorovaikutus-ja-voima-selkosuomi.typ"
+        ]
+      }
     ]
   },
   {
