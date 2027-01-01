@@ -107,13 +107,21 @@ def index_html(topics):
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
   <style>
-    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --cover-width:min(76vw,92svh); --content-start:min(34vw,59svh); }
+    :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#afe0ec; --line:#292d2e; --paper:#050505; --sidebar-width:clamp(300px,34vw,660px); }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--text); font-family:"IBM Plex Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; }
-    body::before { content:""; position:fixed; inset:0 auto 0 0; width:var(--cover-width); height:100vh; height:100svh; pointer-events:none; background:linear-gradient(to right, transparent 0%, transparent 42%, rgba(5,5,5,.55) 67%, var(--paper) 100%), url("web/kansi.webp") center 70% / cover no-repeat; }
+    .book { position:fixed; inset:0 auto 0 0; width:var(--sidebar-width); display:flex; flex-direction:column; justify-content:space-between; gap:24px; overflow:auto; padding:clamp(64px,12vh,140px) 0 22px; background:var(--paper); }
+    .book-title { margin:0 clamp(24px,4vw,80px); color:var(--ink); }
+    .book-name { margin:0; font-size:clamp(1.7rem,3.8vw,4.2rem); line-height:1.15; font-weight:300; letter-spacing:.19em; }
+    .book-title::after { content:""; display:block; width:64px; height:1px; background:var(--muted); margin:28px 0 0; }
+    .book-grade { margin:22px 0 0; font-size:clamp(.65rem,1.15vw,1.05rem); color:var(--muted); letter-spacing:.22em; }
+    .book-art { margin:0; }
+    .book-art img { display:block; width:100%; height:auto; }
+    .book-art figcaption { padding:12px clamp(16px,2vw,32px) 0; font-size:.72rem; color:var(--muted); line-height:1.5; }
+    .book-art figcaption a:hover { color:var(--accent); }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
-    .page { position:relative; margin-left:var(--content-start); padding:0 clamp(28px,4vw,86px) 32px; }
+    .page { position:relative; margin-left:var(--sidebar-width); padding:0 clamp(28px,4vw,86px) 32px; }
     .header { display:flex; align-items:center; justify-content:space-between; gap:14px 28px; flex-wrap:wrap; min-height:82px; padding:16px 0; margin-bottom:44px; border-bottom:1px solid var(--line); }
     .brand { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
     h1 { margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
@@ -155,7 +163,13 @@ def index_html(topics):
       .brand { flex-direction:row; flex-wrap:wrap; gap:8px; align-items:baseline; }
       .tools { gap:18px; }
       .tools a { font-size:.86rem; }
-      body::before { width:100%; background:linear-gradient(to bottom, var(--paper) 0%, rgba(5,5,5,.94) 35%, rgba(5,5,5,.78) 100%), url("web/kansi.webp") center bottom / cover no-repeat; }
+      .book { position:static; width:100%; padding:28px 20px 16px; gap:22px; overflow:visible; }
+      .book-title { margin:0; }
+      .book-name { font-size:clamp(1.8rem,8vw,3rem); }
+      .book-grade { margin-top:12px; font-size:.8rem; }
+      .book-title::after { margin-top:18px; }
+      .book-art img { max-height:220px; object-fit:contain; object-position:left center; }
+      .book-art figcaption { padding:8px 0 0; }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
       .theory { gap:8px; }
@@ -170,6 +184,16 @@ def index_html(topics):
   </style>
 </head>
 <body>
+  <aside class="book" aria-label="Fysiikka 7.–9. luokka">
+    <div class="book-title">
+      <p class="book-name">FYSIIKKA</p>
+      <p class="book-grade">7.–9. LUOKKA</p>
+    </div>
+    <figure class="book-art">
+      <img src="web/chladni.jpg" width="1024" height="683" alt="Kuusi erilaista Chladni-kuviota värähtelevällä metallilevyllä.">
+      <figcaption>Kuva: Chris Smith, <a href="https://www.flickr.com/photos/cjsmithphotography/8800645088">Day 19: Chladni Plates</a> (2013) · <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a></figcaption>
+    </figure>
+  </aside>
   <div class="page">
     <header class="header">
       <div class="brand"><h1>Oikosulku</h1><p class="subtitle">No fuzz. Just Physics</p></div>
@@ -208,7 +232,7 @@ def main():
             old_pdf.unlink()
     (DIST / "web").mkdir(parents=True, exist_ok=True)
     (DIST / "index.html").write_text(index, encoding="utf-8")
-    shutil.copyfile(ROOT / "web/kansi.webp", DIST / "web/kansi.webp")
+    shutil.copyfile(ROOT / "web/chladni.jpg", DIST / "web/chladni.jpg")
     (DIST / ".nojekyll").touch()
     with tempfile.TemporaryDirectory(prefix=".web-build-", dir=ROOT) as temp:
         for topic in topics:
@@ -224,6 +248,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 
