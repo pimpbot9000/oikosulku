@@ -157,7 +157,7 @@ def index_html(topics):
 <body>
   <div class="page">
     <header class="header">
-      <div class="brand"><h1>Oikosulku</h1><p class="subtitle">Fysiikan oppimateriaalit · 7.–9. luokka</p></div>
+      <div class="brand"><h1>Oikosulku</h1><p class="subtitle">No fuzz. Just Physics</p></div>
       <nav class="tools" aria-label="Fysiikan työkalut">
         <a href="https://fuzzplot.app/">FuzzPlot <span aria-hidden="true">↗</span></a>
         <a href="https://fuzzmotion.app/">FuzzMotion <span aria-hidden="true">↗</span></a>
