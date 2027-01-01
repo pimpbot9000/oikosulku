@@ -723,7 +723,6 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
 
 
 
-#v(1em)
 #numbered-example[
   Esimerkkejä paristosysteemeistä ja niiden lähdejännitteistä.
   
