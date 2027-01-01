@@ -118,7 +118,7 @@
   
   set heading(numbering: "1.")
 
-  // H2: pale cyan band, interrupted by a white inset for the heading.
+  // H2: pale cyan line continuing to the right of the heading.
   show heading.where(level: 2): it => context {
     let accent = rgb("#AFE0EC")
     set text(size: 13pt, weight: "bold", fill: rgb("#102F3A"))
@@ -131,10 +131,9 @@
       breakable: false,
       sticky: true,
       grid(
-        columns: (8pt, auto, 1fr),
+        columns: (auto, 1fr),
         column-gutter: 4pt,
         align: left + horizon,
-        rect(width: 100%, height: 3pt, fill: accent, stroke: none),
         [
           #if it.numbering != none {
             counter(heading).display(it.numbering)
