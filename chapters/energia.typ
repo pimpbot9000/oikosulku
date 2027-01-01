@@ -149,7 +149,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   image("../images/energy/conservation of energy 2.png",width: 70%), caption: [Polttomoottoriin liittyvä energiakaavio. Kemiallinen energia tarkoittaa polttoaineeseen varastoitunutta energiaa, joka vapautuu polttoaineen palaessa.]
 )],[
   
-    #v(1em)
+    #v(0.5em)
     #figure(
       image("../images/energy/potential energy 4.png", width: 95%), caption: [Putoamisliikkeessä kappaleen potentiaalienergia muuttuu liike-energiaksi. Jos potentiaalienergian *nollatasoksi* on valittu maanpinta, kaikki potentiaalienergia on muuttunut liike-energiaksi, juuri kun omena osuu maahan.],
       gap: 1.5em,
@@ -157,7 +157,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   
   ]
 )
-#v(1.5em)
+
 #extra(title: "Mitä kemiallinen energia on?")[
   #columns(2)[
   Usein potentiaalienergialla viitataan siihen, että kysymys on jonkin kappaleen potentiaalienergiasta maapallon painovoimakentässä. Mutta yhtä lailla esimerkiksi jännitettyyn jouseen on varastoitunut potentiaalienergiaa.
@@ -167,7 +167,7 @@ Alla on vielä esitettynä yksinkertaistettu energiakaavio polttomoottorille.
   Omenan tapauksessa potentiaalienergia on kytköksissä omenan ja maapallon väliseen gravitaatiovuorovaikutukseen. 
   Kemiallisen energian tapauksessa potentiaalienergia liittyy atomiydinten ja elektronien väliseen sähköiseen vuorovaikutukseen. 
   #colbreak()
-  Atomiytimien protoneilla on positiivinen  ja elektroneilla negatiivinen sähkövaraus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
+  Ytimien protoneilla on positiivinen  ja elektroneilla negatiivinen sähkövaraus. Erimerkkisesti varautuneet hiukkaset vetävät toisiaan puoleensa samoin kuin maapallo ja omena vetävät toisiaan puoleensa. Elektronien sijaintiin atomiytimien suhteen liittyy siis potentiaalienergiaa.
   
   Eksotermisissä#footnote[Eksoterminen reaktio on reaktio, jossa vapautuu energiaa.] kemiallisissa reaktioissa elektronien järjestäytyessä uudelleen niiden potentiaalienergia pienenee, jolloin vapautuva energia muuttuu rakenneosien liike-energiaksi eli lämpöenergiaksi. ]
 
@@ -366,13 +366,13 @@ Tilanteessa lämpimämpi kappale luovuttaa saman määrän lämpöenergiaa kuin 
 
 #v(0.8em)
 #important[
-  *Kun kappale lämpenee*, kappaleeseen siirtyy lämpöenergiaa. Tällöin kappaleeseen *varastoituu* lämpöenergiaa.
+  *Kun kappale lämpenee*, kappaleeseen siirtyy lämpöenergiaa. Tällöin kappaleeseen varastoituu lämpöenergiaa.
 
-  *Kun kappale jäähtyy*, kappaleesta siirtyy pois lämpöenergiaa. Tällöin kappaleeseen varastoitunut lämpöenergia *vapautuu*.
+  *Kun kappale jäähtyy*, kappaleesta siirtyy pois lämpöenergiaa. Tällöin kappaleeseen varastoitunut lämpöenergia vapautuu.
 ]
 ][
   #figure(
-    image("../images/energy/cola cools and warms.png", width: 90%), caption: [ Kun huoneenlämpöisen (20 $degree"C"$) kolatölkin laittaa jääkaappiin, tölkistä siirtyy lämpöenergiaa ympäristöön. Kun jäähtyneen kolatölkin ottaa jääkaapista pois, ympäristöstä siirtyy lämpöenergiaa tölkkiin.]
+    image("../images/energy/cola cools and warms.png", width: 80%), caption: [ Kun huoneenlämpöisen (20 $degree"C"$) kolatölkin laittaa jääkaappiin, tölkistä siirtyy lämpöenergiaa ympäristöön. Kun jäähtyneen kolatölkin ottaa jääkaapista pois, ympäristöstä siirtyy lämpöenergiaa tölkkiin.]
   )
 ]
 
@@ -382,7 +382,7 @@ Lämmön siirtymistä voidaan tutkia esimerkiksi kuvan #fig_num(<heat_exchange>)
   grid(
   columns: (1fr, 1fr), gutter: 1em,
 [
-  #image("../images/energy/measuring heat exchange.png",width: 90%)
+  #image("../images/energy/measuring heat exchange.png",width: 80%)
 ],[
 
   #cplot(
@@ -401,7 +401,7 @@ Lämmön siirtymistä voidaan tutkia esimerkiksi kuvan #fig_num(<heat_exchange>)
       // Aluksi 20 °C → 30 °C
       (fn: t => 30 - 10 * calc.exp(-t / 11)),
       width: 6,
-      height: 4.6
+      height: 4.8
       
     )
   
@@ -423,13 +423,13 @@ Kun kappaleen lämpötila kasvaa tai pienenee, tällöin kappaleeseen joko siirt
 
 Eri aineilla on erilainen kyky varastoida lämpöenergiaa. Tätä aineen ominaisuutta kuvaa suure nimeltä *ominaislämpökapasiteetti*.
 
-#important[Ominaislämpökapasiteetin SI-järjestelmän mukainen yksikkö on
+Ominaislämpökapasiteetin SI-järjestelmän mukainen yksikkö on
 
 $
   frac("J", "kg" dot "K") = frac("J", "kg" dot degree"C")
 $
 
-]
+
 
 Yksikkö on melko hankalan näköinen, mutta käytännössä ominaislämpökapasiteetti SI-järjestelmän yksikön avulla ilmaistuna kertoo, *kuinka paljon kappaleeseen siirtyy lämpöenergiaa yhtä kilogrammaa kohti, kun kappaleen lämpötila kasvaa yhden celsiusasteen.*
 
@@ -461,7 +461,7 @@ Mikäli ominaislämpökapasiteetti tunnetaan, voidaan kappaleeseen siirtyneen (t
 
   *Huom!* Nokkela lukija hoksaa, että kilogrammat ja celsiusasteet supistuvat!
 ]
-Mitä suurempi kappaleen massa on (ja mitä suurempi aineen ominaislämpökapasiteetti on), sitä hitaammin kappale jäähtyy tai lämpenee.
+Mitä mitä suurempi aineen ominaislämpökapasiteetti on, sitä hitaammin kappale jäähtyy tai lämpenee.
 
 Vedellä on moniin muihin aineisiin verrattuna suuri ominaislämpökapasiteetti eli vesi varastoi paljon energiaa itseensä. Ihmisen ruumiista on 60 % vettä. Veden suuri ominaislämpökapasiteetti siis auttaa ihmisen elimistöä ylläpitämään vakiolämpötilaa.
 

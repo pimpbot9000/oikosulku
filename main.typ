@@ -46,8 +46,8 @@
 //#include "exercises/mechanics/exercises easy.typ"
 
 
-//#include "chapters/energia.typ"
-#include "chapters/circuits.typ"
-#include "chapters/power and energy.typ"
+#include "chapters/energia.typ"
+//#include "chapters/circuits.typ"
+//#include "chapters/power and energy.typ"
 //#include "chapters/sähkömagnetismi.typ"
 //#include "appendix.typ"
