@@ -17,27 +17,27 @@ Sähkövirran avulla voidaan siirtää energiaa. Virtapiirissä energia siirtyy 
 == Sähköverkko mahdollisti energiantuotannon keskittämisen
 
 #columns(2)[
-  Ennen sähköverkkoa ei ollut käytännössä mitään mahdollisuutta siirtää esim. tuulimyllyn tuottamaa energiaa pitempien matkojen päähän. Kaikki energia piti tuottaa paikallisesti joko lihasvoimalla tai käyttämällä hyväksi vesivoimaa, tuulta ja myöhemmässä vaiheessa höyrykoneita.
+  Ennen sähköverkkoa ei ollut käytännössä mahdollisuuksia siirtää esim. tuulimyllyn tuottamaa energiaa pitempien matkojen päähän. Energia piti tuottaa paikallisesti joko lihasvoimalla tai käyttämällä hyväksi vesivoimaa, tuulta ja myöhemmässä vaiheessa höyrykoneita.
   
   Nykyään sähkövirtaa tuotetaan voimalaitoksissa *generaattorien* avulla (pois lukien aurinkoenergia). *Generaattori muuntaa liikkeen sähkövirraksi* (sähkömagneettinen induktio), jonka välityksellä voimalaitoksissa valjastetun energianlähteen energia siirretään pitkienkin matkojen päähän käyttäen hyväksi sähköverkkoa ja sähkövirtaa. Sähkövirran välityksellä tämä energia voidaan muuttaa käytännöksi miksi tahansa energianlajiksi.
   
-  Yksi syy siihen, miksi sähköverkossa käytetään vaihtovirtaa (*AC* = alternating current),  on se, että vaihtovirran tapauksessa on #colbreak()
+  Yksi syy siihen, miksi sähköverkossa käytetään vaihtovirtaa (*AC* = alternating current),  on se, että vaihtovirran tapauksessa  #colbreak()
   on hyvin helppoa nostaa ja laskea jännitettä *muuntajan* avulla (@electric_grid_transformer). Kun energiaa on tarkoitus siirtää pitkien matkojen päähän, jännite nostetaan hyvin suureksi. *Jännitteen nostaminen pienentää energiahäviötä pitkillä siirtomatkoilla*. 
   
   Sähkönsiirtoverkon ”selkärangan” muodostaa kantaverkko. Kantaverkon avulla sähköä siirretään eri puolille Suomea.  Suomessa kantaverkon jännite on 110–400 kilovolttia riippuen kantaverkon osasta.
   
-  Vaihtovirta on varsin yksinkertaista muuntaa tasavirraksi (*AC/DC-muunnin*) kun taas muunnos toiseen suuntaan on hankalampaa. Kun sähkövirta lopulta johdetaan kotitalouksiin, jännite lasketaan 230 volttiin. Nykyään teknologian kehittymisen myötä käytetään joissain siirtoyhteyksissä pitkillä matkoilla suurjännitteistä tasavirtaa (*DC* = direct current).
+  Vaihtovirta on varsin yksinkertaista muuntaa tasavirraksi (*AC/DC-muunnin*) kun taas muunnos toiseen suuntaan on hankalampaa. Kun sähkövirta lopulta johdetaan kotitalouksiin, jännite lasketaan 230 volttiin. Nykyään teknologian kehittymisen myötä käytetään joissain siirtoyhteyksissä suurjännitteistä tasavirtaa.
 ]
 
 #figure(
-  image("../images/circuits/electic grid and transformer.png", width: 90%),
+  image("../images/circuits/electic grid and transformer.png", width: 85%),
   caption: [
     _Vasemmalla_: Voimaloissa sähkövirtaa tuotetaan generaattorien avulla, joka muuttaa liikkeen sähkövirraksi. Kodin sähkölaitteissa alkuperäisen energialähteen energia muuttuu eri energialajeiksi. _Oikealla_: Muuntaja kaikessa yksinkertaisuudessaan koostuu kahdesta käämistä ja rautasydämestä.
   ],
 ) <electric_grid_transformer>
 
-#extra[
-  *Historian siipien havinaa: Sähkösota, Nikola Tesla ja Suomen sähköistyminen*
+#extra(title: "Historian siipien havinaa: Sähkösota, Nikola Tesla ja Suomen sähköistyminen")[
+    #v(0.5em)
     #columns(2)[
     *Nikola Tesla* ja George Westinghouse, joka osti Teslan tärkeimmät vaihtovirtapatentit, voittivat niin sanotun sähkösodan (War of the Currents), jota käytiin Yhdysvalloissa 1880-luvun lopulla ja 1890-luvun alussa. Vastapuolella oli *Thomas Edison*, joka tunnetaan erityisesti siitä, että hän kehitti hehkulampun käytännölliseksi ja massatuotantoon soveltuvaksi. 
     
@@ -137,7 +137,7 @@ Vuonna 2024 sähkön hinta (siirtomaksu + energia) oli keskimäärin noin 15–2
 Kilowattitunti (kWh) on energian yksikkö, jota käytetään usein SI-järjestelmän yksikön (J = joule) sijasta, sillä kilowattitunti on käytännöllisempi yksikkö. Seuraavista laskuesimerkistä ilmenee syy miksi.
 
 #numbered-example[
-  6 watin LED-lamppua pidetään päällä 8 tuntia päivässä. Lasketaan lampun kuluttaman energian määrä vuodessa (*jouleina*): 
+  6 watin LED-lamppua pidetään päällä 8 tuntia päivässä. Lasketaan lampun kuluttaman energian määrä vuodessa *jouleina*: 
   
   Lasketaan aika sekunteina:\  
   $\
@@ -169,7 +169,7 @@ Jos sähkön hinta on n. 20 snt/kWh, vuotuinen kustannus lampun käyttämiselle 
 
 #important[
   $
-  0","20 thin frac(€, "kWh") dot 18 "kWh" = 3.60 thin € approx 4 thin €
+  0","20 thin frac(€, "kWh") dot 18 med "kWh" = 3.60 thin € approx 4 thin €
   $
 ]
 

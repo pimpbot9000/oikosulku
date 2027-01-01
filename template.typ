@@ -52,6 +52,8 @@
     }
   ,
   )
+
+  set page()
   
   set text(
     //font: "Inter",
@@ -87,25 +89,45 @@
     outside: 2.8cm,
   ),
   )*/
-  
-  
 
+  set grid.vline(stroke: 0.4pt + luma(220))
+
+  show columns.where(count: 2): it => block(
+  width: 100%,
+  inset: 0pt,
+  above: 0.8em,
+  below: 0.8em,
+  fill: gradient.linear(
+    (rgb("#ffffff00"), 0%),
+    (rgb("#ffffff00"), 49.94%),
+    (luma(220), 49.95%),
+    (luma(220), 50.05%),
+    (rgb("#ffffff00"), 50.06%),
+    (rgb("#ffffff00"), 100%),
+    angle: 0deg,
+    relative: "self",
+  ),
+  it,
+)
   
   show table: set align(center)
   set par(justify: true, linebreaks: "optimized",)
   
   show figure.caption: set align(left)
-  show figure.caption: text.with(size: 9pt)
+  show figure.caption: text.with(size: 9.5pt)
   
   set heading(numbering: "1.")
 
-  
+  show heading.where(level: 2): set block(
+    above: 1.3em,
+    
+  )
   
   show heading.where(level: 2): it => [
     #set text(size: 13pt)
     #it
     
-    #v(-1.0em)
+    #v(-1.2em)
     #line(
       length: 100%,
       stroke: 0.8pt + rgb("#5BA9B8"),
@@ -120,6 +142,8 @@
       [#chapter.#n]
     }
   )
+  
+  
   
   // Nollaa kuvat ja taulukot aina uuden 1. tason otsikon alussa
   show heading.where(level: 1): it => {
@@ -333,3 +357,5 @@
 )
 
 #let l(length) = [#box[#line(length: length)] #h(0.0em) ]
+
+

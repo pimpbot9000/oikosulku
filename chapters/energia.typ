@@ -118,7 +118,7 @@ Energialajeja ovat mm. *lämpöenergia, liike-energia, potentiaalienergia, pyör
   $
 ]
 Yhtälö paljastaa, että kappaleen liike-energian määrä on _verrannollinen nopeuden neliöön_. Käytännössä tämä tarkoittaa sitä, että jos kappaleen nopeus kymmenkertaistuu, liike-energian määrä satakertaistuu, sillä $10^2$ = 100.
-Yksi käytännön seuraus tästä on, että jos esimerkiksi auton nopeus kolminkertaistuu, sen jarrutusmatka yhdeksänkertaistuu ($3^2=9$) samalla hidastuvuudella!
+Yksi käytännön seuraus tästä on, että jos esimerkiksi auton nopeus kolminkertaistuu, sen jarrutusmatka yhdeksänkertaistuu ($3^2=9$).
 
 
 #pagebreak()
@@ -204,14 +204,14 @@ Palokaasujen luotiin kohdistama voima vaikuttaa luotiin aseen piipun pituisen ma
 
 
 #important[
-  *Työ* on prosessin lisäksi myös nimi suureelle, joka kuvaa prosessissa siirtyneen tai muuttuneen *energian määrää*. Työ on suureena määritelty seuraavasti#footnote[kun voima vaikuttaa liikkeen suuntaisesti]:
+  *Työ* on prosessin lisäksi myös nimi suureelle, joka kuvaa prosessissa siirtyneen tai muuttuneen energian määrää. Työ on suureena määritelty seuraavasti#footnote[kun voima vaikuttaa liikkeen suuntaisesti]:
 
   $
     W = F dot s,
   $
   missä $F$ on kappaleeseen vaikuttava voima, ja $s$ voiman vaikutusmatka. Huomaa, että työn yksikkö on $"N" dot "m" = "J"$ (joule).
 ]
-
+#v(0.5em)
 == Työ ja yksinkertaiset koneet
 
 Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voiman suuntaa tai suuruutta, kun on tarkoituksena tehdä tietyn suuruinen työ. Alla olevassa esimerkissä on *väkipyörä*. Väkipyörän avulla voidaan muuttaa tarvittavan voiman suuntaa, mutta nostamiseen tarvittavan voiman suuruus ei muutu.
@@ -238,7 +238,7 @@ Yksinkertaiset koneet ovat mekaanisia laitteita, jotka muuttavat tarvittavan voi
 
 ],[
   #figure(
-  image("../images/energy/pulley.png", width: 100%),
+  image("../images/energy/pulley.png", width: 90%),
 )<pulley>
 ])
 ]
@@ -372,7 +372,7 @@ Tilanteessa lämpimämpi kappale luovuttaa saman määrän lämpöenergiaa kuin 
 ]
 ][
   #figure(
-    image("../images/energy/cola cools and warms.png", width: 90%), caption: [_Ylhäällä_: Kun huoneenlämpöisen (20 $degree"C"$) kolatölkin laittaa jääkaappiin, tölkistä siirtyy lämpöenergiaa ympäristöön. _Alhaalla_: Kun jäähtyneen kolatölkin ottaa jääkaapista pois, ympäristöstä siirtyy lämpöenergiaa tölkkiin.]
+    image("../images/energy/cola cools and warms.png", width: 90%), caption: [ Kun huoneenlämpöisen (20 $degree"C"$) kolatölkin laittaa jääkaappiin, tölkistä siirtyy lämpöenergiaa ympäristöön. Kun jäähtyneen kolatölkin ottaa jääkaapista pois, ympäristöstä siirtyy lämpöenergiaa tölkkiin.]
   )
 ]
 
@@ -509,7 +509,7 @@ Hikoilu on elimistön tapa jäähdyttää elimistöä. Iholta haihtuva hiki, jok
 Ilmiön huomaa erityisesti käytettäessä käsiendesinfiointiaineita. Desinfiointiaineissa oleva alkoholi haihtuu huomattavasti nopeammin kuin vesi. Tästä syystä desinfiointiaineet tuntuvat viileältä iholla.
 ]
 
-#v(1em)
+#v(0.5em)
 == Energian määrä olomuodonmuutoksissa
 
 Kun aine sulaa tai höyrystyy, tarvitaan tietty määrä energiaa yhtä ainekilogrammaa kohti. Tätä energian määrää kuvataan suureilla sulamislämpöä ja höyrystymislämpö.
@@ -520,7 +520,7 @@ Esimerkiksi veden ominaissulamislämpö on n. 330 kJ/kg. Jään sulaessa siis si
 
 #important[*Ominaishöyrystymislämpö* on energiamäärä, joka sitoutuu, kun yksi kilogramma ainetta höyrystyy.]
 
-#v(1em)
+#v(0.8em)
 == Lämmön siirtyminen
 
 #grid(
@@ -620,7 +620,7 @@ Myös ilma johtaa huonosti lämpöä. Toppatakin vuori on valmistettu materiaali
     Jos kosketat huoneenlämpöistä metallikappaletta, se tuntuu kylmemmältä kuin huoneenlämpöinen puukappale, vaikka niiden lämpötilat ovat yhtä suuret. Metallilla on parempi lämmönjohtokyky kuin puulla, joten ihosta siirtyy nopeammin lämpöenergiaa metallikappaleeseen kuin puukappaleeseen.
     
   ]
-#v(2em)
+#v(1em)
 == Lämpölaajeneminen
 #grid(
   columns: (1.2fr, 1fr), gutter: 2em

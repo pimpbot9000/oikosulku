@@ -96,15 +96,18 @@
     #let history_images_width = 100%
       #v(2.2em)
     #figure(
-      image("../images/intro to physics/Newtons principia.png", width: history_images_width), caption: [Newton julkaisi vuonna 1687 teoksen, jossa esitteli löytämänsä liikkeen lait. Suomennettuna nimi kuuluu _Luonnonfilosofian matemaattiset periaatteet_]
+      image("../images/intro to physics/Newtons principia.png", width: history_images_width), caption: [Newton julkaisi vuonna 1687 teoksen, jossa esitteli löytämänsä liikkeen lait. Suomennettuna nimi kuuluu _Luonnonfilosofian matemaattiset periaatteet_],
+      gap: 0.8em
     )
 
     #figure(
-      image("../images/intro to physics/Image of a black hole.png", width: history_images_width), caption: [Vuonna 2019 otettu ensimmäinen kuva mustasta aukosta. Tätä aiemmin mustista aukoista oli vain epäsuoria havaintoja.]
+      image("../images/intro to physics/Image of a black hole.png", width: history_images_width), caption: [Vuonna 2019 otettu ensimmäinen kuva mustasta aukosta. Tätä aiemmin mustista aukoista oli vain epäsuoria havaintoja.],
+      gap: 0.8em
     )
 
     #figure(
-      image("../images/intro to physics/CERN.jpg", width: history_images_width), caption: [Euroopan hiukkastutkimuskeskuksen (CERN) hiukkaskiihdyttimessä törmäytetään alkeishiukkasia lähes valonnopeudella toisiinsa. Näin tutkitaan luonnon perusvuorovaikutuksia.]
+      image("../images/intro to physics/CERN.jpg", width: history_images_width), caption: [Euroopan hiukkastutkimuskeskuksen (CERN) hiukkaskiihdyttimessä törmäytetään alkeishiukkasia lähes valonnopeudella toisiinsa. Näin tutkitaan luonnon perusvuorovaikutuksia.],
+      gap: 0.8em
     )
   ]
 )
@@ -229,7 +232,7 @@
     ), caption: [Mittauspisteet piirretään koordinaatistoon. Mittauspisteisiin on sovitettu suora.] )
     *4. Riippuvuuden esittäminen matemaattisesti.*
     
-    Viimeisen vaiheen jätämme käsittelemättä. Kuvaaja riittää tällä erää,
+    Viimeisen vaiheen jätämme käsittelemättä. Kuvaaja riittää tällä erää.
   ])
 
   
@@ -261,7 +264,8 @@ Mallin käyttökelpoisuuden määrittää se, kuinka hyvin sen avulla voidaan te
   \
 
   #figure(
-    image("../images/intro to physics/Law of reflection.png"), caption: [Valon kulkuun liittyvä _heijastuslaki_ sanoo, että valonsäteen tulokulma ($alpha$) on aina yhtä suuri kuin heijastuskulma ($beta$). Heijastuslaki on malli, joka olettaa valon koostuvan valonsäteistä.]
+    image("../images/intro to physics/Law of reflection.png"), caption: [Valon kulkuun liittyvä _heijastuslaki_ sanoo, että valonsäteen tulokulma ($alpha$) on aina yhtä suuri kuin heijastuskulma ($beta$). Heijastuslaki on malli, joka olettaa valon koostuvan valonsäteistä.],
+    gap: 1em
   )
   
 ])

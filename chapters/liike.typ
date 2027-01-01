@@ -233,7 +233,7 @@ Tyydymme kuitenkin tarkastelemaan 1-ulotteista liikettä, eli suoraviivaista lii
 Alla on esimerkkinä 1-ulotteisesta liikkeestä kahden leppäkertun juoksukilpailu. Kuvattaessa ilmiötä on luontevaa päättää, että *origo* on punaisen leppäkertun lähtöpiste.
 
 #figure(pad(right: 3em,
-  image("../images/motion/uniform motion two lady bugs.png",width: 90%),), caption: [Kaksi leppäkerttua ottaa juoksukilpailun. Mustalla leppäkertulla on 5 cm:n etumatka. Kuvassa on leppäkerttujen sijainnit *sekunnin välein* ensimmäisen 4 sekunnin aikana. Punaisen leppäkertun lähtöpiste on valittu *origoksi*. Pohdi, voiko leppäkertun sijainti olla negatiivinen?]
+  image("../images/motion/uniform motion two lady bugs.png",width: 85%),), caption: [Kaksi leppäkerttua ottaa juoksukilpailun. Mustalla leppäkertulla on 5 cm:n etumatka. Kuvassa on leppäkerttujen sijainnit *sekunnin välein* ensimmäisen 4 sekunnin aikana. Punaisen leppäkertun lähtöpiste on valittu *origoksi*. Pohdi, voiko leppäkertun sijainti olla negatiivinen?]
 
 )
 #figure(kind: image,
@@ -684,7 +684,7 @@ $
   $
     a = frac(Delta v, Delta t) = frac(5 "m/s", 3.5 "s") = 1.4285... frac("m", med med "s"^2 ) approx 1.4 frac("m", med med "s"^2 ) 
   $
-  Tuloksen mukaan auton nopeus siis kasvaa (keskimäärin) n. 1.4 m/s jokaisen sekunnin aikana.
+  Tuloksen mukaan auton nopeus siis kasvaa (keskimäärin) 1,4 m/s jokaisen sekunnin aikana.
 ]
 
 #v(1em)
@@ -697,10 +697,11 @@ $
     attach(frac(frac("m", "s"), "s"), tl: "s)") = frac("s" dot "m"/"s", "s" dot "s") = frac("m", med  med "s"^2 )
   $
 ]
-#v(1em)
+#v(2em)
 #extra(title: "Fun fact!")[
 
-  #grid(columns: (3fr, 1fr), gutter: 1em, [
+  #grid(columns: (2.5fr, 1fr), gutter: 1em, [
+  #v(0.51em)
   Miksi $Delta$, eli kreikan kielen iso d, on valittu aikoinaan kuvaamaan suureen muutosta#footnote[...älä sekoita tätä suomalaiseen laulajalegendaan (Iso D eli Danny)]? Oletettavasti, koska jonkin suureen muutos on yhtä suuri kuin kahden suuren arvon erotus, joka on englanniksi _difference_ ja latinaksi _differentia_. 
   
   Delta taas tarkoittaa monessa kielessä _suistoa_, eli jokimuodostelmaa jonka jotkin isot joet tekevät laskeutuessaan mereen. Suisto on nimetty kreikan kielen kirjaimen mukaan. Kuvasta ehkä huomaat samankaltaisuuden kirjaimen ja luonnonmuodostelman välillä.], [

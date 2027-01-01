@@ -186,7 +186,8 @@ Sähkövirta voi myös haarautua ja virtapiirien eri haaroissa kulkevat sähköv
 
 Edelliselle ominaisuudelle on olemassa hieno nimikin, Kirchhoffin 1. laki.
 
-
+#colbreak()
+#v(0.5em)
 #figure(
     image("../images/circuits/conservation of current.png", width: 110%),
     caption: [
@@ -254,7 +255,7 @@ Johtimillakin on resistanssi, mutta se on yleensä hyvin pieni verrattuna muiden
     
 #grid(
   columns: (1fr, 4.5cm),
-  gutter: 8mm,
+  gutter: 8mm, 
 
   [
     

@@ -2,6 +2,8 @@
 
 = Fysiikan peruskäsitteitä
 
+#v(1em)
+
 *Suure* on jonkin kappaleen, systeemin tai ilmiön mitattava ominaisuus.
 
 #figure(
