@@ -317,7 +317,7 @@ Tarkastellaan vielä muutamia esimerkkejä tilanteista, joita on suhteellisen he
     left: 15pt,
     right: 15pt,
   ),
-    image("../images/mechanics/supporting force.png"), width: 88%),caption: [Jos kappale on paikoillaan esimerkiksi pöydällä, kappaleeseen vaikuttavia voimia ovat paino ja pöydän kappaleeseen kohdistava voima eli *tukivoima*. Voimat ovat yhtä suuret, joten kokonaisvoima on 0.]
+    image("../images/mechanics/supporting force.png"), width: 89%),caption: [Jos kappale on paikoillaan esimerkiksi pöydällä, kappaleeseen vaikuttavia voimia ovat paino ja pöydän kappaleeseen kohdistava voima eli *tukivoima*. Voimat ovat yhtä suuret, joten kokonaisvoima on 0.]
   )
   
 ]
