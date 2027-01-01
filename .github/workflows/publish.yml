@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -21,7 +21,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Calculate PDF cache key
+        id: pdf-key
+        run: |
+          key=$(python scripts/build_web.py --cache-key)
+          echo "key=$key" >> "$GITHUB_OUTPUT"
+      - name: Restore PDF cache
+        id: pdf-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .pdf-cache
+          key: oikosulku-pdf-v1-${{ runner.os }}-${{ steps.pdf-key.outputs.key }}
+          restore-keys: |
+            oikosulku-pdf-v1-${{ runner.os }}-
+      - name: Check PDF cache
+        id: pdf-check
+        run: |
+          misses=$(python scripts/build_web.py --cache-misses)
+          echo "misses=$misses" >> "$GITHUB_OUTPUT"
       - name: Install Typst and fonts
+        if: steps.pdf-check.outputs.misses != '0'
         run: |
           python -m pip install typst==0.15.2
           sudo apt-get update
@@ -29,6 +48,12 @@ jobs:
           fc-cache -f
       - name: Generate material PDFs and index
         run: python scripts/build_web.py
+      - name: Save PDF cache
+        if: steps.pdf-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .pdf-cache
+          key: oikosulku-pdf-v1-${{ runner.os }}-${{ steps.pdf-key.outputs.key }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

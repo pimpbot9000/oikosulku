@@ -1,3 +1,5 @@
 /dist/
 /.web-build-*/
 __pycache__/
+
+/.pdf-cache/

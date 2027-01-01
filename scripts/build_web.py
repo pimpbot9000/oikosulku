@@ -9,9 +9,12 @@ from pathlib import Path
 import shutil
 import tempfile
 
+import pdf_cache
+
 ROOT = Path(__file__).resolve().parents[1]
 MATERIALS = ROOT / "web/materials.json"
 DIST = ROOT / "dist"
+CACHE = ROOT / ".pdf-cache"
 
 
 def variants(topic):
@@ -215,43 +218,78 @@ def index_html(topics):
 '''
 
 
+def pdf_plan(topics):
+    plan = {}
+    wrappers = {}
+    for topic in topics:
+        for filename, title, paths, outline, kind, _ in variants(topic):
+            if filename in plan:
+                raise ValueError(f"Duplicate PDF name: {filename}")
+            source = wrapper(title, paths, outline, kind, topic["title"], topic.get("lang", "fi"))
+            wrappers[filename] = source
+            plan[filename] = pdf_cache.fingerprint(ROOT, source, paths)
+    return plan, wrappers
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--index-only", action="store_true", help="Update the root index without compiling PDFs.")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--index-only", action="store_true", help="Update the root index without compiling PDFs.")
+    modes.add_argument("--cache-key", action="store_true", help="Print the fingerprint of all expected PDFs.")
+    modes.add_argument("--cache-misses", action="store_true", help="Print the number of PDFs that must be compiled.")
     args = parser.parse_args()
     topics = json.loads(MATERIALS.read_text(encoding="utf-8"))
+    if args.index_only:
+        (ROOT / "index.html").write_text(index_html(topics), encoding="utf-8")
+        return
+
+    plan, wrappers = pdf_plan(topics)
+    if args.cache_key:
+        print(pdf_cache.manifest_key(plan))
+        return
+    manifest = pdf_cache.load_manifest(CACHE)
+    misses = [name for name, key in plan.items() if not pdf_cache.is_hit(CACHE, manifest, name, key)]
+    if args.cache_misses:
+        print(len(misses))
+        return
+
     index = index_html(topics)
     (ROOT / "index.html").write_text(index, encoding="utf-8")
-    if args.index_only:
-        return
-    import typst
     (DIST / "pdf").mkdir(parents=True, exist_ok=True)
-    expected_pdfs = {variant[0] for topic in topics for variant in variants(topic)}
-    for old_pdf in (DIST / "pdf").glob("*.pdf"):
-        if old_pdf.name not in expected_pdfs:
-            old_pdf.unlink()
     (DIST / "web").mkdir(parents=True, exist_ok=True)
     (DIST / "index.html").write_text(index, encoding="utf-8")
     shutil.copyfile(ROOT / "web/chladni.jpg", DIST / "web/chladni.jpg")
     (DIST / ".nojekyll").touch()
-    with tempfile.TemporaryDirectory(prefix=".web-build-", dir=ROOT) as temp:
-        for topic in topics:
-            for filename, title, paths, outline, kind, _ in variants(topic):
+    for directory in (DIST / "pdf", CACHE):
+        for old_pdf in directory.glob("*.pdf"):
+            if old_pdf.name not in plan:
+                old_pdf.unlink()
+
+    CACHE.mkdir(parents=True, exist_ok=True)
+    print(f"PDFs: {len(plan) - len(misses)} cached, {len(misses)} to compile", flush=True)
+    if misses:
+        import typst
+        with tempfile.TemporaryDirectory(prefix=".web-build-", dir=ROOT) as temp:
+            for filename in misses:
                 source = Path(temp) / (filename.removesuffix(".pdf") + ".typ")
-                source.write_text(wrapper(title, paths, outline, kind, topic["title"], topic.get("lang", "fi")), encoding="utf-8")
-                destination = DIST / "pdf" / filename
+                source.write_text(wrappers[filename], encoding="utf-8")
+                destination = Path(temp) / filename
                 print(f"Compiling {filename}", flush=True)
                 typst.compile(str(source), output=str(destination), root=str(ROOT))
-                if destination.stat().st_size == 0:
-                    raise RuntimeError(f"Empty PDF: {filename}")
+                if not pdf_cache.valid_pdf(destination):
+                    raise RuntimeError(f"Invalid PDF: {filename}")
+                cached_temp = CACHE / (filename + '.tmp')
+                shutil.copyfile(destination, cached_temp)
+                cached_temp.replace(CACHE / filename)
+                manifest[filename] = plan[filename]
+                # Preserve successful PDFs for a later local run even if a
+                # subsequent compilation fails.
+                pdf_cache.save_manifest(CACHE, manifest)
+
+    for filename in plan:
+        shutil.copyfile(CACHE / filename, DIST / "pdf" / filename)
+    pdf_cache.save_manifest(CACHE, plan)
 
 
 if __name__ == "__main__":
     main()
-
-
-
-
-
-
-
