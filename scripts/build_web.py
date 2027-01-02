@@ -121,9 +121,13 @@ def index_html(topics):
     .book-title::after { content:""; display:block; width:64px; height:1px; background:var(--muted); margin:28px 0 0; }
     .book-grade { margin:22px 0 0; font-size:clamp(.65rem,1.15vw,1.05rem); color:var(--muted); letter-spacing:.22em; }
     .book-art { margin:0; }
-    .book-art img { position:fixed; left:0; bottom:0; width:var(--art-width); height:auto; display:block; pointer-events:none; mask-image:linear-gradient(to right,#000 0,#000 calc(var(--sidebar-width) * .46),rgba(0,0,0,.58) calc(var(--sidebar-width) * .75),rgba(0,0,0,.12) var(--sidebar-width),rgba(0,0,0,.04) calc(var(--sidebar-width) + 14vw),transparent 100%),linear-gradient(to top,#000 0%,#000 38%,rgba(0,0,0,.7) 68%,transparent 100%); mask-composite:intersect; }
+    .book-art img, .book-art canvas { position:fixed; left:0; bottom:0; width:var(--art-width); height:auto; display:block; pointer-events:none; mask-image:linear-gradient(to right,#000 0,#000 calc(var(--sidebar-width) * .46),rgba(0,0,0,.58) calc(var(--sidebar-width) * .75),rgba(0,0,0,.12) var(--sidebar-width),rgba(0,0,0,.04) calc(var(--sidebar-width) + 14vw),transparent 100%),linear-gradient(to top,#000 0%,#000 38%,rgba(0,0,0,.7) 68%,transparent 100%); mask-composite:intersect; }
     .book-art figcaption { position:fixed; left:0; bottom:0; z-index:2; width:var(--sidebar-width); padding:26px clamp(16px,2vw,32px) 12px; background:linear-gradient(transparent,rgba(0,0,0,.88)); font-size:.8rem; color:#fff; line-height:1.5; text-shadow:0 1px 3px #000; pointer-events:auto; }
     .book-art figcaption a:hover { color:var(--accent); }
+    .motion-toggle { border:0; background:none; color:inherit; font:inherit; text-decoration:underline; padding:2px 0; cursor:pointer; }
+    .motion-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+    .book-art canvas[hidden], .motion-toggle[hidden] { display:none; }
+    @media (prefers-reduced-motion:reduce) { .book-art canvas { display:none; } }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
     .page { position:relative; z-index:1; margin-left:var(--sidebar-width); padding:0 clamp(28px,4vw,86px) 32px; }
@@ -173,7 +177,7 @@ def index_html(topics):
       .book-name { font-size:clamp(2rem,10.5vw,4rem); }
       .book-grade { margin-top:12px; font-size:.8rem; }
       .book-title::after { margin-top:18px; }
-      .book-art img { width:80%; height:auto; opacity:.14; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
+      .book-art img, .book-art canvas { width:80%; height:auto; opacity:.14; mask-image:linear-gradient(to top,#000 0%,transparent 100%); }
       .book-art figcaption { position:relative; width:auto; padding:14px 0 0; background:none; font-size:.78rem; color:var(--muted); }
       .topic { margin-bottom:21px; padding-bottom:17px; }
       .material { padding-left:10px; }
@@ -187,6 +191,7 @@ def index_html(topics):
       .tools a { font-size:.8rem; }
     }
   </style>
+  <script defer src="web/chladni-motion.js"></script>
 </head>
 <body>
   <aside class="book" aria-label="Fysiikka 7.–9. luokka">
@@ -195,8 +200,9 @@ def index_html(topics):
       <p class="book-grade">7.–9. LUOKKA</p>
     </div>
     <figure class="book-art">
-      <figcaption>Kuva: <strong>Chris Smith</strong>, <a href="https://www.flickr.com/photos/cjsmithphotography/8800645088">Day 19: Chladni Plates</a> (2013) · <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a> · kuvan häivytys</figcaption>
+      <figcaption>Kuva: <strong>Chris Smith</strong>, <a href="https://www.flickr.com/photos/cjsmithphotography/8800645088">Day 19: Chladni Plates</a> (2013) · <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a> · kuvan häivytys ja animaatio <button type="button" class="motion-toggle" hidden>Pysäytä animaatio</button></figcaption>
       <img src="web/chladni.jpg" width="1024" height="683" alt="Kuusi erilaista Chladni-kuviota värähtelevällä metallilevyllä.">
+      <canvas class="sand-motion" width="1024" height="683" aria-hidden="true" hidden></canvas>
     </figure>
   </aside>
   <div class="page">
@@ -261,6 +267,7 @@ def main():
     (DIST / "web").mkdir(parents=True, exist_ok=True)
     (DIST / "index.html").write_text(index, encoding="utf-8")
     shutil.copyfile(ROOT / "web/chladni.jpg", DIST / "web/chladni.jpg")
+    shutil.copyfile(ROOT / "web/chladni-motion.js", DIST / "web/chladni-motion.js")
     (DIST / ".nojekyll").touch()
     for directory in (DIST / "pdf", CACHE):
         for old_pdf in directory.glob("*.pdf"):
