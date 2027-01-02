@@ -108,7 +108,7 @@ Joulen lain avulla voidaan laskea esimerkiksi sähkölaitteen sähköteho tai vi
 
 #v(1em)
 #numbered-example[
-  Vedenkeitin on kytketty 230 voltin verkkojännitteeseen. Jos vedenkeittimen lämmitysvastuksen resistanssi on 45 $Omega$, laske kuinka suuri on vedenkeittimen sähköteho.
+  Vedenkeitin on kytketty 230 voltin verkkojännitteeseen. Jos vedenkeittimen lämmitysvastusten resistanssi on 45 $Omega$, laske kuinka suuri on vedenkeittimen sähköteho.
 
   Lasketaan aluksi sähkövirta Ohmin lain avulla:
 
@@ -167,11 +167,11 @@ Kilowattitunti (kWh) on energian yksikkö, jota käytetään usein SI-järjestel
 
 Jos sähkön hinta on n. 20 snt/kWh, vuotuinen kustannus lampun käyttämiselle on
 
-#important[
+
   $
   0","20 thin frac(€, "kWh") dot 18 med "kWh" = 3.60 thin € approx 4 thin €
   $
-]
+
 
 Alla vielä esimerkki sille miten yksiköiden kanssa voidaan pelata hieman eri tavalla, jotta päädytään samaan tulokseen: lasketaan kuluneen energian määrä ensin wattitunteina (Wh) ja muunnetaan tämä kilowattitunneiksi (kWh).
 

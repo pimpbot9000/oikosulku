@@ -502,7 +502,7 @@ Alla on muutamia laskuesimerkkejä, joissa sovelletaan Ohmin lakia.
   $
   _Huomaa, että vastaus on ilmoitettu usein käytettävänä ampeerin kerrannaisyksikkönä milliampeereina_.
 ]
-
+#v(1em)
 #numbered-example[
   Vastuksen jännitehäviö on 2,0 volttia ja vastuksen läpi kulkee 15 mA suuruinen sähkövirta. Lasketaan vastuksen resistanssi.
 
@@ -515,7 +515,7 @@ Alla on muutamia laskuesimerkkejä, joissa sovelletaan Ohmin lakia.
 
   _Huomaa, että yksiköt muutetaan laskuissa perusyksikköön ennen varsinaista laskua, eli tässä tilanteessa milliampeerit ampeereiksi_.
 ]
-
+#v(1em)
 #numbered-example[
   #grid(
   columns: (1fr, 4.5cm),
@@ -648,7 +648,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   #important[ *Paristojen sarjaankytkennässä* paristosysteemin lähdejännite on yksittäisten paristojen lähdejännitteiden summa] 
   Jos paristoja kytketään rinnan, tällä taas ei ole vaikutusta lähdejännitteen suuruuteen.
   #colbreak()
-  #important[*Paristojen rinnankytkennässä* lähdejännite ei muutu, kun yksittäisillä paristoilla on yhtä suuret lähdejännitteet. ]
+  #important[*Paristojen rinnankytkennässä* lähdejännite ei muutu, jos yksittäisillä paristoilla on yhtä suuret lähdejännitteet. ]
   Miksi kytkeä paristoja rinnan, jos sillä ei ole vaikutusta lähdejännitteeseen?
   
   Useampaan paristoon on varastoitunut enemmän energiaa, joten virtaa riittää pitemmäksi aikaa arkikielisesti ilmaistuna.]
