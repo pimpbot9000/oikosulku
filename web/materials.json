@@ -472,6 +472,15 @@
           "glossaries/sahkooppi-vi.typ"
         ]
       }
+    ],
+    "storytime_variants": [
+      {
+        "slug": "fi",
+        "label": "Storytime – suomi",
+        "files": [
+          "storytime/sahkooppi-fi.typ"
+        ]
+      }
     ]
   },
   {
