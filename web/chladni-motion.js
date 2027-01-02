@@ -13,7 +13,7 @@
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   let grains = [];
   let ready = false;
-  let paused = false;
+  let paused = reduced.matches;
   let frame = 0;
   let last = 0;
   let elapsed = 0;
@@ -55,7 +55,7 @@
 
   function draw(now) {
     frame = 0;
-    if (!ready || paused || reduced.matches || document.hidden) return;
+    if (!ready || paused || document.hidden) return;
     if (last && now - last < 1000 / 30) {
       frame = requestAnimationFrame(draw);
       return;
@@ -89,16 +89,16 @@
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     last = 0;
-    const enabled = ready && !paused && !reduced.matches;
+    const enabled = ready && !paused;
     canvas.hidden = !enabled;
-    toggle.hidden = !ready || reduced.matches;
+    toggle.hidden = !ready;
     toggle.textContent = paused ? "Käynnistä animaatio" : "Pysäytä animaatio";
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     if (enabled && !document.hidden) frame = requestAnimationFrame(draw);
   }
 
   toggle.addEventListener("click", () => { paused = !paused; sync(); });
-  reduced.addEventListener("change", sync);
+  reduced.addEventListener("change", () => { paused = reduced.matches; sync(); });
   document.addEventListener("visibilitychange", sync);
   if (image.complete) seed();
   else image.addEventListener("load", seed, { once: true });
