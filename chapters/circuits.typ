@@ -785,7 +785,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   #figure(
     image("../images/circuits/whats wrong with this 1.png", width: 95%),
     caption: [
-      _Vasemmalla_: Kytkentä on oikosulku, koska sähkövirta pääsee ohittamaan molemmat lamput. _Oikealla_: Vasen lamppu on _ohitettu_ johtimella. 
+      _Vasemmalla_: Kytkentä on oikosulku, koska sähkövirta pääsee ohittamaan molemmat lamput. _Oikealla_: Vasen lamppu on ohitettu johtimella eikä pala. 
       
     ]
   )<whats_wrong_1>
@@ -816,7 +816,7 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Edelleen tietyissä käyttökohteissa käytetään sulakkeita, joiden toiminta perustuu siihen, että sulakkeen sisällä oleva ohut johdinlanka palaa poikki (ks. kuva #fig_num(<fuses>)), jos sähkövirta kasvaa liian suureksi . Kun sulakkeen sisällä oleva johdinlanka katkeaa sähkövirta ei pääse enää kulkemaan. 
   
   Tästä syystä edelleen usein käytetään ilmaisua sulakkeiden palaminen, vaikka kyseessä olisikin nykyaikainen automaattisulake.],[
-
+  #v(1em)
   #figure(
     image("../images/circuits/fuses.png",width: 100%),
     caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa  käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake.]
