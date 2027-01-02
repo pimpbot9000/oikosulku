@@ -8,7 +8,10 @@
 
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
-  // Share the photograph's opacity on both desktop and mobile.
+  // Keep tiny hops visible over the faded mobile photo without overpowering it.
+  const syncOpacity = () => { canvas.style.opacity = String(Math.max(.45, Number(getComputedStyle(image).opacity))); };
+  syncOpacity();
+  window.addEventListener("resize", syncOpacity);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   let grains = [];
   let ready = false;
@@ -37,15 +40,15 @@
     }
     const brightness = (x, y) => pixels[(y * w + x) * 4];
     // Choose actual grains along the bright sand curves, not empty black space.
-    for (let tries = 0; tries < 36000 && grains.length < 420; tries++) {
+    for (let tries = 0; tries < 48000 && grains.length < 570; tries++) {
       const x = Math.floor(rand(9, w - 9)), y = Math.floor(rand(9, h - 9));
       const b = brightness(x, y);
       if (b < 125 || Math.min(brightness(x + 2, y), brightness(x - 2, y),
         brightness(x, y + 2), brightness(x, y - 2)) > 145) continue;
       grains.push({
-        x, y, angle: rand(0, Math.PI * 2), height: rand(.8, 3.8),
-        shift: rand(.3, 1.7), radius: rand(.45, .90), period: rand(.8, 2.6),
-        offset: Math.random(), alpha: rand(.48, .82)
+        x, y, angle: rand(0, Math.PI * 2), height: rand(3, 8.5),
+        shift: rand(.7, 2.8), radius: rand(.65, 1.3), period: rand(.65, 2.0),
+        offset: Math.random(), alpha: rand(.75, 1)
       });
     }
     if (!grains.length) return;
@@ -66,8 +69,8 @@
     for (const g of grains) {
       const cycle = (elapsed / g.period + g.offset) % 1;
       // A brief hop followed by a quiet interval, with staggered phases.
-      if (cycle > .32) continue;
-      const t = cycle / .32;
+      if (cycle > .48) continue;
+      const t = cycle / .48;
       const hop = 4 * t * (1 - t);
       const side = Math.sin(Math.PI * 2 * t) * g.shift;
       const x = g.x + Math.cos(g.angle) * side;
@@ -77,7 +80,7 @@
       ctx.beginPath();
       ctx.arc(g.x, g.y, g.radius + .15, 0, 2 * Math.PI);
       ctx.fill();
-      ctx.fillStyle = "rgba(235,235,235," + (g.alpha * Math.sqrt(hop)) + ")";
+      ctx.fillStyle = "rgba(250,250,250," + (g.alpha * Math.sqrt(hop)) + ")";
       ctx.beginPath();
       ctx.arc(x, y, g.radius, 0, 2 * Math.PI);
       ctx.fill();
