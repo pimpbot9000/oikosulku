@@ -127,7 +127,6 @@ def index_html(topics):
     .motion-toggle { border:0; background:none; color:inherit; font:inherit; text-decoration:underline; padding:2px 0; cursor:pointer; }
     .motion-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
     .book-art canvas[hidden], .motion-toggle[hidden] { display:none; }
-    @media (prefers-reduced-motion:reduce) { .book-art canvas { display:none; } }
     a { color:inherit; }
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
     .page { position:relative; z-index:1; margin-left:var(--sidebar-width); padding:0 clamp(28px,4vw,86px) 32px; }
@@ -191,7 +190,7 @@ def index_html(topics):
       .tools a { font-size:.8rem; }
     }
   </style>
-  <script defer src="web/chladni-motion.js"></script>
+  <script defer src="web/chladni-motion.js?v=3"></script>
 </head>
 <body>
   <aside class="book" aria-label="Fysiikka 7.–9. luokka">
