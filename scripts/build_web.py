@@ -129,7 +129,7 @@ def index_html(topics):
     a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
     .page { position:relative; z-index:1; margin-left:var(--sidebar-width); padding:0 clamp(28px,4vw,86px) 32px; }
     .header { display:flex; align-items:center; justify-content:space-between; gap:14px 28px; flex-wrap:wrap; min-height:82px; padding:16px 0; margin-bottom:44px; border-bottom:1px solid var(--line); }
-    .brand { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
     h1 { display:inline-flex; align-items:center; gap:9px; margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
     .brand-logo { width:1.04em; height:1.04em; flex:none; display:block; }
     .subtitle { margin:0; font-size:0.86rem; color:var(--muted); }
@@ -167,7 +167,7 @@ def index_html(topics):
     @media (max-width:800px) {
       .page { margin-left:0; padding:0 20px 24px; }
       .header { flex-direction:column; align-items:start; justify-content:center; gap:16px; padding:20px 0; margin-bottom:18px; }
-      .brand { flex-direction:row; flex-wrap:wrap; gap:8px; align-items:baseline; }
+      .brand { flex-direction:row; flex-wrap:wrap; gap:8px; align-items:center; }
       .tools { gap:18px; }
       .tools a { font-size:.86rem; }
       .book { position:relative; width:100%; padding:28px 20px 16px; pointer-events:auto; }
