@@ -111,6 +111,7 @@ def index_html(topics):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
+  <link rel="icon" type="image/svg+xml" href="web/logo.svg">
   <style>
     :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#92999f; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(60.8vw,89.6svh); }
     * { box-sizing:border-box; }
@@ -129,7 +130,8 @@ def index_html(topics):
     .page { position:relative; z-index:1; margin-left:var(--sidebar-width); padding:0 clamp(28px,4vw,86px) 32px; }
     .header { display:flex; align-items:center; justify-content:space-between; gap:14px 28px; flex-wrap:wrap; min-height:82px; padding:16px 0; margin-bottom:44px; border-bottom:1px solid var(--line); }
     .brand { display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
-    h1 { margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
+    h1 { display:inline-flex; align-items:center; gap:9px; margin:0; font-size:clamp(1.7rem,3vw,2.2rem); font-weight:750; letter-spacing:-.05em; line-height:1.05; color:var(--ink); }
+    .brand-logo { width:1.04em; height:1.04em; flex:none; display:block; }
     .subtitle { margin:0; font-size:0.86rem; color:var(--muted); }
     .tools { display:flex; align-items:center; gap:24px; flex-wrap:wrap; }
     .tools a { display:flex; align-items:center; gap:5px; font-size:0.9rem; font-weight:550; color:var(--text); text-decoration:none; white-space:nowrap; }
@@ -201,7 +203,7 @@ def index_html(topics):
   </aside>
   <div class="page">
     <header class="header">
-      <div class="brand"><h1>Oikosulku</h1><p class="subtitle">No Fuss. Just Physics.</p></div>
+      <div class="brand"><h1><img class="brand-logo" src="web/logo.svg" width="48" height="48" alt="">Oikosulku</h1><p class="subtitle">No Fuss. Just Physics.</p></div>
       <nav class="tools" aria-label="Fysiikan työkalut">
         <a href="https://fuzzplot.app/">FuzzPlot <span aria-hidden="true">↗</span></a>
         <a href="https://fuzzmotion.app/">FuzzMotion <span aria-hidden="true">↗</span></a>
@@ -261,6 +263,7 @@ def main():
     (DIST / "web").mkdir(parents=True, exist_ok=True)
     (DIST / "index.html").write_text(index, encoding="utf-8")
     shutil.copyfile(ROOT / "web/chladni.jpg", DIST / "web/chladni.jpg")
+    shutil.copyfile(ROOT / "web/logo.svg", DIST / "web/logo.svg")
     (DIST / ".nojekyll").touch()
     for directory in (DIST / "pdf", CACHE):
         for old_pdf in directory.glob("*.pdf"):
