@@ -671,7 +671,7 @@ Vastusten rinnankytkennästä käsittelemme vain tapauksen, jossa rinnankytketyi
  
   ],[
   \
-  #v(0.55em)
+  #v(0.9em)
   $
     R_("kok") = frac(600 med Omega, 3) = 200 med Omega
   $
@@ -783,17 +783,17 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   ],[
   
   #figure(
-    image("../images/circuits/whats wrong with this 1.png", width: 70%),
+    image("../images/circuits/whats wrong with this 1.png", width: 95%),
     caption: [
-      _Vasemmalla_: Kytkentä on oikosulku, koska sähkövirta pääsee ohittamaan molemmat lamput. _Oikealla_: Vasen lamppu on _ohitettu_ johtimella. Kaikki sähkövirta kiertää johtimen kautta lampun sijasta eli vasen lamppu ei pala lainkaan. 
+      _Vasemmalla_: Kytkentä on oikosulku, koska sähkövirta pääsee ohittamaan molemmat lamput. _Oikealla_: Vasen lamppu on _ohitettu_ johtimella. 
       
     ]
   )<whats_wrong_1>
 
   #figure(
-    image("../images/circuits/whats wrong with this 2.png", width: 70%),
+    image("../images/circuits/whats wrong with this 2.png", width: 95%),
     caption: [
-      _Vasemmalla_: Jännitemittari on kytketty väärin. Virtapiirissä ei kulje käytännössä sähkövirtaa, koska jännitemittarin resistanssi on hyvin suuri. _Oikealla_: Virtamittarin resistanssi on hyvin pieni, joten tämä virtamittarin virheellinen kytkentä on oikosulkenut virtalähteen!
+      _Vasemmalla_: Jännitemittari on kytketty väärin. Virtapiirissä ei kulje käytännössä sähkövirtaa, koska jännitemittarin resistanssi on hyvin suuri. _Oikealla_: Virtamittarin resistanssi on hyvin pieni, joten virtamittari on oikosulkenut virtalähteen.
       
     ]
   )<whats_wrong_2>
@@ -818,8 +818,8 @@ Tarkastellaan vielä kytkentää, joka koostuu sekä sarjaan että rinnankytkenn
   Tästä syystä edelleen usein käytetään ilmaisua sulakkeiden palaminen, vaikka kyseessä olisikin nykyaikainen automaattisulake.],[
 
   #figure(
-    image("../images/circuits/fuses.png",width: 95%),
-    caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa  käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake, jonka voi palauttaa vipstaakista vääntämällä.]
+    image("../images/circuits/fuses.png",width: 100%),
+    caption: [_Ylhäällä_: Sulakkeen piirikaaviosymboli ja keraaminen sulake, jollaisia vielä löytyy ikivanhojen talojen sähkökeskuksista. _Alhaalla_: Joissain elektronisissa laitteissa  käytetään lasiputkisulakkeita, joiden sisällä oleva ohut johdinlanka palaa poikki. Oikealla automaattisulake.]
   )<fuses>
 
   

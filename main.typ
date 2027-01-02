@@ -29,7 +29,7 @@
 //#include "lukijalle.typ"
 
 
-//#include "chapters/fysiikka luonnontieteenä.typ"
+#include "chapters/fysiikka luonnontieteenä.typ"
 //#include "exercises/fysiikka luonnontieteenä/fysiikka luonnontieteenä.typ"
 //#include "exercises/fysiikka luonnontieteenä/extra-exercises.typ"
 //#include "chapters/fysiikan peruskäsitteet.typ"
