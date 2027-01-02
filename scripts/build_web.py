@@ -111,7 +111,7 @@ def index_html(topics):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Oikosulku – fysiikan oppimateriaalit yläkouluun: teoria, tehtävät ja sanastot.">
   <title>Oikosulku – fysiikka 7.–9. luokka</title>
-  <link rel="icon" type="image/svg+xml" href="web/logo.svg">
+  <link rel="icon" type="image/svg+xml" href="web/logo.svg?v=2">
   <style>
     :root { color-scheme: dark; --ink:#f2f4f4; --text:#d5dcde; --muted:#98a3a6; --accent:#92999f; --line:#292d2e; --paper:#050505; --sidebar-width:min(34vw,59svh); --art-width:min(60.8vw,89.6svh); }
     * { box-sizing:border-box; }
@@ -203,7 +203,7 @@ def index_html(topics):
   </aside>
   <div class="page">
     <header class="header">
-      <div class="brand"><h1><img class="brand-logo" src="web/logo.svg" width="48" height="48" alt="">Oikosulku</h1><p class="subtitle">No Fuss. Just Physics.</p></div>
+      <div class="brand"><h1><img class="brand-logo" src="web/logo.svg?v=2" width="48" height="48" alt="">Oikosulku</h1><p class="subtitle">No Fuss. Just Physics.</p></div>
       <nav class="tools" aria-label="Fysiikan työkalut">
         <a href="https://fuzzplot.app/">FuzzPlot <span aria-hidden="true">↗</span></a>
         <a href="https://fuzzmotion.app/">FuzzMotion <span aria-hidden="true">↗</span></a>
