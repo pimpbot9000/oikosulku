@@ -190,7 +190,7 @@ def index_html(topics):
       .tools a { font-size:.8rem; }
     }
   </style>
-  <script defer src="web/chladni-motion.js?v=3"></script>
+  <script defer src="web/chladni-motion.js?v=4"></script>
 </head>
 <body>
   <aside class="book" aria-label="Fysiikka 7.–9. luokka">
