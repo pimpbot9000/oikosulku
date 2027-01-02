@@ -91,6 +91,8 @@ def index_html(topics):
         for filename, _, _, _, kind, label in data[1:]:
             if kind in ("storytime-archive", "glossary-language"):
                 continue
+            if kind == "storytime":
+                label = label.replace("Storytime", "Conceptual Story Time!", 1)
             rows.append(
                 f'<a class="material" href="pdf/{esc(filename)}"><span>{esc(label)}</span><span class="format">PDF <span aria-hidden="true">↓</span></span></a>'
             )
