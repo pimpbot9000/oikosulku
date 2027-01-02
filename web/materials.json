@@ -480,6 +480,13 @@
         "files": [
           "storytime/sahkooppi-fi.typ"
         ]
+      },
+      {
+        "slug": "en",
+        "label": "Storytime – englanti",
+        "files": [
+          "storytime/sahkooppi-en.typ"
+        ]
       }
     ]
   },
