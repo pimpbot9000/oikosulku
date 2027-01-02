@@ -59,31 +59,29 @@
 #let electricity-roadmap-en = (
   (
     q: [What is electric current? What is needed for current to flow?],
-    a: [*Electric current* is the movement of electric charges. Current requires a closed circuit and a power source.
+    a: [*Electric current* is the flow of electric charge. It requires a closed circuit and a power source.
 
       The unit of electric current is the *ampere* (A).],
   ),
   (
-    q: [What does an electric circuit consist of? How can components be connected?],
-    a: [An electric circuit consists of a power source, wires and components. Components can be connected in series or in parallel.],
+    q: [What makes up a circuit? How can components be connected?],
+    a: [A circuit consists of a power source, wires and components. Components can be connected in series or parallel.],
   ),
   (
     q: [What causes electric current to flow?],
-    a: [The *voltage* across the terminals of the power source drives current through a closed circuit. More generally, voltage is the electric potential difference between two points in a circuit.
+    a: [The *voltage* across the source terminals drives current in a closed circuit. Voltage is the electric potential difference between two points.
 
       The unit of voltage is the *volt* (V).],
   ),
   (
-    q: [What affects the magnitude of electric current?],
-    a: [The greater the supply voltage, the greater the current in the circuit. The greater the *total resistance* of the circuit, the smaller the current.],
+    q: [What affects the size of the current?],
+    a: [A higher supply voltage increases the current. A higher *total resistance* decreases the current.],
   ),
   (
     q: [How are electric current, voltage and resistance related?],
     a: [
       *Ohm's law* relates voltage, current and resistance:
       $ R = U / I $
-      Ohm's law describes precisely how voltage, current and resistance are related.
-
       The unit of resistance is the *ohm* ($Omega$).
     ],
   ),
@@ -101,6 +99,6 @@
     q: [How can batteries be connected?],
     a: [Connecting identical batteries in series increases the voltage.
 
-      Connecting identical batteries in parallel does not change the voltage, but together they store more energy than a single battery.],
+      In parallel, the voltage stays the same, but the batteries store more energy together.],
   ),
 )
